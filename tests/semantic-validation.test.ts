@@ -97,12 +97,10 @@ describe('semantic data validation', () => {
     });
   });
 
-  it('classifies only the exact remaining legacy dataset violation as a warning', () => {
+  it('reports no rate-list violation in the dataset', () => {
     expect(classifyOperatorRateListIssues(operators)).toEqual({
       errors: [],
-      warnings: [
-        'royal-mail-gb.yaml: parcels.domestic weights must be non-decreasing',
-      ],
+      warnings: [],
     });
   });
 });

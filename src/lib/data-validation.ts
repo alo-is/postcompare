@@ -13,9 +13,7 @@ interface RateList {
   weightKey: 'max_weight_g' | 'max_weight_kg';
 }
 
-const ALLOWED_LEGACY_RATE_LIST_ERRORS = new Set([
-  'royal-mail-gb.yaml: parcels.domestic weights must be non-decreasing',
-]);
+const ALLOWED_LEGACY_RATE_LIST_ERRORS = new Set<string>();
 
 export interface OperatorRateListIssues {
   errors: string[];

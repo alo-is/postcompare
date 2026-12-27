@@ -39,18 +39,17 @@ describe('verified current postal rates', () => {
     }));
   });
 
-  it('uses the verified PostNL EUR1 rates only for explicitly checked destinations', () => {
+  it('uses the single 2027 PostNL international letter tariff for every destination', () => {
     const postnl = loadOperator('postnl-nl.yaml');
 
-    for (const country of ['BE', 'DK', 'DE', 'FR', 'IT', 'LU', 'AT', 'ES', 'SE']) {
+    for (const country of ['BE', 'FR', 'SE', 'PT', 'GB', 'CH']) {
       expect([20, 50, 100, 350, 2000].map(
         (weight) => internationalRate(postnl, country, weight)?.price_eur,
-      )).toEqual([2.11, 4.22, 6.33, 8.44, 10.55]);
+      )).toEqual([2.30, 4.60, 6.90, 9.20, 11.50]);
     }
-    expect(internationalRate(postnl, 'PT', 20)?.price_eur).toBe(1.90);
     expect(postnl.operator.sources).toContainEqual(expect.objectContaining({
-      url: 'https://www.postnl.nl/en/sending/letter-or-card/international-mail/',
-      effective_from: '2026-07-12',
+      url: 'https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf',
+      effective_from: '2027-01-01',
     }));
   });
 
@@ -75,6 +74,13 @@ describe('verified current postal rates', () => {
       url: 'https://www.posten.no/priser-2027/utskriftsvennlige-prislister-2027/Priser-post-betalt-med-frimerker_01012027.pdf',
       effective_from: '2027-01-01',
     }));
+  });
+
+  it('uses the Royal Mail October 2026 letter prices converted from GBP', () => {
+    const royalMail = loadOperator('royal-mail-gb.yaml');
+
+    expect(royalMail.letters.domestic.slice(0, 2).map(({ price_eur }) => price_eur)).toEqual([1.09, 2.15]);
+    expect(internationalRate(royalMail, 'FR', 100)?.price_eur).toBe(4.30);
   });
 
   it('marks all PostNord Denmark letter services unavailable', () => {

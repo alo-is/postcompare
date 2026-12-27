@@ -675,6 +675,39 @@ announcements:
         product: { fr: "Priobrief et timbre de deuil prio", en: "Priobrief and priority mourning stamp", de: "Priobrief und Trauerbriefmarke prio" }
         availability: "published"
         details: { fr: "Inchangés à 3,95 € et 3,25 €", en: "Unchanged at €3.95 and €3.25", de: "Unverändert bei 3,95 € und 3,25 €" }
+  - country: "NL"
+    operator_id: "postnl-nl"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre internationale jusqu’à 20 g", en: "International letter up to 20 g", de: "Internationaler Brief bis 20 g" }
+        availability: "published"
+        old_price_eur: 2.11
+        new_price_eur: 2.3
+        percentage_change: 9
+      - type: "price_change"
+        product: { fr: "Colis vers la Belgique jusqu’à 2 kg (en ligne)", en: "Parcel to Belgium up to 2 kg (online)", de: "Paket nach Belgien bis 2 kg (online)" }
+        availability: "published"
+        old_price_eur: 12.25
+        new_price_eur: 12.5
+        percentage_change: 2.04
+      - type: "price_change"
+        product: { fr: "Colis vers la France, l’Allemagne, l’Espagne et l’Italie jusqu’à 2 kg (en ligne)", en: "Parcel to France, Germany, Spain and Italy up to 2 kg (online)", de: "Paket nach Frankreich, Deutschland, Spanien und Italien bis 2 kg (online)" }
+        availability: "published"
+        old_price_eur: 12.5
+        new_price_eur: 13
+        percentage_change: 4
+      - type: "price_change"
+        product: { fr: "Colis vers le Royaume-Uni jusqu’à 2 kg (en ligne)", en: "Parcel to the United Kingdom up to 2 kg (online)", de: "Paket ins Vereinigte Königreich bis 2 kg (online)" }
+        availability: "published"
+        old_price_eur: 20
+        new_price_eur: 21
+        percentage_change: 5
   - country: "HU"
     operator_id: "magyar-posta-hu"
     scope: "consumer"
