@@ -5,7 +5,12 @@ operator:
   currency: "GBP"
   website: "https://www.royalmail.com"
   logo: "royal-mail-gb.svg"
-  last_updated: "2026-04-07"
+  last_updated: "2026-12-27"
+  sources:
+    - title: "Royal Mail, Our Prices, valid from 5 October 2026"
+      url: "https://www.royalmail.com/sites/royalmail.com/files/2026-09/our-prices-october-2026-v1-ta.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-10-05"
 
 letters:
   domestic:
@@ -15,132 +20,418 @@ letters:
       delivery_days: [2, 3]
       options:
         - name: "Signed For"
-          price_eur: 1.91
+          price_eur: 2.39
     - name: "1st Class"
       max_weight_g: 100
       price_eur: 2.15
       delivery_days: [1, 2]
       options:
         - name: "Signed For"
-          price_eur: 1.91
+          price_eur: 2.39
     - name: "2nd Class Large Letter"
       max_weight_g: 250
-      price_eur: 1.85
+      price_eur: 2.27
       delivery_days: [2, 3]
+      options:
+        - name: "Signed For"
+          price_eur: 2.39
     - name: "1st Class Large Letter"
       max_weight_g: 250
-      price_eur: 3.94
+      price_eur: 4.30
       delivery_days: [1, 2]
+      options:
+        - name: "Signed For"
+          price_eur: 2.39
     - name: "2nd Class Large Letter"
       max_weight_g: 500
-      price_eur: 2.15
+      price_eur: 2.87
       delivery_days: [2, 3]
+      options:
+        - name: "Signed For"
+          price_eur: 2.39
     - name: "1st Class Large Letter"
       max_weight_g: 500
       price_eur: 4.30
       delivery_days: [1, 2]
+      options:
+        - name: "Signed For"
+          price_eur: 2.39
     - name: "2nd Class Large Letter"
       max_weight_g: 750
-      price_eur: 2.63
+      price_eur: 3.23
       delivery_days: [2, 3]
+      options:
+        - name: "Signed For"
+          price_eur: 2.38
     - name: "1st Class Large Letter"
       max_weight_g: 750
-      price_eur: 4.78
+      price_eur: 4.30
       delivery_days: [1, 2]
+      options:
+        - name: "Signed For"
+          price_eur: 2.39
   international:
     zones:
       - name: "Europe"
         countries: ["FR", "DE", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
         rates:
           - name: "International Standard"
-            max_weight_g: 20
-            price_eur: 2.99
-            delivery_days: [5, 7]
-            options:
-              - name: "International Signed"
-                price_eur: 7.76
-          - name: "International Standard"
             max_weight_g: 100
-            price_eur: 3.82
+            price_eur: 4.30
             delivery_days: [5, 7]
             options:
-              - name: "International Signed"
-                price_eur: 7.76
-          - name: "International Standard Large"
+              - name: "International Tracked & Signed"
+                price_eur: 5.97
+          - name: "International Standard Large Letter"
             max_weight_g: 250
-            price_eur: 5.26
+            price_eur: 7.35
             delivery_days: [5, 7]
+            options:
+              - name: "International Tracked & Signed"
+                price_eur: 6.51
+          - name: "International Standard Large Letter"
+            max_weight_g: 500
+            price_eur: 9.14
+            delivery_days: [5, 7]
+            options:
+              - name: "International Tracked & Signed"
+                price_eur: 6.15
+          - name: "International Standard Large Letter"
+            max_weight_g: 750
+            price_eur: 12.24
+            delivery_days: [5, 7]
+            options:
+              - name: "International Tracked & Signed"
+                price_eur: 3.17
 
 parcels:
   domestic:
     - name: "Royal Mail 2nd Class Small Parcel"
       max_weight_kg: 2
-      price_eur: 5.08
+      price_eur: 5.49
       delivery_days: [2, 3]
-      tracking: true
-    - name: "Royal Mail 2nd Class Medium Parcel"
+      tracking: false
+    - name: "Royal Mail Tracked 48 Small Parcel"
       max_weight_kg: 2
-      price_eur: 8.30
-      delivery_days: [2, 3]
-      tracking: true
-    - name: "Royal Mail 2nd Class Medium Parcel"
-      max_weight_kg: 10
-      price_eur: 10.45
-      delivery_days: [2, 3]
-      tracking: true
-    - name: "Royal Mail 2nd Class Medium Parcel"
-      max_weight_kg: 20
-      price_eur: 15.71
+      price_eur: 5.61
       delivery_days: [2, 3]
       tracking: true
     - name: "Royal Mail 1st Class Small Parcel"
       max_weight_kg: 2
-      price_eur: 6.51
+      price_eur: 7.05
       delivery_days: [1, 2]
+      tracking: false
+    - name: "Royal Mail 2nd Class Medium Parcel"
+      max_weight_kg: 2
+      price_eur: 8.96
+      delivery_days: [2, 3]
+      tracking: false
+    - name: "Royal Mail Tracked 48 Medium Parcel"
+      max_weight_kg: 2
+      price_eur: 9.08
+      delivery_days: [2, 3]
       tracking: true
     - name: "Royal Mail 1st Class Medium Parcel"
       max_weight_kg: 2
-      price_eur: 9.62
+      price_eur: 10.39
       delivery_days: [1, 2]
+      tracking: false
+    - name: "Royal Mail 2nd Class Medium Parcel"
+      max_weight_kg: 10
+      price_eur: 11.35
+      delivery_days: [2, 3]
+      tracking: false
+    - name: "Royal Mail Tracked 48 Medium Parcel"
+      max_weight_kg: 10
+      price_eur: 11.47
+      delivery_days: [2, 3]
       tracking: true
     - name: "Royal Mail 1st Class Medium Parcel"
       max_weight_kg: 10
-      price_eur: 12.00
+      price_eur: 13.02
       delivery_days: [1, 2]
+      tracking: false
+    - name: "Royal Mail 2nd Class Medium Parcel"
+      max_weight_kg: 20
+      price_eur: 16.96
+      delivery_days: [2, 3]
+      tracking: false
+    - name: "Royal Mail Tracked 48 Medium Parcel"
+      max_weight_kg: 20
+      price_eur: 17.08
+      delivery_days: [2, 3]
       tracking: true
     - name: "Royal Mail 1st Class Medium Parcel"
       max_weight_kg: 20
-      price_eur: 18.45
+      price_eur: 20.19
       delivery_days: [1, 2]
-      tracking: true
+      tracking: false
   international:
     zones:
-      - name: "Europe"
-        countries: ["FR", "DE", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Europe Zone 1"
+        countries: ["IE", "DE", "DK", "FR"]
         rates:
-          - name: "International Tracked & Signed"
-            max_weight_kg: 1
-            price_eur: 17.08
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.25
+            price_eur: 11.71
             delivery_days: [5, 10]
-            tracking: true
-            options:
-              - name: "Insurance up to 250 GBP"
-                price_eur: 6.93
-          - name: "International Tracked & Signed"
-            max_weight_kg: 2
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.5
+            price_eur: 14.39
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.75
+            price_eur: 16.30
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 1
             price_eur: 17.80
             delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 1.5
+            price_eur: 18.69
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 2
+            price_eur: 19.53
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Tracked Heavier"
+            max_weight_kg: 3
+            price_eur: 21.38
+            delivery_days: [5, 10]
             tracking: true
             options:
-              - name: "Insurance up to 250 GBP"
-                price_eur: 6.93
-          - name: "International Tracked & Signed"
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 4
+            price_eur: 21.38
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
             max_weight_kg: 5
-            price_eur: 23.89
+            price_eur: 24.85
             delivery_days: [5, 10]
             tracking: true
-          - name: "International Tracked & Signed"
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 7.5
+            price_eur: 28.67
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
             max_weight_kg: 10
-            price_eur: 35.83
+            price_eur: 32.13
             delivery_days: [5, 10]
             tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 15
+            price_eur: 43.24
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 20
+            price_eur: 49.81
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+      - name: "Europe Zone 2"
+        countries: ["ES", "IT", "BE", "NL", "PT", "AT", "LU", "SE", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT"]
+        rates:
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.25
+            price_eur: 11.71
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.5
+            price_eur: 16.25
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.75
+            price_eur: 18.28
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 1
+            price_eur: 19.53
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 1.5
+            price_eur: 20.19
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 2
+            price_eur: 22.04
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Tracked Heavier"
+            max_weight_kg: 3
+            price_eur: 30.34
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 4
+            price_eur: 47.18
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 5
+            price_eur: 62.83
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 7.5
+            price_eur: 75.13
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 10
+            price_eur: 81.70
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 15
+            price_eur: 95.32
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 20
+            price_eur: 104.10
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+      - name: "Europe Zone 3"
+        countries: ["NO", "CH", "IS", "LI"]
+        rates:
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.25
+            price_eur: 14.63
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.5
+            price_eur: 17.98
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 0.75
+            price_eur: 20.49
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 1
+            price_eur: 22.76
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 1.5
+            price_eur: 23.17
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Standard Small Parcel"
+            max_weight_kg: 2
+            price_eur: 25.02
+            delivery_days: [5, 10]
+            tracking: false
+          - name: "International Tracked Heavier"
+            max_weight_kg: 3
+            price_eur: 46.11
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 4
+            price_eur: 57.93
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 5
+            price_eur: 67.85
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 7.5
+            price_eur: 94.13
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 10
+            price_eur: 119.45
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 15
+            price_eur: 138.56
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70
+          - name: "International Tracked Heavier"
+            max_weight_kg: 20
+            price_eur: 150.03
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Compensation up to 250 GBP"
+                price_eur: 3.70

@@ -5,16 +5,16 @@ operator:
   currency: "EUR"
   website: "https://www.postnl.nl"
   logo: "postnl-nl.svg"
-  last_updated: "2026-07-12"
+  last_updated: "2027-01-01"
   sources:
-    - title: "PostNL maakt nieuwe postzegelprijs per 1 januari 2027 bekend"
-      url: "https://newsroom.postnl.nl/nl-NL/273887-postnl-maakt-nieuwe-postzegelprijs-per-1-januari-2027-bekend/"
+    - title: "PostNL, Tarieven en diensten, 1 januari 2027"
+      url: "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltbbf1c4a1222d298d/tarievenboekje-januari-2027.pdf"
       retrieved_at: "2026-12-27"
       effective_from: "2027-01-01"
-    - title: "PostNL international mail EUR1 rates"
-      url: "https://www.postnl.nl/en/sending/letter-or-card/international-mail/"
-      retrieved_at: "2026-08-10"
-      effective_from: "2026-07-12"
+    - title: "PostNL, Basisprijzen buspakjes en pakketten buitenland, januari 2026 (destinations not listed in the 2027 booklet)"
+      url: "https://www.postnl.nl/api/assets/blt43aa441bfc1e29f2/bltc1e6e2122987d099/landentarieven-consument-2026v2.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-01-01"
 
 letters:
   domestic:
@@ -23,135 +23,649 @@ letters:
       price_eur: 1.52
       delivery_days: [1, 2]
       options:
-        - name: "Aangetekend"
-          price_eur: 12.30
+        - name: "Aangetekend (online)"
+          price_eur: 9.73
     - name: "Brief"
       max_weight_g: 50
-      price_eur: 2.80
+      price_eur: 3.04
       delivery_days: [1, 2]
       options:
-        - name: "Aangetekend"
-          price_eur: 12.30
+        - name: "Aangetekend (online)"
+          price_eur: 8.21
     - name: "Grote brief"
       max_weight_g: 350
-      price_eur: 4.35
+      price_eur: 4.50
       delivery_days: [1, 2]
       options:
-        - name: "Aangetekend"
-          price_eur: 12.30
+        - name: "Aangetekend (online)"
+          price_eur: 6.75
     - name: "Grote brief"
       max_weight_g: 2000
-      price_eur: 5.50
+      price_eur: 4.50
       delivery_days: [1, 2]
+      options:
+        - name: "Aangetekend (online)"
+          price_eur: 6.75
   international:
     zones:
-      - name: "Europe EUR1"
+      - name: "EUR1"
         countries: ["BE", "DK", "DE", "FR", "IT", "LU", "AT", "ES", "SE"]
         rates:
           - name: "Internationale brief"
             max_weight_g: 20
-            price_eur: 2.11
+            price_eur: 2.30
             delivery_days: [3, 7]
             options:
-              - name: "Aangetekend internationaal"
-                price_eur: 14.20
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 11.20
           - name: "Internationale brief"
             max_weight_g: 50
-            price_eur: 4.22
+            price_eur: 4.60
             delivery_days: [3, 7]
+            options:
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 8.90
           - name: "Internationale brief"
             max_weight_g: 100
-            price_eur: 6.33
+            price_eur: 6.90
             delivery_days: [3, 7]
+            options:
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 6.60
           - name: "Internationale brief"
             max_weight_g: 350
-            price_eur: 8.44
+            price_eur: 9.20
             delivery_days: [3, 7]
+            options:
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 4.30
           - name: "Internationale brief"
             max_weight_g: 2000
-            price_eur: 10.55
+            price_eur: 11.50
             delivery_days: [3, 7]
-      - name: "Europe (existing destinations)"
+            options:
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 2.00
+      - name: "EUR2"
         countries: ["PT", "CH", "GB", "IE", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
         rates:
           - name: "Internationale brief"
             max_weight_g: 20
-            price_eur: 1.90
+            price_eur: 2.30
             delivery_days: [3, 7]
             options:
-              - name: "Aangetekend internationaal"
+              - name: "Aangetekend internationaal (online)"
                 price_eur: 14.20
           - name: "Internationale brief"
             max_weight_g: 50
-            price_eur: 1.90
+            price_eur: 4.60
             delivery_days: [3, 7]
+            options:
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 11.90
           - name: "Internationale brief"
             max_weight_g: 100
-            price_eur: 3.80
+            price_eur: 6.90
             delivery_days: [3, 7]
+            options:
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 9.60
           - name: "Internationale brief"
             max_weight_g: 350
-            price_eur: 4.35
+            price_eur: 9.20
             delivery_days: [3, 7]
+            options:
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 7.30
+          - name: "Internationale brief"
+            max_weight_g: 2000
+            price_eur: 11.50
+            delivery_days: [3, 7]
+            options:
+              - name: "Aangetekend internationaal (online)"
+                price_eur: 5.00
 
 parcels:
   domestic:
-    - name: "Brievenbuspakje"
+    - name: "Brievenbuspakje+"
       max_weight_kg: 2
-      price_eur: 4.39
+      price_eur: 4.60
+      delivery_days: [1, 2]
+      tracking: true
+      options:
+        - name: "Frankering bij PostNL-punt"
+          price_eur: 1.30
+    - name: "Klein pakket"
+      max_weight_kg: 3
+      price_eur: 6.45
       delivery_days: [1, 2]
       tracking: true
     - name: "Pakket"
       max_weight_kg: 10
-      price_eur: 8.25
+      price_eur: 7.65
       delivery_days: [1, 2]
       tracking: true
       options:
-        - name: "Verzekerd tot 500 EUR"
-          price_eur: 3.50
-        - name: "Handtekening voor ontvangst"
-          price_eur: 0.50
+        - name: "Frankering bij PostNL-punt"
+          price_eur: 1.30
+        - name: "Aangetekend"
+          price_eur: 3.80
+        - name: "Verzekerservice"
+          price_eur: 10.20
     - name: "Pakket"
       max_weight_kg: 23
-      price_eur: 13.45
+      price_eur: 18.15
       delivery_days: [1, 2]
       tracking: true
       options:
-        - name: "Verzekerd tot 500 EUR"
-          price_eur: 3.50
-        - name: "Handtekening voor ontvangst"
-          price_eur: 0.50
+        - name: "Frankering bij PostNL-punt"
+          price_eur: 1.30
+        - name: "Aangetekend"
+          price_eur: 3.80
+        - name: "Verzekerservice"
+          price_eur: 10.20
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "België (2027)"
+        countries: ["BE"]
         rates:
-          - name: "Pakket naar het buitenland"
+          - name: "Standaardpakket naar huisadres"
             max_weight_kg: 2
-            price_eur: 13.75
+            price_eur: 12.50
             delivery_days: [3, 7]
             tracking: true
             options:
-              - name: "Verzekerd tot 500 EUR"
-                price_eur: 5.00
-          - name: "Pakket naar het buitenland"
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
             max_weight_kg: 5
-            price_eur: 19.50
+            price_eur: 20.00
             delivery_days: [3, 7]
             tracking: true
             options:
-              - name: "Verzekerd tot 500 EUR"
-                price_eur: 5.00
-          - name: "Pakket naar het buitenland"
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
             max_weight_kg: 10
-            price_eur: 24.50
+            price_eur: 25.00
             delivery_days: [3, 7]
             tracking: true
             options:
-              - name: "Verzekerd tot 500 EUR"
-                price_eur: 5.00
-          - name: "Pakket naar het buitenland"
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
             max_weight_kg: 20
-            price_eur: 34.75
+            price_eur: 35.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 48.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+      - name: "Duitsland, Frankrijk, Spanje, Italië (2027)"
+        countries: ["DE", "FR", "ES", "IT"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 13.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 21.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 27.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 37.50
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 50.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+      - name: "Verenigd Koninkrijk (2027)"
+        countries: ["GB"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 21.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 28.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 36.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 46.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Aangetekend tot 100 EUR"
+                price_eur: 2.50
+      - name: "Luxemburg"
+        countries: ["LU"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 12.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 20.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 25.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 35.75
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 48.00
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Denemarken"
+        countries: ["DK"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 15.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 21.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 27.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 37.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 53.50
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Oostenrijk"
+        countries: ["AT"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 15.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 21.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 26.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 37.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 53.50
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Portugal"
+        countries: ["PT"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 15.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 21.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 28.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 38.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 54.25
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Polen"
+        countries: ["PL"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 17.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 23.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 29.75
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 39.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 56.00
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Estland, Hongarije, Ierland, Letland, Litouwen, Tsjechië"
+        countries: ["EE", "HU", "IE", "LV", "LT", "CZ"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 20.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 26.75
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 34.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 44.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 60.25
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Zweden"
+        countries: ["SE"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 20.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 27.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 34.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 44.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 60.25
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Finland, Kroatië"
+        countries: ["FI", "HR"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 21.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 28.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 35.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 45.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 62.00
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Slowakije"
+        countries: ["SK"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 21.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 28.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 35.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 45.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 61.75
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Cyprus, Griekenland, Malta"
+        countries: ["CY", "GR", "MT"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 22.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 29.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 40.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 69.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 89.50
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Overige Europese landen"
+        countries: ["IS", "LI"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 22.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 29.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 40.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 69.00
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Noorwegen, Zwitserland"
+        countries: ["NO", "CH"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 27.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 33.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 43.75
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 65.00
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Roemenië, Slovenië"
+        countries: ["RO", "SI"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 27.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 33.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 40.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 47.75
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 63.00
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Bulgarije"
+        countries: ["BG"]
+        rates:
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 2
+            price_eur: 37.00
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 5
+            price_eur: 44.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 10
+            price_eur: 50.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 20
+            price_eur: 59.50
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Standaardpakket naar huisadres"
+            max_weight_kg: 23
+            price_eur: 78.25
             delivery_days: [3, 7]
             tracking: true

@@ -5,11 +5,16 @@ operator:
   currency: "CZK"
   website: "https://www.ceskaposta.cz"
   logo: "ceska-posta-cz.svg"
-  last_updated: "2026-04-01"
+  last_updated: "2027-01-01"
   sources:
-    - title: "ČTÚ, Poštovní věstník 6/2026, section 5.2: international letter prices as of 2025-12-31"
-      url: "https://ctu.gov.cz/sites/default/files/obsah/PV/PV-2026-06.pdf"
+    - title: "Česká pošta, Ceník platný od 1. 1. 2027"
+      url: "https://www.ceskaposta.cz/documents/d/guest/cenik_01_01_2027_final_postovni-vyber_cistopis-pdf"
       retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Balíkovna, Ceník - Lidé, platnost k 1. 11. 2026"
+      url: "https://www.balikovna.cz/documents/20124/15302836/Balikovna-cenik-lide.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-11-01"
 
 letters:
   domestic:
@@ -19,22 +24,60 @@ letters:
       delivery_days: [2, 5]
       options:
         - name: "Doporučeně"
-          price_eur: 3.39
+          price_eur: 2.12
     - name: "Obyčejné psaní prioritní"
       max_weight_g: 50
       price_eur: 1.47
       delivery_days: [1, 2]
       options:
         - name: "Doporučeně"
-          price_eur: 3.59
+          price_eur: 2.12
+    - name: "Obyčejné psaní ekonomické"
+      max_weight_g: 100
+      price_eur: 1.43
+      delivery_days: [2, 5]
+      options:
+        - name: "Doporučeně"
+          price_eur: 2.29
+    - name: "Obyčejné psaní prioritní"
+      max_weight_g: 100
+      price_eur: 1.63
+      delivery_days: [1, 2]
+      options:
+        - name: "Doporučeně"
+          price_eur: 2.29
     - name: "Obyčejné psaní ekonomické"
       max_weight_g: 500
-      price_eur: 1.63
+      price_eur: 1.59
       delivery_days: [2, 5]
+      options:
+        - name: "Doporučeně"
+          price_eur: 2.21
+    - name: "Obyčejné psaní prioritní"
+      max_weight_g: 500
+      price_eur: 1.80
+      delivery_days: [1, 2]
+      options:
+        - name: "Doporučeně"
+          price_eur: 2.20
+    - name: "Obyčejné psaní ekonomické"
+      max_weight_g: 1000
+      price_eur: 1.84
+      delivery_days: [2, 5]
+      options:
+        - name: "Doporučeně"
+          price_eur: 2.20
+    - name: "Obyčejné psaní prioritní"
+      max_weight_g: 1000
+      price_eur: 2.04
+      delivery_days: [1, 2]
+      options:
+        - name: "Doporučeně"
+          price_eur: 2.21
   international:
     zones:
       - name: "EU"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "IE", "LU", "SE", "DK", "FI", "PL", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT"]
+        countries: ["FR", "DE", "ES", "IT", "BE", "NL", "PT", "AT", "IE", "LU", "SE", "DK", "FI", "PL", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT"]
         rates:
           - name: "Obyčejná zásilka do zahraničí"
             max_weight_g: 50
@@ -70,7 +113,11 @@ letters:
             delivery_days: [3, 7]
             options:
               - name: "Doporučeně do zahraničí"
-                price_eur: 3.76
+                price_eur: 3.75
+          - name: "Obyčejná zásilka do zahraničí"
+            max_weight_g: 2000
+            price_eur: 17.03
+            delivery_days: [3, 7]
       - name: "Europe (non-EU)"
         countries: ["CH", "GB", "NO", "IS", "LI"]
         rates:
@@ -85,80 +132,282 @@ letters:
             max_weight_g: 100
             price_eur: 2.74
             delivery_days: [3, 7]
+            options:
+              - name: "Doporučeně do zahraničí"
+                price_eur: 3.47
           - name: "Obyčejná zásilka do zahraničí"
             max_weight_g: 250
             price_eur: 4.90
             delivery_days: [3, 7]
+            options:
+              - name: "Doporučeně do zahraničí"
+                price_eur: 3.23
           - name: "Obyčejná zásilka do zahraničí"
             max_weight_g: 500
             price_eur: 6.61
             delivery_days: [3, 7]
+            options:
+              - name: "Doporučeně do zahraničí"
+                price_eur: 3.27
           - name: "Obyčejná zásilka do zahraničí"
             max_weight_g: 1000
             price_eur: 10.57
             delivery_days: [3, 7]
+            options:
+              - name: "Doporučeně do zahraničí"
+                price_eur: 3.43
+          - name: "Obyčejná zásilka do zahraničí"
+            max_weight_g: 2000
+            price_eur: 17.48
+            delivery_days: [3, 7]
 
 parcels:
   domestic:
-    - name: "Balík Na poštu"
-      max_weight_kg: 0.5
-      price_eur: 2.86
+    - name: "Balíkovna (výdejní místo)"
+      max_weight_kg: 15
+      price_eur: 3.63
       delivery_days: [1, 3]
       tracking: true
       options:
-        - name: "Pojištění do 10000 CZK"
-          price_eur: 0.82
-    - name: "Balík Na poštu"
-      max_weight_kg: 1
-      price_eur: 3.27
+        - name: "Neregistrovaný zákazník"
+          price_eur: 0.41
+    - name: "Balíkovna na adresu"
+      max_weight_kg: 15
+      price_eur: 5.68
       delivery_days: [1, 3]
       tracking: true
       options:
-        - name: "Pojištění do 10000 CZK"
-          price_eur: 0.82
-    - name: "Balík Na poštu"
-      max_weight_kg: 5
-      price_eur: 3.67
+        - name: "Neregistrovaný zákazník"
+          price_eur: 0.41
+    - name: "Balík Do ruky S (do 35 cm)"
+      max_weight_kg: 31.5
+      price_eur: 6.08
       delivery_days: [1, 3]
       tracking: true
-      options:
-        - name: "Pojištění do 10000 CZK"
-          price_eur: 0.82
-    - name: "Balík Na poštu"
-      max_weight_kg: 10
-      price_eur: 4.49
+    - name: "Balík Do ruky M (do 50 cm)"
+      max_weight_kg: 31.5
+      price_eur: 7.72
       delivery_days: [1, 3]
       tracking: true
-    - name: "Balík Na poštu"
-      max_weight_kg: 30
-      price_eur: 5.72
+    - name: "Balík Do ruky L (do 100 cm)"
+      max_weight_kg: 31.5
+      price_eur: 10.17
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Balík Do ruky XL (do 200 cm)"
+      max_weight_kg: 31.5
+      price_eur: 18.33
       delivery_days: [1, 3]
       tracking: true
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Polsko"
+        countries: ["PL"]
         rates:
-          - name: "Balík do zahraničí"
-            max_weight_kg: 0.5
-            price_eur: 6.12
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 1
+            price_eur: 12.70
             delivery_days: [4, 10]
             tracking: true
-          - name: "Balík do zahraničí"
+          - name: "Standardní balík ekonomický"
             max_weight_kg: 2
-            price_eur: 10.21
+            price_eur: 14.41
             delivery_days: [4, 10]
             tracking: true
-            options:
-              - name: "Pojištění"
-                price_eur: 2.04
-          - name: "Balík do zahraničí"
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 3
+            price_eur: 16.17
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
             max_weight_kg: 5
-            price_eur: 14.29
+            price_eur: 19.60
             delivery_days: [4, 10]
             tracking: true
-          - name: "Balík do zahraničí"
+          - name: "Standardní balík ekonomický"
             max_weight_kg: 10
-            price_eur: 20.42
+            price_eur: 28.21
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 15
+            price_eur: 44.59
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 20
+            price_eur: 55.00
+            delivery_days: [4, 10]
+            tracking: true
+      - name: "Slovensko"
+        countries: ["SK"]
+        rates:
+          - name: "Standardní balík prioritní"
+            max_weight_kg: 1
+            price_eur: 14.62
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík prioritní"
+            max_weight_kg: 2
+            price_eur: 16.99
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík prioritní"
+            max_weight_kg: 3
+            price_eur: 19.35
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík prioritní"
+            max_weight_kg: 5
+            price_eur: 24.05
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík prioritní"
+            max_weight_kg: 10
+            price_eur: 35.81
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík prioritní"
+            max_weight_kg: 15
+            price_eur: 57.57
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík prioritní"
+            max_weight_kg: 20
+            price_eur: 71.82
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík prioritní"
+            max_weight_kg: 30
+            price_eur: 100.32
+            delivery_days: [4, 10]
+            tracking: true
+      - name: "Německo, Rakousko"
+        countries: ["DE", "AT"]
+        rates:
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 1
+            price_eur: 13.51
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 2
+            price_eur: 15.68
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 3
+            price_eur: 17.84
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 5
+            price_eur: 22.21
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 10
+            price_eur: 33.07
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 15
+            price_eur: 53.16
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 20
+            price_eur: 66.31
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 30
+            price_eur: 92.60
+            delivery_days: [4, 10]
+            tracking: true
+      - name: "Ostatní země EU"
+        countries: ["FR", "ES", "IT", "BE", "NL", "PT", "IE", "LU", "SE", "DK", "FI", "RO", "HU", "GR", "BG", "HR", "SI", "LT", "LV", "EE", "CY", "MT"]
+        rates:
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 1
+            price_eur: 20.37
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 2
+            price_eur: 24.29
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 3
+            price_eur: 28.21
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 5
+            price_eur: 36.01
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 10
+            price_eur: 55.57
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 15
+            price_eur: 90.89
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 20
+            price_eur: 114.57
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 30
+            price_eur: 161.85
+            delivery_days: [4, 10]
+            tracking: true
+      - name: "Evropa mimo EU"
+        countries: ["CH", "GB", "NO", "IS", "LI"]
+        rates:
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 1
+            price_eur: 20.37
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 2
+            price_eur: 24.29
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 3
+            price_eur: 28.21
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 5
+            price_eur: 36.01
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 10
+            price_eur: 55.57
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 15
+            price_eur: 75.12
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 20
+            price_eur: 94.67
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Standardní balík ekonomický"
+            max_weight_kg: 30
+            price_eur: 133.77
             delivery_days: [4, 10]
             tracking: true
