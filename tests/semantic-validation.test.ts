@@ -97,12 +97,10 @@ describe('semantic data validation', () => {
     });
   });
 
-  it('classifies only the three exact legacy dataset violations as warnings', () => {
+  it('classifies only the exact remaining legacy dataset violation as a warning', () => {
     expect(classifyOperatorRateListIssues(operators)).toEqual({
       errors: [],
       warnings: [
-        'ceska-posta-cz.yaml: letters.international.Europe Dopis do zahraničí price decreases from 2 to 1.8 as weight increases',
-        'correos-es.yaml: parcels.domestic weights must be non-decreasing',
         'royal-mail-gb.yaml: parcels.domestic weights must be non-decreasing',
       ],
     });

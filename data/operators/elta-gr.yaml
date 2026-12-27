@@ -5,11 +5,19 @@ operator:
   currency: "EUR"
   website: "https://www.elta.gr"
   logo: "elta-gr.svg"
-  last_updated: "2026-08-10"
+  last_updated: "2026-12-27"
   sources:
     - title: "ELTA e-stamp current tariff"
       url: "https://e-stamp.elta.gr/"
       retrieved_at: "2026-08-10"
+    - title: "ΕΛΤΑ Τιμοκατάλογος Επιστολικού Ταχυδρομείου"
+      url: "https://media.elta.gr/images/0/0/2026/pricelists/timokatalogos-epistolikou-2026_dec._el..pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2023-07-27"
+    - title: "ΕΛΤΑ Δέματα Εσωτερικού - Εξωτερικού"
+      url: "https://media.elta.gr/images/0/0/etairia/timokatalogos_2025/tim_demata_23102025_compressed.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2023-07-27"
 
 letters:
   domestic:
@@ -19,89 +27,806 @@ letters:
       delivery_days: [2, 4]
       options:
         - name: "Συστημένη"
-          price_eur: 2.50
+          price_eur: 2.80
+    - name: "Επιστολή Α προτεραιότητας"
+      max_weight_g: 50
+      price_eur: 2.70
+      delivery_days: [2, 4]
+      options:
+        - name: "Συστημένη"
+          price_eur: 2.80
+    - name: "Επιστολή Α προτεραιότητας"
+      max_weight_g: 100
+      price_eur: 3.20
+      delivery_days: [2, 4]
+      options:
+        - name: "Συστημένη"
+          price_eur: 2.80
+    - name: "Επιστολή Α προτεραιότητας"
+      max_weight_g: 250
+      price_eur: 3.70
+      delivery_days: [2, 4]
+      options:
+        - name: "Συστημένη"
+          price_eur: 2.80
+    - name: "Επιστολή Α προτεραιότητας"
+      max_weight_g: 500
+      price_eur: 4.20
+      delivery_days: [2, 4]
+      options:
+        - name: "Συστημένη"
+          price_eur: 2.80
+    - name: "Επιστολή Α προτεραιότητας"
+      max_weight_g: 1000
+      price_eur: 4.70
+      delivery_days: [2, 4]
+      options:
+        - name: "Συστημένη"
+          price_eur: 2.80
+    - name: "Επιστολή Α προτεραιότητας"
+      max_weight_g: 2000
+      price_eur: 5.20
+      delivery_days: [2, 4]
+      options:
+        - name: "Συστημένη"
+          price_eur: 2.80
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Europe 1"
+        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY"]
         rates:
-          - name: "Διεθνής επιστολή"
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
             max_weight_g: 20
-            price_eur: 1.20
+            price_eur: 3.00
             delivery_days: [4, 8]
             options:
               - name: "Συστημένη διεθνής"
                 price_eur: 3.50
-          - name: "Διεθνής επιστολή"
-            max_weight_g: 100
-            price_eur: 2.40
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 50
+            price_eur: 3.50
             delivery_days: [4, 8]
-          - name: "Διεθνής επιστολή"
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 100
+            price_eur: 4.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 250
+            price_eur: 6.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
             max_weight_g: 500
+            price_eur: 10.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 1000
+            price_eur: 16.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 2000
+            price_eur: 25.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+      - name: "Europe 2"
+        countries: ["MT", "IS", "LI"]
+        rates:
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 20
+            price_eur: 4.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 50
+            price_eur: 4.50
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 100
             price_eur: 5.00
             delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 250
+            price_eur: 7.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 500
+            price_eur: 11.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 1000
+            price_eur: 18.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
+          - name: "Διεθνής επιστολή Α προτεραιότητας"
+            max_weight_g: 2000
+            price_eur: 26.00
+            delivery_days: [4, 8]
+            options:
+              - name: "Συστημένη διεθνής"
+                price_eur: 3.50
 
 parcels:
   domestic:
     - name: "Δέμα"
-      max_weight_kg: 0.5
-      price_eur: 3.20
-      delivery_days: [2, 4]
-      tracking: true
-      options:
-        - name: "Ασφάλεια"
-          price_eur: 2.00
-    - name: "Δέμα"
       max_weight_kg: 1
-      price_eur: 3.70
+      price_eur: 3.50
       delivery_days: [2, 4]
       tracking: true
       options:
-        - name: "Ασφάλεια"
-          price_eur: 2.00
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 2
+      price_eur: 3.90
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 3
+      price_eur: 6.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 4
+      price_eur: 7.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
     - name: "Δέμα"
       max_weight_kg: 5
-      price_eur: 5.50
+      price_eur: 8.00
       delivery_days: [2, 4]
       tracking: true
       options:
-        - name: "Ασφάλεια"
-          price_eur: 2.00
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 6
+      price_eur: 9.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 7
+      price_eur: 10.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 8
+      price_eur: 11.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 9
+      price_eur: 12.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
     - name: "Δέμα"
       max_weight_kg: 10
-      price_eur: 7.50
+      price_eur: 13.00
       delivery_days: [2, 4]
       tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 11
+      price_eur: 14.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 12
+      price_eur: 15.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 13
+      price_eur: 16.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 14
+      price_eur: 17.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 15
+      price_eur: 18.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 16
+      price_eur: 19.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 17
+      price_eur: 20.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 18
+      price_eur: 21.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
+    - name: "Δέμα"
+      max_weight_kg: 19
+      price_eur: 22.00
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
     - name: "Δέμα"
       max_weight_kg: 20
-      price_eur: 10.50
+      price_eur: 23.00
       delivery_days: [2, 4]
       tracking: true
+      options:
+        - name: "Ασφάλεια (πάγιο, +1% της αξίας)"
+          price_eur: 3.00
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Europe 1"
+        countries: ["BG", "CY"]
         rates:
-          - name: "Διεθνές δέμα"
-            max_weight_kg: 0.5
-            price_eur: 8.50
-            delivery_days: [5, 10]
-            tracking: true
-          - name: "Διεθνές δέμα"
-            max_weight_kg: 2
-            price_eur: 13.00
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 1
+            price_eur: 17.00
             delivery_days: [5, 10]
             tracking: true
             options:
-              - name: "Ασφάλεια διεθνής"
-                price_eur: 3.00
-          - name: "Διεθνές δέμα"
-            max_weight_kg: 5
-            price_eur: 19.00
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 2
+            price_eur: 20.00
             delivery_days: [5, 10]
             tracking: true
-          - name: "Διεθνές δέμα"
-            max_weight_kg: 10
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 3
+            price_eur: 25.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 4
             price_eur: 28.00
             delivery_days: [5, 10]
             tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 5
+            price_eur: 32.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 6
+            price_eur: 36.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 7
+            price_eur: 40.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 8
+            price_eur: 44.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 9
+            price_eur: 48.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 10
+            price_eur: 52.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 11
+            price_eur: 56.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 12
+            price_eur: 60.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 13
+            price_eur: 64.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 14
+            price_eur: 68.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 15
+            price_eur: 72.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 16
+            price_eur: 76.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 17
+            price_eur: 80.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 18
+            price_eur: 84.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 19
+            price_eur: 88.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 20
+            price_eur: 92.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+      - name: "Europe 2"
+        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "HR", "SK", "SI", "LT", "LV", "EE", "MT", "IS"]
+        rates:
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 1
+            price_eur: 22.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 2
+            price_eur: 30.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 3
+            price_eur: 38.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 4
+            price_eur: 45.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 5
+            price_eur: 52.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 6
+            price_eur: 54.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 7
+            price_eur: 58.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 8
+            price_eur: 62.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 9
+            price_eur: 65.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 10
+            price_eur: 68.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 11
+            price_eur: 72.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 12
+            price_eur: 74.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 13
+            price_eur: 76.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 14
+            price_eur: 79.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 15
+            price_eur: 82.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 16
+            price_eur: 84.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 17
+            price_eur: 86.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 18
+            price_eur: 89.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 19
+            price_eur: 92.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 20
+            price_eur: 94.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+      - name: "Europe 3"
+        countries: ["LI"]
+        rates:
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 1
+            price_eur: 32.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 2
+            price_eur: 40.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 3
+            price_eur: 49.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 4
+            price_eur: 57.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 5
+            price_eur: 66.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 6
+            price_eur: 74.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 7
+            price_eur: 83.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 8
+            price_eur: 91.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 9
+            price_eur: 100.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 10
+            price_eur: 108.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 11
+            price_eur: 117.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 12
+            price_eur: 125.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 13
+            price_eur: 134.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 14
+            price_eur: 142.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 15
+            price_eur: 151.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 16
+            price_eur: 159.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 17
+            price_eur: 168.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 18
+            price_eur: 176.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 19
+            price_eur: 185.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50
+          - name: "Διεθνές δέμα Α προτεραιότητας"
+            max_weight_kg: 20
+            price_eur: 193.50
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Ασφάλεια διεθνής (πάγιο, +1% της αξίας)"
+                price_eur: 3.50

@@ -52,9 +52,9 @@ describe('2027 postal-change public pages', () => {
     expect(fr).toContain('Tarifs postaux 2027');
     expect(en).toContain('2027 postal changes');
     expect(de).toContain('Posttarife 2027');
-    expect(fr).toContain('celui-ci continue d’afficher les tarifs actuellement publiés.');
-    expect(en).toContain('it continues to show currently published rates.');
-    expect(de).toContain('Er zeigt weiterhin die aktuell veröffentlichten Tarife.');
+    expect(fr).toContain('sont déjà intégrés au comparateur et aux classements.');
+    expect(en).toContain('are already included in the comparator and rankings.');
+    expect(de).toContain('sind bereits im Vergleich und in den Ranglisten enthalten.');
     for (const html of [fr, en, de]) {
       expect(html).toContain('2027-01-01');
       expect(html).toMatch(/confirmed|confirmé|bestätigt/i);
@@ -65,10 +65,9 @@ describe('2027 postal-change public pages', () => {
       }
       expect(html).toContain('laposte.fr/tarifs-postaux-courrier-lettres-timbres-2027');
       expect(html).toContain('deutschepost.de/de/a/aenderungen2027');
-      expect(html).toContain('deutschepost.de/de/b/brief-national2027_Aenderungen.html');
-      expect(html).toContain('site.post.ch/fr/notre-profil/actualites/nouveaux-prix-pour-les-lettres-a-partir-de-2027');
+      expect(html).toContain('site.post.ch/de/ueber-uns/anpassung-angebot-briefe-und-pakete');
       expect(html).toContain('newsroom.postnl.nl/nl-NL/273887-postnl-maakt-nieuwe-postzegelprijs-per-1-januari-2027-bekend');
-      expect(html).toContain('pasts.lv/pakalpojumi/tarifi-un-informacija/universala-pasta-pakalpojuma-tarifu-izmainas');
+      expect(html).toContain('pasts.lv/media/3752/download/PASTS_2027_IEK_TARIFI_LV.pdf');
       expect(html).not.toContain('postnord.dk/en/business/prices-for-businesses/post2027');
       expect(html).not.toContain('Post 2027');
     }
@@ -130,9 +129,9 @@ describe('2027 postal-change public pages', () => {
   });
 
   it('shows Deutsche Post\'s Bundesnetzagentur approval caveat in every locale', () => {
-    expect(page('fr/tarifs-2027')).toContain('sous réserve de l’approbation définitive de la Bundesnetzagentur');
-    expect(page('en/tarifs-2027')).toContain('subject to final approval by the Bundesnetzagentur');
-    expect(page('de/tarifs-2027')).toContain('vorbehaltlich der abschließenden Genehmigung durch die Bundesnetzagentur');
+    expect(page('fr/tarifs-2027')).toContain('Tarifs approuvés provisoirement par la Bundesnetzagentur');
+    expect(page('en/tarifs-2027')).toContain('Rates provisionally approved by the Bundesnetzagentur');
+    expect(page('de/tarifs-2027')).toContain('von der Bundesnetzagentur vorläufig genehmigt');
   });
 
   it('adds a localized methodology warning tied to the verification date', () => {

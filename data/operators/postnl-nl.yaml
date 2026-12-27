@@ -7,6 +7,10 @@ operator:
   logo: "postnl-nl.svg"
   last_updated: "2026-07-12"
   sources:
+    - title: "PostNL maakt nieuwe postzegelprijs per 1 januari 2027 bekend"
+      url: "https://newsroom.postnl.nl/nl-NL/273887-postnl-maakt-nieuwe-postzegelprijs-per-1-januari-2027-bekend/"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
     - title: "PostNL international mail EUR1 rates"
       url: "https://www.postnl.nl/en/sending/letter-or-card/international-mail/"
       retrieved_at: "2026-08-10"
@@ -16,7 +20,7 @@ letters:
   domestic:
     - name: "Brief"
       max_weight_g: 20
-      price_eur: 1.40
+      price_eur: 1.52
       delivery_days: [1, 2]
       options:
         - name: "Aangetekend"

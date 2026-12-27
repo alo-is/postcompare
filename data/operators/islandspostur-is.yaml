@@ -5,111 +5,1194 @@ operator:
   currency: "ISK"
   website: "https://www.postur.is"
   logo: "islandspostur-is.svg"
-  last_updated: "2025-01-01"
+  last_updated: "2026-08-01"
+  sources:
+    - title: "Pósturinn price list"
+      url: "https://posturinn.is/verd/"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-08-01"
+    - title: "Pósturinn price change notice of 1 August 2026"
+      url: "https://posturinn.is/frettir/almennar-frettir/2026/breytingar-a-verdskra-1-agust/"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-08-01"
+    - title: "Pósturinn international parcel price list"
+      url: "https://posturinn.is/media/txull23m/pakkitilutlanda.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-01-01"
 
 letters:
   domestic:
-    - name: "A-bréf"
+    - name: "Almennt bréf"
       max_weight_g: 50
-      price_eur: 1.52
-      delivery_days: [1, 3]
+      price_eur: 2.69
+      delivery_days: [2, 5]
       options:
-        - name: "Skráð sending"
-          price_eur: 4.62
-    - name: "B-bréf"
-      max_weight_g: 50
-      price_eur: 0.99
-      delivery_days: [2, 5]
-    - name: "A-bréf"
+        - name: "Rekjanlegt bréf (höfuðborgarsvæðið)"
+          price_eur: 5.74
+    - name: "Almennt bréf"
       max_weight_g: 250
-      price_eur: 2.31
-      delivery_days: [1, 3]
-    - name: "B-bréf"
-      max_weight_g: 250
-      price_eur: 1.65
+      price_eur: 3.28
       delivery_days: [2, 5]
-    - name: "A-bréf"
-      max_weight_g: 500
-      price_eur: 3.30
-      delivery_days: [1, 3]
-    - name: "B-bréf"
-      max_weight_g: 500
-      price_eur: 2.31
+      options:
+        - name: "Rekjanlegt bréf (höfuðborgarsvæðið)"
+          price_eur: 5.15
+    - name: "Almennt bréf"
+      max_weight_g: 2000
+      price_eur: 5.56
       delivery_days: [2, 5]
+      options:
+        - name: "Rekjanlegt bréf (höfuðborgarsvæðið)"
+          price_eur: 2.87
   international:
     zones:
       - name: "Europe"
         countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "LI"]
         rates:
-          - name: "Alþjóðabréf"
-            max_weight_g: 20
-            price_eur: 2.64
-            delivery_days: [4, 8]
+          - name: "Almennt bréf til útlanda"
+            max_weight_g: 50
+            price_eur: 3.20
+            delivery_days: [3, 7]
             options:
-              - name: "Skráð alþjóðasending"
-                price_eur: 5.28
-          - name: "Alþjóðabréf"
+              - name: "Rekjanlegt bréf til útlanda"
+                price_eur: 8.21
+          - name: "Almennt bréf til útlanda"
             max_weight_g: 100
-            price_eur: 3.96
-            delivery_days: [4, 8]
-          - name: "Alþjóðabréf"
+            price_eur: 5.01
+            delivery_days: [3, 7]
+            options:
+              - name: "Rekjanlegt bréf til útlanda"
+                price_eur: 6.41
+          - name: "Almennt bréf til útlanda"
+            max_weight_g: 250
+            price_eur: 7.95
+            delivery_days: [3, 7]
+            options:
+              - name: "Rekjanlegt bréf til útlanda"
+                price_eur: 9.35
+          - name: "Almennt bréf til útlanda"
             max_weight_g: 500
-            price_eur: 7.26
-            delivery_days: [4, 8]
+            price_eur: 11.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Rekjanlegt bréf til útlanda"
+                price_eur: 5.56
+          - name: "Almennt bréf til útlanda"
+            max_weight_g: 1000
+            price_eur: 20.10
+            delivery_days: [3, 7]
+            options:
+              - name: "Rekjanlegt bréf til útlanda"
+                price_eur: 2.87
 
 parcels:
   domestic:
-    - name: "Vörusending"
-      max_weight_kg: 0.5
-      price_eur: 5.94
+    - name: "Pakki innanlands (höfuðborgarsvæðið)"
+      max_weight_kg: 2
+      price_eur: 9.87
       delivery_days: [2, 4]
       tracking: true
       options:
-        - name: "Trygging"
-          price_eur: 3.30
-    - name: "Vörusending"
-      max_weight_kg: 1
-      price_eur: 7.26
-      delivery_days: [2, 4]
-      tracking: true
-      options:
-        - name: "Trygging"
-          price_eur: 3.30
-    - name: "Vörusending"
+        - name: "Viðbótartrygging (lágmarksgjald)"
+          price_eur: 3.68
+    - name: "Pakki innanlands (höfuðborgarsvæðið)"
       max_weight_kg: 5
-      price_eur: 9.90
+      price_eur: 10.68
       delivery_days: [2, 4]
       tracking: true
-    - name: "Vörusending"
+      options:
+        - name: "Viðbótartrygging (lágmarksgjald)"
+          price_eur: 3.68
+    - name: "Pakki innanlands (höfuðborgarsvæðið)"
       max_weight_kg: 10
-      price_eur: 13.20
+      price_eur: 13.09
       delivery_days: [2, 4]
       tracking: true
+      options:
+        - name: "Viðbótartrygging (lágmarksgjald)"
+          price_eur: 3.68
+    - name: "Pakki innanlands (höfuðborgarsvæðið)"
+      max_weight_kg: 15
+      price_eur: 18.26
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Viðbótartrygging (lágmarksgjald)"
+          price_eur: 3.68
+    - name: "Pakki innanlands (höfuðborgarsvæðið)"
+      max_weight_kg: 20
+      price_eur: 21.63
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Viðbótartrygging (lágmarksgjald)"
+          price_eur: 3.68
+    - name: "Pakki innanlands (höfuðborgarsvæðið)"
+      max_weight_kg: 30
+      price_eur: 25.01
+      delivery_days: [2, 4]
+      tracking: true
+      options:
+        - name: "Viðbótartrygging (lágmarksgjald)"
+          price_eur: 3.68
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "LI"]
+      - name: "Þýskaland"
+        countries: ["DE"]
         rates:
-          - name: "Alþjóðapakki"
-            max_weight_kg: 0.5
-            price_eur: 16.50
-            delivery_days: [5, 12]
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 27.16
+            delivery_days: [2, 7]
             tracking: true
-          - name: "Alþjóðapakki"
+          - name: "Pakki til útlanda"
             max_weight_kg: 2
-            price_eur: 23.10
-            delivery_days: [5, 12]
+            price_eur: 32.40
+            delivery_days: [2, 7]
             tracking: true
-            options:
-              - name: "Trygging"
-                price_eur: 5.28
-          - name: "Alþjóðapakki"
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 36.14
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 39.87
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
             max_weight_kg: 5
-            price_eur: 33.00
-            delivery_days: [5, 12]
+            price_eur: 43.61
+            delivery_days: [2, 7]
             tracking: true
-          - name: "Alþjóðapakki"
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 47.35
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 51.08
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 54.82
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 58.56
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
             max_weight_kg: 10
-            price_eur: 46.20
-            delivery_days: [5, 12]
+            price_eur: 62.29
+            delivery_days: [2, 7]
+            tracking: true
+      - name: "Frakkland"
+        countries: ["FR"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 31.47
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 34.28
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 37.09
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 39.90
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 42.72
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 45.53
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 48.34
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 51.16
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 53.97
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 56.78
+            delivery_days: [2, 8]
+            tracking: true
+      - name: "Spánn"
+        countries: ["ES"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 31.66
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 37.35
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 43.04
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 48.73
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 54.43
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 60.12
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 65.81
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 71.50
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 77.19
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 82.89
+            delivery_days: [4, 10]
+            tracking: true
+      - name: "Ítalía"
+        countries: ["IT"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 30.91
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 35.55
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 40.19
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 44.84
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 49.48
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 54.13
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 58.78
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 63.42
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 68.06
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 72.71
+            delivery_days: [5, 10]
+            tracking: true
+      - name: "Belgía"
+        countries: ["BE"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 27.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 32.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 36.84
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 41.38
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 45.94
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 50.48
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 55.02
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 59.57
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 64.12
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 68.66
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Holland"
+        countries: ["NL"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 26.74
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 31.30
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 36.21
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 41.44
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 47.02
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 51.72
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 55.71
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 58.85
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 61.99
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 66.49
+            delivery_days: [2, 6]
+            tracking: true
+      - name: "Portúgal"
+        countries: ["PT"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 28.28
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 34.43
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 40.58
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 46.73
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 52.88
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 59.03
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 65.18
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 71.33
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 77.47
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 83.62
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Austurríki"
+        countries: ["AT"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 27.98
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 32.67
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 37.36
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 42.06
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 46.76
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 51.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 56.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 60.84
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 65.54
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 70.24
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Sviss"
+        countries: ["CH"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 30.11
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 34.52
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 38.94
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 43.36
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 47.78
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 52.19
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 56.61
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 61.03
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 65.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 69.87
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Bretland"
+        countries: ["GB"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 28.45
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 30.91
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 35.54
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 39.32
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 43.25
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 47.35
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 51.61
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 56.02
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 59.05
+            delivery_days: [2, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 63.70
+            delivery_days: [2, 7]
+            tracking: true
+      - name: "Írland"
+        countries: ["IE"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 27.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 32.34
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 37.08
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 41.81
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 46.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 51.28
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 56.02
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 60.76
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 65.49
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 70.23
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Svíþjóð"
+        countries: ["SE"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 27.84
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 31.68
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 35.52
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 39.36
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 43.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 47.03
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 50.87
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 54.71
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 58.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 62.39
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Danmörk"
+        countries: ["DK"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 20.88
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 22.58
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 24.28
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 27.98
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 29.81
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 31.63
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 33.47
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 35.29
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 37.13
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 38.95
+            delivery_days: [2, 5]
+            tracking: true
+      - name: "Noregur"
+        countries: ["NO"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 32.14
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 36.16
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 40.19
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 44.22
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 48.25
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 52.28
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 56.31
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 60.34
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 64.37
+            delivery_days: [2, 8]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 68.39
+            delivery_days: [2, 8]
+            tracking: true
+      - name: "Finnland"
+        countries: ["FI"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 30.61
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 34.89
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 39.17
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 43.45
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 47.73
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 52.01
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 56.30
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 60.57
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 64.85
+            delivery_days: [2, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 69.14
+            delivery_days: [2, 6]
+            tracking: true
+      - name: "Pólland"
+        countries: ["PL"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 26.66
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 31.80
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 36.12
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 40.93
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 45.57
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 50.55
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 55.65
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 60.49
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 65.77
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 70.74
+            delivery_days: [5, 10]
+            tracking: true
+      - name: "Tékkland"
+        countries: ["CZ"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 27.47
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 31.77
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 36.07
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 40.36
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 44.66
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 48.95
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 53.25
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 57.55
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 61.84
+            delivery_days: [3, 7]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 66.13
+            delivery_days: [3, 7]
+            tracking: true
+      - name: "Litháen"
+        countries: ["LT"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 26.52
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 31.76
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 37.27
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 42.80
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 47.99
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 53.30
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 58.71
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 64.23
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 69.85
+            delivery_days: [4, 6]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 75.59
+            delivery_days: [4, 6]
+            tracking: true
+      - name: "Lettland"
+        countries: ["LV"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 28.18
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 32.76
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 37.33
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 42.39
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 47.81
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 52.52
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 57.23
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 61.94
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 66.64
+            delivery_days: [2, 5]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 72.14
+            delivery_days: [2, 5]
+            tracking: true
+      - name: "Önnur Evrópulönd"
+        countries: ["LU", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "EE", "CY", "MT", "LI"]
+        rates:
+          - name: "Pakki til útlanda"
+            max_weight_kg: 1
+            price_eur: 28.95
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 2
+            price_eur: 34.83
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 3
+            price_eur: 40.71
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 4
+            price_eur: 46.58
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 5
+            price_eur: 52.46
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 6
+            price_eur: 58.34
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 7
+            price_eur: 64.21
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 8
+            price_eur: 70.09
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 9
+            price_eur: 75.96
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Pakki til útlanda"
+            max_weight_kg: 10
+            price_eur: 81.84
+            delivery_days: [4, 10]
             tracking: true

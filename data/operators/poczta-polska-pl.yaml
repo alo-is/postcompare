@@ -5,114 +5,366 @@ operator:
   currency: "PLN"
   website: "https://www.poczta-polska.pl"
   logo: "poczta-polska-pl.svg"
-  last_updated: "2025-03-01"
+  last_updated: "2027-01-01"
+  sources:
+    - title: "Poczta Polska — Cennik usług powszechnych w obrocie krajowym i zagranicznym (od 1 stycznia 2027 r.)"
+      url: "https://www.poczta-polska.pl/wp-content/uploads/2026/12/Cennik-uslug-powszechnych-w-obrocie-krajowym-i-zagranicznym.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Poczta Polska — Cennik usługi Pocztex dla klienta detalicznego (od 24 sierpnia 2026 r.)"
+      url: "https://www.poczta-polska.pl/wp-content/uploads/2025/02/cennik-oplat-za-swiadczenie-uslugi-pocztex-w-obrocie-krajowym-dla-klienta-indywidualnego.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-08-24"
+    - title: "Pocztex — formaty i masa przesyłek"
+      url: "https://www.pocztex.pl/"
+      retrieved_at: "2026-12-27"
 
 letters:
   domestic:
-    - name: "List ekonomiczny"
-      max_weight_g: 50
-      price_eur: 0.90
+    - name: "List ekonomiczny (format S)"
+      max_weight_g: 500
+      price_eur: 1.11
       delivery_days: [3, 5]
       options:
         - name: "Polecony"
-          price_eur: 1.39
-    - name: "List priorytetowy"
-      max_weight_g: 50
-      price_eur: 1.04
+          price_eur: 0.66
+    - name: "List priorytetowy (format S)"
+      max_weight_g: 500
+      price_eur: 1.31
       delivery_days: [1, 2]
       options:
         - name: "Polecony"
-          price_eur: 1.39
-    - name: "List ekonomiczny"
-      max_weight_g: 500
-      price_eur: 1.62
+          price_eur: 0.90
+    - name: "List ekonomiczny (format M)"
+      max_weight_g: 1000
+      price_eur: 1.27
       delivery_days: [3, 5]
-    - name: "List priorytetowy"
-      max_weight_g: 500
-      price_eur: 1.86
+      options:
+        - name: "Polecony"
+          price_eur: 0.61
+    - name: "List priorytetowy (format M)"
+      max_weight_g: 1000
+      price_eur: 1.45
       delivery_days: [1, 2]
+      options:
+        - name: "Polecony"
+          price_eur: 0.88
+    - name: "List ekonomiczny (format L)"
+      max_weight_g: 2000
+      price_eur: 1.85
+      delivery_days: [3, 5]
+      options:
+        - name: "Polecony"
+          price_eur: 1.67
+    - name: "List priorytetowy (format L)"
+      max_weight_g: 2000
+      price_eur: 2.03
+      delivery_days: [1, 2]
+      options:
+        - name: "Polecony"
+          price_eur: 2.10
   international:
     zones:
-      - name: "Europe"
+      - name: "Europa (strefa A)"
         countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
         rates:
           - name: "List zagraniczny priorytetowy"
-            max_weight_g: 20
-            price_eur: 1.16
+            max_weight_g: 50
+            price_eur: 2.26
             delivery_days: [3, 7]
             options:
               - name: "Polecony zagraniczny"
-                price_eur: 2.09
+                price_eur: 2.71
           - name: "List zagraniczny priorytetowy"
             max_weight_g: 100
-            price_eur: 1.62
+            price_eur: 3.05
             delivery_days: [3, 7]
+            options:
+              - name: "Polecony zagraniczny"
+                price_eur: 2.37
+          - name: "List zagraniczny priorytetowy"
+            max_weight_g: 350
+            price_eur: 3.39
+            delivery_days: [3, 7]
+            options:
+              - name: "Polecony zagraniczny"
+                price_eur: 2.49
           - name: "List zagraniczny priorytetowy"
             max_weight_g: 500
-            price_eur: 3.48
+            price_eur: 4.18
             delivery_days: [3, 7]
+            options:
+              - name: "Polecony zagraniczny"
+                price_eur: 2.15
+          - name: "List zagraniczny priorytetowy"
+            max_weight_g: 1000
+            price_eur: 7.46
+            delivery_days: [3, 7]
+            options:
+              - name: "Polecony zagraniczny"
+                price_eur: 1.13
 
 parcels:
   domestic:
-    - name: "Pocztex Kurier48"
-      max_weight_kg: 0.5
-      price_eur: 2.78
-      delivery_days: [2, 3]
-      tracking: true
-      options:
-        - name: "Ubezpieczenie do 500 PLN"
-          price_eur: 1.16
-    - name: "Pocztex Kurier48"
+    - name: "Paczka pocztowa ekonomiczna (gabaryt A)"
       max_weight_kg: 1
-      price_eur: 3.02
-      delivery_days: [2, 3]
+      price_eur: 3.39
+      delivery_days: [3, 5]
       tracking: true
       options:
-        - name: "Ubezpieczenie do 500 PLN"
-          price_eur: 1.16
-    - name: "Pocztex Kurier48"
+        - name: "Zadeklarowana wartość do 500 PLN"
+          price_eur: 2.71
+    - name: "Paczka pocztowa ekonomiczna (gabaryt A)"
+      max_weight_kg: 2
+      price_eur: 3.84
+      delivery_days: [3, 5]
+      tracking: true
+      options:
+        - name: "Zadeklarowana wartość do 500 PLN"
+          price_eur: 2.71
+    - name: "Paczka pocztowa ekonomiczna (gabaryt A)"
       max_weight_kg: 5
-      price_eur: 3.48
+      price_eur: 4.52
+      delivery_days: [3, 5]
+      tracking: true
+      options:
+        - name: "Zadeklarowana wartość do 500 PLN"
+          price_eur: 2.71
+    - name: "Paczka pocztowa ekonomiczna (gabaryt A)"
+      max_weight_kg: 10
+      price_eur: 5.88
+      delivery_days: [3, 5]
+      tracking: true
+      options:
+        - name: "Zadeklarowana wartość do 500 PLN"
+          price_eur: 2.71
+    - name: "Pocztex Kurier (format L)"
+      max_weight_kg: 20
+      price_eur: 4.75
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Ubezpieczenie do 500 PLN"
-          price_eur: 1.16
-    - name: "Pocztex Kurier48"
-      max_weight_kg: 10
-      price_eur: 4.64
-      delivery_days: [2, 3]
-      tracking: true
-    - name: "Pocztex Kurier48"
+        - name: "Ubezpieczenie do 50 000 PLN"
+          price_eur: 0.34
+    - name: "Pocztex Kurier (format XL)"
       max_weight_kg: 20
-      price_eur: 5.80
+      price_eur: 6.33
       delivery_days: [2, 3]
       tracking: true
+      options:
+        - name: "Ubezpieczenie do 50 000 PLN"
+          price_eur: 0.34
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Strefa 10"
+        countries: ["FR", "ES", "NL", "AT", "IE", "LU", "SE", "DK", "RO", "GR", "BG", "HR", "SI", "LT", "LV", "EE", "CY", "MT", "IS"]
         rates:
-          - name: "Paczka zagraniczna"
-            max_weight_kg: 0.5
-            price_eur: 5.80
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 1
+            price_eur: 14.24
             delivery_days: [4, 10]
             tracking: true
-          - name: "Paczka zagraniczna"
+          - name: "Paczka zagraniczna ekonomiczna"
             max_weight_kg: 2
-            price_eur: 9.28
+            price_eur: 15.82
             delivery_days: [4, 10]
             tracking: true
-            options:
-              - name: "Ubezpieczenie"
-                price_eur: 2.32
-          - name: "Paczka zagraniczna"
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 3
+            price_eur: 17.18
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 4
+            price_eur: 19.21
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
             max_weight_kg: 5
-            price_eur: 13.92
+            price_eur: 21.47
             delivery_days: [4, 10]
             tracking: true
-          - name: "Paczka zagraniczna"
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 6
+            price_eur: 21.92
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 7
+            price_eur: 22.38
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 8
+            price_eur: 23.05
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 9
+            price_eur: 23.51
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
             max_weight_kg: 10
-            price_eur: 18.56
+            price_eur: 24.18
+            delivery_days: [4, 10]
+            tracking: true
+      - name: "Strefa 11"
+        countries: ["IT", "BE", "PT", "CH", "GB", "NO", "FI", "HU", "LI"]
+        rates:
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 1
+            price_eur: 14.24
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 2
+            price_eur: 15.82
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 3
+            price_eur: 17.18
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 4
+            price_eur: 19.21
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 5
+            price_eur: 21.47
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 6
+            price_eur: 24.41
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 7
+            price_eur: 25.09
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 8
+            price_eur: 26.90
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 9
+            price_eur: 28.70
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 10
+            price_eur: 30.74
+            delivery_days: [4, 10]
+            tracking: true
+      - name: "Strefa 12"
+        countries: ["CZ", "SK"]
+        rates:
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 1
+            price_eur: 8.14
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 2
+            price_eur: 9.04
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 3
+            price_eur: 9.49
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 4
+            price_eur: 10.17
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 5
+            price_eur: 10.40
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 6
+            price_eur: 11.07
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 7
+            price_eur: 11.53
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 8
+            price_eur: 12.21
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 9
+            price_eur: 12.88
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 10
+            price_eur: 13.34
+            delivery_days: [4, 10]
+            tracking: true
+      - name: "Strefa 13"
+        countries: ["DE"]
+        rates:
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 1
+            price_eur: 11.75
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 2
+            price_eur: 13.11
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 3
+            price_eur: 14.24
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 4
+            price_eur: 16.05
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 5
+            price_eur: 18.08
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 6
+            price_eur: 18.99
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 7
+            price_eur: 20.34
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 8
+            price_eur: 21.92
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 9
+            price_eur: 22.38
+            delivery_days: [4, 10]
+            tracking: true
+          - name: "Paczka zagraniczna ekonomiczna"
+            max_weight_kg: 10
+            price_eur: 23.28
             delivery_days: [4, 10]
             tracking: true

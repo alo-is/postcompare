@@ -5,72 +5,109 @@ operator:
   currency: "EUR"
   website: "https://www.laposte.fr"
   logo: "la-poste-fr.svg"
-  last_updated: "2026-01-01"
+  last_updated: "2027-01-01"
+  sources:
+    - title: "Tarifs courrier et colis 2027 - Départ France métropolitaine (cahier global particuliers)"
+      url: "https://www.laposte.fr/ecom/occ/smartedit//medias/sys_master/pdf/haf/h70/33417433645086/Tarifs%20courrier%20et%20colis%202027%20-%20D%C3%A9part%20France%20m%C3%A9tropolitaine/Tarifs-courrier-et-colis-2027-D-part-France-m-tropolitaine.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Tarifs Colissimo 2026 & 2027 France et International"
+      url: "https://www.laposte.fr/tarif-colissimo"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Les principaux tarifs postaux lettres et timbres"
+      url: "https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
 
 letters:
   domestic:
     - name: "Lettre verte"
       max_weight_g: 20
-      price_eur: 1.52
+      price_eur: 1.67
       delivery_days: [2, 4]
       options:
         - name: "Lettre suivie"
           price_eur: 0.50
         - name: "Recommandé R1"
-          price_eur: 3.00
+          price_eur: 4.80
         - name: "Recommandé R2"
-          price_eur: 4.15
+          price_eur: 6.05
         - name: "Recommandé R1 + AR"
-          price_eur: 4.15
+          price_eur: 6.30
         - name: "Recommandé R2 + AR"
-          price_eur: 5.30
+          price_eur: 7.55
     - name: "Lettre verte"
       max_weight_g: 100
-      price_eur: 3.10
+      price_eur: 3.34
       delivery_days: [2, 4]
       options:
         - name: "Lettre suivie"
           price_eur: 0.50
         - name: "Recommandé R1"
-          price_eur: 3.00
-        - name: "Recommandé R2"
-          price_eur: 4.15
+          price_eur: 5.00
         - name: "Recommandé R1 + AR"
-          price_eur: 4.15
-        - name: "Recommandé R2 + AR"
-          price_eur: 5.30
+          price_eur: 6.50
     - name: "Lettre verte"
       max_weight_g: 250
-      price_eur: 5.24
+      price_eur: 5.76
       delivery_days: [2, 4]
       options:
         - name: "Lettre suivie"
           price_eur: 0.50
         - name: "Recommandé R1"
-          price_eur: 3.00
+          price_eur: 4.43
         - name: "Recommandé R2"
-          price_eur: 4.15
+          price_eur: 5.59
         - name: "Recommandé R1 + AR"
-          price_eur: 4.15
+          price_eur: 5.93
         - name: "Recommandé R2 + AR"
-          price_eur: 5.30
+          price_eur: 7.09
     - name: "Lettre verte"
       max_weight_g: 500
-      price_eur: 7.41
+      price_eur: 7.98
       delivery_days: [2, 4]
       options:
         - name: "Lettre suivie"
           price_eur: 0.50
         - name: "Recommandé R1"
-          price_eur: 3.00
+          price_eur: 3.99
+        - name: "Recommandé R2"
+          price_eur: 5.09
+        - name: "Recommandé R1 + AR"
+          price_eur: 5.49
+        - name: "Recommandé R2 + AR"
+          price_eur: 6.59
     - name: "Lettre verte"
       max_weight_g: 1000
-      price_eur: 9.29
+      price_eur: 10.13
       delivery_days: [2, 4]
+      options:
+        - name: "Lettre suivie"
+          price_eur: 0.50
+        - name: "Recommandé R1"
+          price_eur: 3.64
+        - name: "Recommandé R2"
+          price_eur: 4.79
+        - name: "Recommandé R1 + AR"
+          price_eur: 5.14
+        - name: "Recommandé R2 + AR"
+          price_eur: 6.29
     - name: "Lettre verte"
       max_weight_g: 2000
-      price_eur: 11.14
+      price_eur: 12.26
       delivery_days: [2, 4]
+      options:
+        - name: "Lettre suivie"
+          price_eur: 0.50
+        - name: "Recommandé R1"
+          price_eur: 4.05
+        - name: "Recommandé R2"
+          price_eur: 5.18
+        - name: "Recommandé R1 + AR"
+          price_eur: 5.55
+        - name: "Recommandé R2 + AR"
+          price_eur: 6.68
   international:
     zones:
       - name: "Europe"
@@ -78,190 +115,315 @@ letters:
         rates:
           - name: "Lettre internationale"
             max_weight_g: 20
-            price_eur: 2.25
+            price_eur: 2.45
             delivery_days: [3, 7]
             options:
               - name: "Recommandé International"
-                price_eur: 5.00
+                price_eur: 5.05
           - name: "Lettre internationale"
             max_weight_g: 100
-            price_eur: 4.85
+            price_eur: 5.25
             delivery_days: [3, 7]
             options:
               - name: "Recommandé International"
-                price_eur: 5.00
+                price_eur: 5.05
           - name: "Lettre internationale"
             max_weight_g: 250
-            price_eur: 11.65
+            price_eur: 12.55
             delivery_days: [3, 7]
             options:
               - name: "Recommandé International"
-                price_eur: 5.00
+                price_eur: 5.05
           - name: "Lettre internationale"
             max_weight_g: 500
-            price_eur: 16.60
+            price_eur: 18.00
             delivery_days: [3, 7]
+            options:
+              - name: "Recommandé International"
+                price_eur: 5.05
+          - name: "Lettre internationale"
+            max_weight_g: 1000
+            price_eur: 31.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Recommandé International"
+                price_eur: 5.05
+          - name: "Lettre internationale"
+            max_weight_g: 2000
+            price_eur: 44.00
+            delivery_days: [3, 7]
+            options:
+              - name: "Recommandé International"
+                price_eur: 5.05
 
 parcels:
   domestic:
     - name: "Colissimo (en ligne)"
       max_weight_kg: 0.25
-      price_eur: 5.49
+      price_eur: 5.79
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
     - name: "Colissimo (en ligne)"
       max_weight_kg: 0.5
-      price_eur: 7.59
+      price_eur: 7.99
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
     - name: "Colissimo (en ligne)"
       max_weight_kg: 0.75
-      price_eur: 9.29
+      price_eur: 9.79
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
     - name: "Colissimo (en ligne)"
       max_weight_kg: 1
-      price_eur: 9.59
+      price_eur: 10.09
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
     - name: "Colissimo (en ligne)"
       max_weight_kg: 2
-      price_eur: 11.19
+      price_eur: 11.79
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
     - name: "Colissimo (en ligne)"
       max_weight_kg: 5
-      price_eur: 17.39
+      price_eur: 18.29
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
     - name: "Colissimo (en ligne)"
       max_weight_kg: 10
-      price_eur: 25.29
+      price_eur: 26.69
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
     - name: "Colissimo (en ligne)"
       max_weight_kg: 15
-      price_eur: 31.99
+      price_eur: 33.79
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
     - name: "Colissimo (en ligne)"
       max_weight_kg: 30
-      price_eur: 39.59
+      price_eur: 41.79
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Assurance ad valorem"
-          price_eur: 1.50
-        - name: "Contre-signature"
-          price_eur: 1.00
+        - name: "Recommandation R1 (contre signature)"
+          price_eur: 3.50
+        - name: "Recommandation R2 (contre signature)"
+          price_eur: 5.30
   international:
     zones:
       - name: "Europe"
-        countries: ["DE", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+        countries: ["DE", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "IE", "LU", "SE", "DK", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "LI"]
         rates:
           - name: "Colissimo International"
             max_weight_kg: 0.5
-            price_eur: 14.99
+            price_eur: 15.79
             delivery_days: [3, 5]
             tracking: true
             options:
-              - name: "Assurance ad valorem"
-                price_eur: 2.50
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
           - name: "Colissimo International"
             max_weight_kg: 1
-            price_eur: 19.39
+            price_eur: 20.39
             delivery_days: [3, 5]
             tracking: true
             options:
-              - name: "Assurance ad valorem"
-                price_eur: 2.50
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
           - name: "Colissimo International"
             max_weight_kg: 2
-            price_eur: 22.19
+            price_eur: 23.39
             delivery_days: [3, 5]
             tracking: true
             options:
-              - name: "Assurance ad valorem"
-                price_eur: 2.50
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
           - name: "Colissimo International"
             max_weight_kg: 5
-            price_eur: 28.59
+            price_eur: 30.19
             delivery_days: [3, 5]
             tracking: true
             options:
-              - name: "Assurance ad valorem"
-                price_eur: 2.50
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
           - name: "Colissimo International"
             max_weight_kg: 10
-            price_eur: 46.99
+            price_eur: 49.59
             delivery_days: [3, 5]
             tracking: true
             options:
-              - name: "Assurance ad valorem"
-                price_eur: 2.50
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 15
+            price_eur: 71.69
+            delivery_days: [3, 5]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
           - name: "Colissimo International"
             max_weight_kg: 30
-            price_eur: 87.99
+            price_eur: 92.79
             delivery_days: [3, 5]
             tracking: true
             options:
-              - name: "Assurance ad valorem"
-                price_eur: 2.50
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
       - name: "Royaume-Uni"
         countries: ["GB"]
         rates:
           - name: "Colissimo International"
             max_weight_kg: 0.5
-            price_eur: 17.99
+            price_eur: 19.79
             delivery_days: [4, 7]
             tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
           - name: "Colissimo International"
             max_weight_kg: 1
-            price_eur: 22.39
+            price_eur: 24.39
             delivery_days: [4, 7]
             tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 2
+            price_eur: 27.39
+            delivery_days: [4, 7]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
           - name: "Colissimo International"
             max_weight_kg: 5
-            price_eur: 31.59
+            price_eur: 34.19
             delivery_days: [4, 7]
             tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 10
+            price_eur: 53.59
+            delivery_days: [4, 7]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 15
+            price_eur: 75.69
+            delivery_days: [4, 7]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 30
+            price_eur: 96.79
+            delivery_days: [4, 7]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+      - name: "Zone B (Norvège)"
+        countries: ["NO"]
+        rates:
+          - name: "Colissimo International"
+            max_weight_kg: 0.5
+            price_eur: 24.99
+            delivery_days: [3, 8]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 1
+            price_eur: 29.79
+            delivery_days: [3, 8]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 2
+            price_eur: 32.69
+            delivery_days: [3, 8]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 5
+            price_eur: 41.89
+            delivery_days: [3, 8]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 10
+            price_eur: 69.49
+            delivery_days: [3, 8]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 15
+            price_eur: 93.99
+            delivery_days: [3, 8]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00
+          - name: "Colissimo International"
+            max_weight_kg: 20
+            price_eur: 114.99
+            delivery_days: [3, 8]
+            tracking: true
+            options:
+              - name: "Assurance ad valorem (par tranche de 100 €)"
+                price_eur: 1.00

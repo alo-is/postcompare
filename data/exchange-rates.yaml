@@ -1,38 +1,36 @@
 # Exchange rates to EUR for non-eurozone countries
 # Used during data collection to convert local prices to EUR
-# Rates from ECB reference rates, collected on the date indicated
+# Inverse of the ECB euro reference rates published on the date indicated
+# https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml
 
 rates:
   GBP:
-    rate_to_eur: 1.16
-    date: "2026-04-01"
+    rate_to_eur: 1.19449
+    date: "2026-12-24"
   CHF:
-    rate_to_eur: 0.97
-    date: "2026-04-01"
+    rate_to_eur: 1.08120
+    date: "2026-12-24"
   SEK:
-    rate_to_eur: 0.089
-    date: "2026-04-01"
+    rate_to_eur: 0.08898
+    date: "2026-12-24"
   DKK:
-    rate_to_eur: 0.134
-    date: "2026-04-01"
+    rate_to_eur: 0.13378
+    date: "2026-12-24"
   NOK:
-    rate_to_eur: 0.085
-    date: "2026-04-01"
+    rate_to_eur: 0.09377
+    date: "2026-12-24"
   PLN:
-    rate_to_eur: 0.232
-    date: "2026-04-01"
+    rate_to_eur: 0.22602
+    date: "2026-12-24"
   CZK:
-    rate_to_eur: 0.040
-    date: "2026-04-01"
+    rate_to_eur: 0.04083
+    date: "2026-12-24"
   RON:
-    rate_to_eur: 0.201
-    date: "2026-04-01"
+    rate_to_eur: 0.18695
+    date: "2026-12-24"
   HUF:
-    rate_to_eur: 0.0025
-    date: "2026-04-01"
-  BGN:
-    rate_to_eur: 0.511
-    date: "2026-04-01"
+    rate_to_eur: 0.0027354
+    date: "2026-12-24"
   ISK:
-    rate_to_eur: 0.0066
-    date: "2026-04-01"
+    rate_to_eur: 0.0073638
+    date: "2026-12-24"

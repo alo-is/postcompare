@@ -6,7 +6,7 @@ announcements:
     effective_date: "2027-01-01"
     source:
       url: "https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres-2027"
-      retrieved_at: "2026-09-27"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
         product: { fr: "Lettre verte 20 g", en: "Green letter 20 g", de: "Grüner Brief 20 g" }
@@ -19,13 +19,13 @@ announcements:
         availability: "published"
         new_price_eur: 1.63
       - type: "price_change"
-        product: { fr: "Lettre verte suivie", en: "Tracked green letter", de: "Sendungsverfolgter grüner Brief" }
+        product: { fr: "Lettre verte suivie 20 g", en: "Tracked green letter 20 g", de: "Sendungsverfolgter grüner Brief 20 g" }
         availability: "published"
         old_price_eur: 2.02
         new_price_eur: 2.17
         percentage_change: 7.4
       - type: "price_change"
-        product: { fr: "Services Plus", en: "Services Plus", de: "Services Plus" }
+        product: { fr: "Lettre Services Plus 20 g", en: "Services Plus letter 20 g", de: "Brief Services Plus 20 g" }
         availability: "published"
         old_price_eur: 3.47
         new_price_eur: 3.67
@@ -37,7 +37,7 @@ announcements:
         new_price_eur: 1.70
         percentage_change: 6.25
       - type: "price_change"
-        product: { fr: "Lettre recommandée R1", en: "Registered letter R1", de: "Einschreiben R1" }
+        product: { fr: "Lettre recommandée R1 20 g", en: "Registered letter R1 20 g", de: "Einschreiben R1 20 g" }
         availability: "published"
         old_price_eur: 6.11
         new_price_eur: 6.47
@@ -45,22 +45,48 @@ announcements:
       - type: "price_change"
         product: { fr: "Lettre internationale 20 g", en: "International letter 20 g", de: "Internationaler Brief 20 g" }
         availability: "published"
+        old_price_eur: 2.25
         new_price_eur: 2.45
+        percentage_change: 8.89
   - country: "FR"
     operator_id: "la-poste-fr"
     scope: "consumer"
     status: "confirmed"
     effective_date: "2027-01-01"
     source:
-      url: "https://www.arcep.fr/uploads/tx_gsavis/26-1295.pdf"
-      retrieved_at: "2026-11-16"
+      url: "https://www.laposte.fr/tarif-colissimo"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
-        product: { fr: "Colissimo ordinaire 0–250 g (hors affranchissement en ligne)", en: "Colissimo standard parcel 0–250 g (excluding online postage)", de: "Colissimo Standardpaket 0–250 g (ohne Online-Frankierung)" }
+        product: { fr: "Colissimo France à domicile, 250 g", en: "Colissimo France home delivery, 250 g", de: "Colissimo Frankreich, Hauszustellung, 250 g" }
         availability: "published"
         old_price_eur: 5.49
         new_price_eur: 5.79
         percentage_change: 5.46
+      - type: "price_change"
+        product: { fr: "Colissimo France en point de retrait, 250 g", en: "Colissimo France pick-up point, 250 g", de: "Colissimo Frankreich, Abholstelle, 250 g" }
+        availability: "published"
+        old_price_eur: 4.79
+        new_price_eur: 5.09
+        percentage_change: 6.26
+      - type: "price_change"
+        product: { fr: "Colissimo vers l’UE et la Suisse, 500 g", en: "Colissimo to the EU and Switzerland, 500 g", de: "Colissimo in die EU und die Schweiz, 500 g" }
+        availability: "published"
+        old_price_eur: 14.99
+        new_price_eur: 15.79
+        percentage_change: 5.34
+      - type: "price_change"
+        product: { fr: "Colissimo vers le Royaume-Uni, 500 g", en: "Colissimo to the United Kingdom, 500 g", de: "Colissimo in das Vereinigte Königreich, 500 g" }
+        availability: "published"
+        old_price_eur: 18.99
+        new_price_eur: 19.79
+        percentage_change: 4.21
+      - type: "price_change"
+        product: { fr: "Colissimo vers l’outre-mer (zone OM 1), 500 g", en: "Colissimo to French overseas territories (zone OM 1), 500 g", de: "Colissimo in die französischen Überseegebiete (Zone OM 1), 500 g" }
+        availability: "published"
+        old_price_eur: 12.02
+        new_price_eur: 11.42
+        percentage_change: -4.99
   - country: "DE"
     operator_id: "deutsche-post-de"
     scope: "consumer"
@@ -68,12 +94,12 @@ announcements:
     effective_date: "2027-01-01"
     source:
       url: "https://www.deutschepost.de/de/a/aenderungen2027.html"
-      retrieved_at: "2026-11-16"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "announcement"
         product: { fr: "Approbation réglementaire", en: "Regulatory approval", de: "Regulatorische Genehmigung" }
         availability: "published"
-        details: { fr: "Prix publiés sous réserve de l’approbation définitive de la Bundesnetzagentur", en: "Prices published subject to final approval by the Bundesnetzagentur", de: "Alle Preise vorbehaltlich der abschließenden Genehmigung durch die Bundesnetzagentur" }
+        details: { fr: "Tarifs approuvés provisoirement par la Bundesnetzagentur le 18 décembre 2026 ; décision définitive possible au printemps 2027", en: "Rates provisionally approved by the Bundesnetzagentur on 18 December 2026; a final decision could follow in spring 2027", de: "Entgelte am 18. Dezember 2026 von der Bundesnetzagentur vorläufig genehmigt; endgültige Entscheidung im Frühjahr 2027 möglich" }
       - type: "price_change"
         product: { fr: "Standardbrief jusqu’à 20 g", en: "Standardbrief up to 20 g", de: "Standardbrief bis 20 g" }
         availability: "published"
@@ -145,18 +171,27 @@ announcements:
         old_price_eur: 10.49
         new_price_eur: 12.49
         percentage_change: 19.07
-  - country: "DE"
-    operator_id: "deutsche-post-de"
-    scope: "consumer"
-    status: "confirmed"
-    effective_date: "2027-01-01"
-    source:
-      url: "https://www.deutschepost.de/de/b/brief-national2027_Aenderungen.html"
-      retrieved_at: "2026-09-27"
-    changes:
       - type: "product_removed"
         product: { fr: "Maxibrief avec supplément (national)", en: "Maxibrief with surcharge (domestic)", de: "Maxibrief mit Zusatzentgelt (national)" }
-        availability: "not_published"
+        availability: "published"
+      - type: "price_change"
+        product: { fr: "DHL Päckchen M au guichet (désormais 1 kg, suivi inclus ; en ligne 5,19 €)", en: "DHL Päckchen M at the counter (now 1 kg, tracking included; online €5.19)", de: "DHL Päckchen M in der Filiale (neu bis 1 kg, mit Sendungsverfolgung; online 5,19 €)" }
+        availability: "published"
+        old_price_eur: 5.19
+        new_price_eur: 5.79
+        percentage_change: 11.56
+      - type: "price_change"
+        product: { fr: "DHL Paket jusqu’à 20 kg au guichet (en ligne 19,99 €)", en: "DHL Paket up to 20 kg at the counter (online €19.99)", de: "DHL Paket bis 20 kg in der Filiale (online 19,99 €)" }
+        availability: "published"
+        old_price_eur: 18.99
+        new_price_eur: 20.99
+        percentage_change: 10.53
+      - type: "price_change"
+        product: { fr: "DHL Paket jusqu’à 31,5 kg au guichet (en ligne 24,99 €)", en: "DHL Paket up to 31.5 kg at the counter (online €24.99)", de: "DHL Paket bis 31,5 kg in der Filiale (online 24,99 €)" }
+        availability: "published"
+        old_price_eur: 23.99
+        new_price_eur: 25.99
+        percentage_change: 8.34
   - country: "DK"
     operator_id: "postnord-dk"
     scope: "business"
@@ -177,72 +212,74 @@ announcements:
     effective_date: "2027-01-01"
     source:
       url: "https://site.post.ch/de/ueber-uns/anpassung-angebot-briefe-und-pakete"
-      retrieved_at: "2026-11-16"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
         product: { fr: "Courrier A, lettre standard 1–50 g (CHF 1.20 → 1.40 ; jusqu’ici 1–100 g)", en: "A-Mail standard letter 1–50 g (CHF 1.20 → 1.40; previously 1–100 g)", de: "A-Post Standardbrief 1–50 g (CHF 1.20 → 1.40; bisher 1–100 g)" }
         availability: "published"
-        old_price_eur: 1.164
-        new_price_eur: 1.358
+        old_price_eur: 1.2974
+        new_price_eur: 1.5137
         percentage_change: 16.67
       - type: "price_change"
         product: { fr: "Courrier B, lettre standard 1–50 g (CHF 1.00 → 1.10)", en: "B-Mail standard letter 1–50 g (CHF 1.00 → 1.10)", de: "B-Post Standardbrief 1–50 g (CHF 1.00 → 1.10)" }
         availability: "published"
-        old_price_eur: 0.97
-        new_price_eur: 1.067
+        old_price_eur: 1.0812
+        new_price_eur: 1.1893
         percentage_change: 10.0
       - type: "price_change"
         product: { fr: "Courrier A, grande lettre 1–1000 g (CHF 2.50 → 2.75)", en: "A-Mail large letter 1–1000 g (CHF 2.50 → 2.75)", de: "A-Post Grossbrief 1–1000 g (CHF 2.50 → 2.75)" }
         availability: "published"
-        old_price_eur: 2.425
-        new_price_eur: 2.6675
+        old_price_eur: 2.7030
+        new_price_eur: 2.9733
         percentage_change: 10.0
       - type: "price_change"
         product: { fr: "Courrier B, grande lettre 1–1000 g (CHF 2.00 → 2.25)", en: "B-Mail large letter 1–1000 g (CHF 2.00 → 2.25)", de: "B-Post Grossbrief 1–1000 g (CHF 2.00 → 2.25)" }
         availability: "published"
-        old_price_eur: 1.94
-        new_price_eur: 2.1825
+        old_price_eur: 2.1624
+        new_price_eur: 2.4327
         percentage_change: 12.5
       - type: "price_change"
         product: { fr: "Recommandé jusqu’au format B5 (CHF 6.80 → 7.00)", en: "Registered letter up to B5 (CHF 6.80 → 7.00)", de: "Einschreiben bis Format B5 (CHF 6.80 → 7.00)" }
         availability: "published"
-        old_price_eur: 6.596
-        new_price_eur: 6.79
+        old_price_eur: 7.3522
+        new_price_eur: 7.5684
         percentage_change: 2.94
       - type: "price_change"
         product: { fr: "Lettre standard internationale Europe 1–20 g (CHF 1.90 → 2.00)", en: "International standard letter Europe 1–20 g (CHF 1.90 → 2.00)", de: "Standardbrief International Europa 1–20 g (CHF 1.90 → 2.00)" }
         availability: "published"
-        old_price_eur: 1.843
-        new_price_eur: 1.94
+        old_price_eur: 2.0543
+        new_price_eur: 2.1624
         percentage_change: 5.26
       - type: "price_change"
         product: { fr: "Grande lettre internationale Europe 1–100 g (CHF 4.30 → 4.50)", en: "International large letter Europe 1–100 g (CHF 4.30 → 4.50)", de: "Grossbrief International Europa 1–100 g (CHF 4.30 → 4.50)" }
         availability: "published"
-        old_price_eur: 4.171
-        new_price_eur: 4.365
+        old_price_eur: 4.6492
+        new_price_eur: 4.8654
         percentage_change: 4.65
       - type: "product_removed"
         product: { fr: "Maxibrief International", en: "Maxibrief International", de: "Maxibrief International" }
         availability: "published"
         details: { fr: "Format supprimé ; les documents de plus de 1 kg passent par Kleinwaren International", en: "Format withdrawn; documents over 1 kg move to Kleinwaren International", de: "Format aufgehoben; Dokumente über 1 kg als Kleinwaren International" }
-  - country: "CH"
-    operator_id: "la-poste-suisse-ch"
-    scope: "consumer"
-    status: "confirmed"
-    effective_date: "2027-01-01"
-    source:
-      url: "https://site.post.ch/fr/notre-profil/actualites/nouveaux-prix-pour-les-lettres-a-partir-de-2027"
-      retrieved_at: "2026-09-27"
-    changes:
-      - type: "product_changed"
-        product: { fr: "Courrier A Plus et Recommandé", en: "A Mail Plus and Registered", de: "A-Post Plus und Einschreiben" }
+      - type: "price_change"
+        product: { fr: "Courrier A Plus jusqu’au format B5 (CHF 3.90 → 4.10)", en: "A Mail Plus up to B5 (CHF 3.90 → 4.10)", de: "A-Post Plus bis Format B5 (CHF 3.90 → 4.10)" }
         availability: "published"
-        details: { fr: "Supplément relevé de CHF 0.20", en: "Surcharge raised by CHF 0.20", de: "Zuschlag steigt um CHF 0.20" }
+        old_price_eur: 4.2167
+        new_price_eur: 4.4329
+        percentage_change: 5.13
+      - type: "price_change"
+        product: { fr: "Courrier B, lettre midi 51–500 g (CHF 1.40 → 1.35)", en: "B-Mail midi letter 51–500 g (CHF 1.40 → 1.35)", de: "B-Post Midibrief 51–500 g (CHF 1.40 → 1.35)" }
+        availability: "published"
+        old_price_eur: 1.5137
+        new_price_eur: 1.4596
+        percentage_change: -3.57
       - type: "product_introduced"
-        product: { fr: "Lettre volumineuse (CHF 4.20)", en: "Bulky letter (CHF 4.20)", de: "Volumenbrief (CHF 4.20)" }
+        product: { fr: "Lettre volumineuse jusqu’à 500 g et 5 cm (CHF 5.20)", en: "Bulky letter up to 500 g and 5 cm (CHF 5.20)", de: "Volumenbrief bis 500 g und 5 cm (CHF 5.20)" }
         availability: "published"
-        new_price_eur: 4.074
-        details: { fr: "CHF 4.20, suivi inclus, converti au taux du dépôt de 0,97 EUR/CHF", en: "CHF 4.20 with tracking, converted at the repository rate of 0.97 EUR/CHF", de: "CHF 4.20 inkl. Sendungsverfolgung, umgerechnet zum Datensatzkurs von 0,97 EUR/CHF" }
+        new_price_eur: 5.6222
+        details: { fr: "Suivi inclus ; CHF 4.20 si l’envoi est déjà affranchi avec code-barres", en: "Tracking included; CHF 4.20 if already franked with a barcode", de: "Inkl. Sendungsverfolgung; CHF 4.20, wenn bereits frankiert und mit Barcode versehen" }
+      - type: "product_removed"
+        product: { fr: "SameDay pour les particuliers", en: "SameDay for private customers", de: "SameDay für Privatkundinnen und -kunden" }
+        availability: "published"
   - country: "LI"
     operator_id: "liechtenstein-post-li"
     scope: "consumer"
@@ -250,38 +287,56 @@ announcements:
     effective_date: "2027-01-01"
     source:
       url: "https://post.li/wp-content/uploads/2026/10/Anpassungen-der-Dienstleistungen-der-Liechtensteinischen-Post-per-01.01.2027.pdf"
-      retrieved_at: "2026-11-16"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
         product: { fr: "Courrier A, lettre standard 1–50 g (CHF 1.20 → 1.40 ; jusqu’ici 1–100 g)", en: "A-Mail standard letter 1–50 g (CHF 1.20 → 1.40; previously 1–100 g)", de: "A-Post Standardbrief 1–50 g (CHF 1.20 → 1.40; bisher 1–100 g)" }
         availability: "published"
-        old_price_eur: 1.164
-        new_price_eur: 1.358
+        old_price_eur: 1.2974
+        new_price_eur: 1.5137
         percentage_change: 16.67
       - type: "price_change"
         product: { fr: "Courrier B, lettre standard 1–50 g (CHF 1.00 → 1.10)", en: "B-Mail standard letter 1–50 g (CHF 1.00 → 1.10)", de: "B-Post Standardbrief 1–50 g (CHF 1.00 → 1.10)" }
         availability: "published"
-        old_price_eur: 0.97
-        new_price_eur: 1.067
+        old_price_eur: 1.0812
+        new_price_eur: 1.1893
         percentage_change: 10.0
       - type: "price_change"
         product: { fr: "Lettre standard internationale Europe 1–20 g (CHF 1.90 → 2.00)", en: "International standard letter Europe 1–20 g (CHF 1.90 → 2.00)", de: "Standardbrief International Europa 1–20 g (CHF 1.90 → 2.00)" }
         availability: "published"
-        old_price_eur: 1.843
-        new_price_eur: 1.94
+        old_price_eur: 2.0543
+        new_price_eur: 2.1624
         percentage_change: 5.26
       - type: "price_change"
         product: { fr: "PostPac Economy jusqu’à 2 kg (CHF 8.50 → 9.00)", en: "PostPac Economy up to 2 kg (CHF 8.50 → 9.00)", de: "PostPac Economy bis 2 kg (CHF 8.50 → 9.00)" }
         availability: "published"
-        old_price_eur: 8.245
-        new_price_eur: 8.73
+        old_price_eur: 9.1902
+        new_price_eur: 9.7308
         percentage_change: 5.88
       - type: "price_change"
         product: { fr: "PostPac Economy jusqu’à 5 kg (CHF 10.00 → 10.50)", en: "PostPac Economy up to 5 kg (CHF 10.00 → 10.50)", de: "PostPac Economy bis 5 kg (CHF 10.00 → 10.50)" }
         availability: "published"
-        old_price_eur: 9.7
-        new_price_eur: 10.185
+        old_price_eur: 10.8120
+        new_price_eur: 11.3526
         percentage_change: 5.0
+      - type: "price_change"
+        product: { fr: "PostPac Economy jusqu’à 10 kg (CHF 11.50 → 12.00)", en: "PostPac Economy up to 10 kg (CHF 11.50 → 12.00)", de: "PostPac Economy bis 10 kg (CHF 11.50 → 12.00)" }
+        availability: "published"
+        old_price_eur: 12.4338
+        new_price_eur: 12.9744
+        percentage_change: 4.35
+      - type: "price_change"
+        product: { fr: "Recommandé jusqu’au format B4 (CHF 6.80 → 7.00)", en: "Registered letter up to B4 (CHF 6.80 → 7.00)", de: "Einschreiben bis Format B4 (CHF 6.80 → 7.00)" }
+        availability: "published"
+        old_price_eur: 7.3522
+        new_price_eur: 7.5684
+        percentage_change: 2.94
+      - type: "price_change"
+        product: { fr: "Supplément recommandé international (CHF 6.50 → 6.80)", en: "International registered surcharge (CHF 6.50 → 6.80)", de: "Einschreiben International, Aufpreis (CHF 6.50 → 6.80)" }
+        availability: "published"
+        old_price_eur: 7.0278
+        new_price_eur: 7.3522
+        percentage_change: 4.62
   - country: "NO"
     operator_id: "posten-norge-no"
     scope: "consumer"
@@ -289,38 +344,195 @@ announcements:
     effective_date: "2027-01-01"
     source:
       url: "https://www.posten.no/priser-2027/utskriftsvennlige-prislister-2027/Priser-post-betalt-med-frimerker_01012027.pdf"
-      retrieved_at: "2026-11-16"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
         product: { fr: "Petite lettre Norvège (NOK 28 → 29)", en: "Small letter, Norway (NOK 28 → 29)", de: "Kleiner Brief Norwegen (NOK 28 → 29)" }
         availability: "published"
-        old_price_eur: 2.38
-        new_price_eur: 2.465
+        old_price_eur: 2.6256
+        new_price_eur: 2.7193
         percentage_change: 3.57
       - type: "price_change"
         product: { fr: "Grande lettre Norvège (NOK 46 → 49)", en: "Large letter, Norway (NOK 46 → 49)", de: "Großer Brief Norwegen (NOK 46 → 49)" }
         availability: "published"
-        old_price_eur: 3.91
-        new_price_eur: 4.165
+        old_price_eur: 4.3134
+        new_price_eur: 4.5947
         percentage_change: 6.52
+      - type: "price_change"
+        product: { fr: "Très grande lettre Norvège (NOK 69 → 73)", en: "Extra-large letter, Norway (NOK 69 → 73)", de: "Extragroßer Brief Norwegen (NOK 69 → 73)" }
+        availability: "published"
+        old_price_eur: 6.4701
+        new_price_eur: 6.8452
+        percentage_change: 5.8
       - type: "price_change"
         product: { fr: "Petite lettre Europe (NOK 37 → 39)", en: "Small letter, Europe (NOK 37 → 39)", de: "Kleiner Brief Europa (NOK 37 → 39)" }
         availability: "published"
-        old_price_eur: 3.145
-        new_price_eur: 3.315
+        old_price_eur: 3.4695
+        new_price_eur: 3.6570
         percentage_change: 5.41
       - type: "price_change"
         product: { fr: "Grande lettre Europe (NOK 60 → 63)", en: "Large letter, Europe (NOK 60 → 63)", de: "Großer Brief Europa (NOK 60 → 63)" }
         availability: "published"
-        old_price_eur: 5.1
-        new_price_eur: 5.355
+        old_price_eur: 5.6262
+        new_price_eur: 5.9075
         percentage_change: 5.0
+      - type: "price_change"
+        product: { fr: "Très grande lettre Europe (NOK 109 → 115)", en: "Extra-large letter, Europe (NOK 109 → 115)", de: "Extragroßer Brief Europa (NOK 109 → 115)" }
+        availability: "published"
+        old_price_eur: 10.2209
+        new_price_eur: 10.7835
+        percentage_change: 5.5
       - type: "price_change"
         product: { fr: "Petite lettre reste du monde (NOK 44 → 47)", en: "Small letter, rest of world (NOK 44 → 47)", de: "Kleiner Brief übrige Welt (NOK 44 → 47)" }
         availability: "published"
-        old_price_eur: 3.74
-        new_price_eur: 3.995
+        old_price_eur: 4.1259
+        new_price_eur: 4.4072
         percentage_change: 6.82
+  - country: "NO"
+    operator_id: "posten-norge-no"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.posten.no/priser-2027/utskriftsvennlige-prislister-2027/Priser-Norgespakke_01012027.pdf"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Petit colis Norgespakke jusqu’à 5 kg (NOK 76 → 78)", en: "Small Norgespakke parcel up to 5 kg (NOK 76 → 78)", de: "Kleines Norgespakke-Paket bis 5 kg (NOK 76 → 78)" }
+        availability: "published"
+        old_price_eur: 7.1265
+        new_price_eur: 7.3141
+        percentage_change: 2.63
+  - country: "NO"
+    operator_id: "posten-norge-no"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-03-01"
+    source:
+      url: "https://www.posten.no/priser-2027/prissoner-pakke-utland"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "product_changed"
+        product: { fr: "Zones tarifaires des colis internationaux", en: "International parcel price zones", de: "Tarifzonen für Auslandspakete" }
+        availability: "published"
+        details: { fr: "23 pays hors d’Europe changent de zone tarifaire ; mesure reportée du 1er janvier au 1er mars 2027", en: "23 countries outside Europe move to another price zone; postponed from 1 January to 1 March 2027", de: "23 Länder außerhalb Europas wechseln die Tarifzone; vom 1. Januar auf den 1. März 2027 verschoben" }
+  - country: "SE"
+    operator_id: "postnord-se"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://news.cision.com/se/postnord-sverige/r/nya-portopriser-fran-1-januari-2027,c4428486"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre Suède 50 g (SEK 22 → 24)", en: "Letter, Sweden 50 g (SEK 22 → 24)", de: "Brief Schweden 50 g (SEK 22 → 24)" }
+        availability: "published"
+        old_price_eur: 1.9576
+        new_price_eur: 2.1355
+        percentage_change: 9.09
+      - type: "price_change"
+        product: { fr: "Lettre Suède 100 g (SEK 44 → 48)", en: "Letter, Sweden 100 g (SEK 44 → 48)", de: "Brief Schweden 100 g (SEK 44 → 48)" }
+        availability: "published"
+        old_price_eur: 3.9151
+        new_price_eur: 4.2710
+        percentage_change: 9.09
+      - type: "price_change"
+        product: { fr: "Lettre Suède 250 g (SEK 66 → 72)", en: "Letter, Sweden 250 g (SEK 66 → 72)", de: "Brief Schweden 250 g (SEK 66 → 72)" }
+        availability: "published"
+        old_price_eur: 5.8727
+        new_price_eur: 6.4066
+        percentage_change: 9.09
+      - type: "price_change"
+        product: { fr: "Lettre Suède 500 g (SEK 88 → 96)", en: "Letter, Sweden 500 g (SEK 88 → 96)", de: "Brief Schweden 500 g (SEK 88 → 96)" }
+        availability: "published"
+        old_price_eur: 7.8302
+        new_price_eur: 8.5421
+        percentage_change: 9.09
+      - type: "price_change"
+        product: { fr: "Lettre Suède 1 kg (SEK 132 → 120)", en: "Letter, Sweden 1 kg (SEK 132 → 120)", de: "Brief Schweden 1 kg (SEK 132 → 120)" }
+        availability: "published"
+        old_price_eur: 11.7454
+        new_price_eur: 10.6776
+        percentage_change: -9.09
+      - type: "price_change"
+        product: { fr: "Lettre Suède 2 kg (SEK 154 → 144)", en: "Letter, Sweden 2 kg (SEK 154 → 144)", de: "Brief Schweden 2 kg (SEK 154 → 144)" }
+        availability: "published"
+        old_price_eur: 13.7029
+        new_price_eur: 12.8131
+        percentage_change: -6.49
+  - country: "SE"
+    operator_id: "postnord-se"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30312?disposition=inline"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre internationale 50 g (SEK 44 → 48)", en: "International letter 50 g (SEK 44 → 48)", de: "Auslandsbrief 50 g (SEK 44 → 48)" }
+        availability: "published"
+        old_price_eur: 3.9151
+        new_price_eur: 4.2710
+        percentage_change: 9.09
+      - type: "price_change"
+        product: { fr: "Lettre internationale 100 g (SEK 66 → 72)", en: "International letter 100 g (SEK 66 → 72)", de: "Auslandsbrief 100 g (SEK 66 → 72)" }
+        availability: "published"
+        old_price_eur: 5.8727
+        new_price_eur: 6.4066
+        percentage_change: 9.09
+      - type: "price_change"
+        product: { fr: "Lettre internationale 250 g (SEK 110 → 120)", en: "International letter 250 g (SEK 110 → 120)", de: "Auslandsbrief 250 g (SEK 110 → 120)" }
+        availability: "published"
+        old_price_eur: 9.7878
+        new_price_eur: 10.6776
+        percentage_change: 9.09
+      - type: "price_change"
+        product: { fr: "Lettre internationale 500 g (SEK 140 → 160)", en: "International letter 500 g (SEK 140 → 160)", de: "Auslandsbrief 500 g (SEK 140 → 160)" }
+        availability: "published"
+        old_price_eur: 12.4572
+        new_price_eur: 14.2368
+        percentage_change: 14.29
+  - country: "SE"
+    operator_id: "postnord-se"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30266?disposition=inline"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Colis Service Point Suède 1 kg, au guichet (SEK 115 → 119)", en: "Service Point parcel, Sweden 1 kg, at the counter (SEK 115 → 119)", de: "Service-Point-Paket Schweden 1 kg, am Schalter (SEK 115 → 119)" }
+        availability: "published"
+        old_price_eur: 10.2327
+        new_price_eur: 10.5886
+        percentage_change: 3.48
+      - type: "price_change"
+        product: { fr: "Colis Service Point Suède 2 kg, au guichet (SEK 154 → 155)", en: "Service Point parcel, Sweden 2 kg, at the counter (SEK 154 → 155)", de: "Service-Point-Paket Schweden 2 kg, am Schalter (SEK 154 → 155)" }
+        availability: "published"
+        old_price_eur: 13.7029
+        new_price_eur: 13.7919
+        percentage_change: 0.65
+      - type: "price_change"
+        product: { fr: "Colis UE 1 kg, au guichet (SEK 379 → 398)", en: "Parcel, EU 1 kg, at the counter (SEK 379 → 398)", de: "Paket EU 1 kg, am Schalter (SEK 379 → 398)" }
+        availability: "published"
+        old_price_eur: 33.7234
+        new_price_eur: 35.4140
+        percentage_change: 5.01
+      - type: "price_change"
+        product: { fr: "Colis UE 5 kg, au guichet (SEK 565 → 593)", en: "Parcel, EU 5 kg, at the counter (SEK 565 → 593)", de: "Paket EU 5 kg, am Schalter (SEK 565 → 593)" }
+        availability: "published"
+        old_price_eur: 50.2737
+        new_price_eur: 52.7651
+        percentage_change: 4.96
+      - type: "price_change"
+        product: { fr: "Colis UE 10 kg, au guichet (SEK 801 → 841)", en: "Parcel, EU 10 kg, at the counter (SEK 801 → 841)", de: "Paket EU 10 kg, am Schalter (SEK 801 → 841)" }
+        availability: "published"
+        old_price_eur: 71.2730
+        new_price_eur: 74.8322
+        percentage_change: 4.99
   - country: "AT"
     operator_id: "osterreichische-post-at"
     scope: "consumer"
@@ -328,7 +540,7 @@ announcements:
     effective_date: "2027-01-01"
     source:
       url: "https://assets.post.at/-/media/Dokumente/De/AGB/PPV-Brief-International_01012027.pdf"
-      retrieved_at: "2026-11-16"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
         product: { fr: "Brief S international UE, Priority (0–20 g)", en: "International Brief S EU, Priority (0–20 g)", de: "Brief S International EU, PRIORITY (0–20 g)" }
@@ -360,88 +572,61 @@ announcements:
         old_price_eur: 2.20
         new_price_eur: 2.25
         percentage_change: 2.27
-  - country: "LV"
-    operator_id: "latvijas-pasts-lv"
+  - country: "AT"
+    operator_id: "osterreichische-post-at"
     scope: "consumer"
-    status: "preview"
-    effective_date: null
+    status: "confirmed"
+    effective_date: "2027-01-19"
     source:
-      url: "https://pasts.lv/en/services/useful/tariff-project-1"
-      retrieved_at: "2026-11-16"
-    changes:
-      - type: "announcement"
-        product: { fr: "Projet de tarifs 2027 du service universel", en: "2027 universal service tariff proposal", de: "Tarifentwurf 2027 für den Universaldienst" }
-        availability: "upcoming"
-        details: { fr: "Projet soumis au régulateur SPRK le 31 juillet 2026 ; tarifs non encore approuvés", en: "Proposal submitted to the SPRK regulator on 31 July 2026; tariffs not yet approved", de: "Am 31. Juli 2026 beim Regulierer SPRK eingereicht; Tarife noch nicht genehmigt" }
-  - country: "LV"
-    operator_id: "latvijas-pasts-lv"
-    scope: "consumer"
-    status: "preview"
-    effective_date: null
-    source:
-      url: "https://pasts.lv/pakalpojumi/tarifi-un-informacija/universala-pasta-pakalpojuma-tarifu-izmainas"
-      retrieved_at: "2026-09-27"
+      url: "https://assets.post.at/-/media/Dokumente/De/AGB/PPV-Paket-Oesterreich-19012027.pdf"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
-        product: { fr: "Lettre simple jusqu’à 20 g (projet, HT)", en: "Standard letter up to 20 g (proposal, excl. VAT)", de: "Einfacher Brief bis 20 g (Entwurf, ohne MwSt.)" }
+        product: { fr: "Colis national jusqu’à 1 kg, péage poids lourds inclus", en: "Domestic parcel up to 1 kg, truck toll included", de: "Paket Österreich bis 1 kg, inkl. LKW-Maut" }
         availability: "published"
-        old_price_eur: 2.35
-        new_price_eur: 2.50
-        percentage_change: 6.38
-      - type: "price_change"
-        product: { fr: "Lettre recommandée jusqu’à 20 g (projet, HT)", en: "Registered letter up to 20 g (proposal, excl. VAT)", de: "Einschreiben bis 20 g (Entwurf, ohne MwSt.)" }
-        availability: "published"
-        old_price_eur: 3.79
-        new_price_eur: 4.87
-        percentage_change: 28.5
-      - type: "price_change"
-        product: { fr: "Lettre simple vers l’EEE jusqu’à 20 g (projet, HT)", en: "Standard letter to the EEA up to 20 g (proposal, excl. VAT)", de: "Einfacher Brief in den EWR bis 20 g (Entwurf, ohne MwSt.)" }
-        availability: "published"
-        old_price_eur: 3.00
-        new_price_eur: 3.25
-        percentage_change: 8.33
-  - country: "EE"
-    operator_id: "omniva-ee"
-    scope: "consumer"
-    status: "preview"
-    effective_date: null
-    source:
-      url: "https://www.omniva.ee/uudised/omniva-3-kvartali-tulemused-rahvusvahelise-transiidi-pakimaht-kasvas-31-baltikumi-pakiturgu-mojutasid-tollimuudatused/?action=article&article_id=786&article_token=news&is_mobile=false"
-      retrieved_at: "2026-11-16"
-    changes:
-      - type: "announcement"
-        product: { fr: "Tarification 2027 du service postal universel", en: "2027 universal postal service pricing", de: "Preisgestaltung 2027 für den Universalpostdienst" }
-        availability: "upcoming"
-        details: { fr: "Proposition soumise à l’autorité de la concurrence (Konkurentsiamet) en septembre 2026 ; prix non publiés", en: "Proposal submitted to the Competition Authority (Konkurentsiamet) in September 2026; prices not published", de: "Im September 2026 bei der Wettbewerbsbehörde (Konkurentsiamet) eingereicht; Preise nicht veröffentlicht" }
+        old_price_eur: 6.61
+        new_price_eur: 6.62
+        percentage_change: 0.15
+        details: { fr: "Le supplément péage passe de 0,29 € à 0,30 € par colis jusqu’à 10 kg", en: "The toll surcharge rises from €0.29 to €0.30 per parcel up to 10 kg", de: "Der LKW-Mautzuschlag steigt von 0,29 € auf 0,30 € je Paket bis 10 kg" }
   - country: "BE"
     operator_id: "bpost-be"
     scope: "consumer"
     status: "confirmed"
     effective_date: "2027-01-01"
     source:
-      url: "https://press.bpost.be/bpost-past-zijn-tarieven-aan-voor-2027"
-      retrieved_at: "2026-11-16"
+      url: "https://press.bnode.com/bpost-adapte-ses-tarifs-pour-2027"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
         product: { fr: "Timbre Non Prior, à l’unité (1,72 € par feuille de 10)", en: "Non Prior stamp, single (€1.72 each in a sheet of 10)", de: "Non-Prior-Briefmarke, einzeln (1,72 € im 10er-Bogen)" }
         availability: "published"
+        old_price_eur: 1.63
         new_price_eur: 1.77
+        percentage_change: 8.59
       - type: "price_change"
         product: { fr: "Timbre Prior, à l’unité (2,68 € par feuille de 5)", en: "Prior stamp, single (€2.68 each in a sheet of 5)", de: "Prior-Briefmarke, einzeln (2,68 € im 5er-Bogen)" }
         availability: "published"
+        old_price_eur: 2.52
         new_price_eur: 2.73
+        percentage_change: 8.33
       - type: "price_change"
         product: { fr: "Envoi recommandé, tarif résidentiel", en: "Registered item, residential rate", de: "Einschreiben, Privatkundentarif" }
         availability: "published"
+        old_price_eur: 9.8
         new_price_eur: 10.76
+        percentage_change: 9.8
       - type: "price_change"
         product: { fr: "Envoi normalisé vers l’Europe, à l’unité (3,24 € par feuille de 5)", en: "Standard-size item to Europe, single (€3.24 each in a sheet of 5)", de: "Standardsendung nach Europa, einzeln (3,24 € im 5er-Bogen)" }
         availability: "published"
+        old_price_eur: 3.07
         new_price_eur: 3.36
+        percentage_change: 9.45
       - type: "price_change"
         product: { fr: "Envoi normalisé vers le reste du monde, à l’unité", en: "Standard-size item to the rest of the world, single", de: "Standardsendung in die übrige Welt, einzeln" }
         availability: "published"
+        old_price_eur: 3.29
         new_price_eur: 3.58
+        percentage_change: 8.81
       - type: "price_change"
         product: { fr: "bpack 24h", en: "bpack 24h", de: "bpack 24h" }
         availability: "published"
@@ -452,6 +637,25 @@ announcements:
         product: { fr: "Clause d’inflation", en: "Inflation clause", de: "Inflationsklausel" }
         availability: "published"
         details: { fr: "Ajustement supplémentaire possible de 3 % maximum en cours d’année 2027 selon l’inflation ; colis internationaux prépayés inchangés", en: "A further adjustment of up to 3% is possible during 2027 depending on inflation; prepaid international parcels unchanged", de: "Je nach Inflation ist 2027 eine weitere Anpassung um höchstens 3 % möglich; vorausbezahlte internationale Pakete unverändert" }
+  - country: "BE"
+    operator_id: "bpost-be"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.bpost.be/fr/tarifs-particuliers-2027"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Colis national créé en ligne, à domicile, 0–2 kg", en: "Domestic parcel created online, home delivery, 0–2 kg", de: "Online erstelltes Inlandspaket, Hauszustellung, 0–2 kg" }
+        availability: "published"
+        old_price_eur: 7.1
+        new_price_eur: 7.4
+        percentage_change: 4.23
+      - type: "product_changed"
+        product: { fr: "Lettres et recommandés internationaux", en: "International letters and registered items", de: "Internationale Briefe und Einschreiben" }
+        availability: "published"
+        details: { fr: "Poids maximum ramené de 2 kg à 1 kg", en: "Maximum weight reduced from 2 kg to 1 kg", de: "Höchstgewicht von 2 kg auf 1 kg gesenkt" }
   - country: "NL"
     operator_id: "postnl-nl"
     scope: "consumer"
@@ -459,13 +663,386 @@ announcements:
     effective_date: "2027-01-01"
     source:
       url: "https://newsroom.postnl.nl/nl-NL/273887-postnl-maakt-nieuwe-postzegelprijs-per-1-januari-2027-bekend/"
-      retrieved_at: "2026-11-16"
+      retrieved_at: "2026-12-27"
     changes:
       - type: "price_change"
         product: { fr: "Timbre standard, lettre nationale (distribution en 2 jours)", en: "Standard stamp, domestic letter (2-day delivery)", de: "Standardbriefmarke, Inlandsbrief (Zustellung in 2 Tagen)" }
         availability: "published"
+        old_price_eur: 1.4
         new_price_eur: 1.52
+        percentage_change: 8.57
       - type: "announcement"
         product: { fr: "Priobrief et timbre de deuil prio", en: "Priobrief and priority mourning stamp", de: "Priobrief und Trauerbriefmarke prio" }
         availability: "published"
         details: { fr: "Inchangés à 3,95 € et 3,25 €", en: "Unchanged at €3.95 and €3.25", de: "Unverändert bei 3,95 € und 3,25 €" }
+  - country: "HU"
+    operator_id: "magyar-posta-hu"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.posta.hu/static/internet/download/Lapdijszabas_20270101-Hun_ONLINE.pdf"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre intérieure non prioritaire jusqu’à 50 g (HUF 305 → 330)", en: "Domestic non-priority letter up to 50 g (HUF 305 → 330)", de: "Inlandsbrief nicht prioritär bis 50 g (HUF 305 → 330)" }
+        availability: "published"
+        old_price_eur: 0.8343
+        new_price_eur: 0.9027
+        percentage_change: 8.2
+      - type: "price_change"
+        product: { fr: "Lettre intérieure prioritaire jusqu’à 50 g (HUF 440 → 475)", en: "Domestic priority letter up to 50 g (HUF 440 → 475)", de: "Inlandsbrief prioritär bis 50 g (HUF 440 → 475)" }
+        availability: "published"
+        old_price_eur: 1.2036
+        new_price_eur: 1.2993
+        percentage_change: 7.95
+      - type: "price_change"
+        product: { fr: "Lettre intérieure non prioritaire jusqu’à 500 g (HUF 920 → 995)", en: "Domestic non-priority letter up to 500 g (HUF 920 → 995)", de: "Inlandsbrief nicht prioritär bis 500 g (HUF 920 → 995)" }
+        availability: "published"
+        old_price_eur: 2.5166
+        new_price_eur: 2.7217
+        percentage_change: 8.15
+      - type: "price_change"
+        product: { fr: "Lettre intérieure prioritaire jusqu’à 500 g (HUF 1 260 → 1 360)", en: "Domestic priority letter up to 500 g (HUF 1,260 → 1,360)", de: "Inlandsbrief prioritär bis 500 g (HUF 1.260 → 1.360)" }
+        availability: "published"
+        old_price_eur: 3.4466
+        new_price_eur: 3.7201
+        percentage_change: 7.94
+      - type: "price_change"
+        product: { fr: "Supplément recommandé national, formulaire papier (HUF 905 → 980)", en: "Domestic registered surcharge, paper form (HUF 905 → 980)", de: "Einschreiben-Zuschlag Inland, Papierformular (HUF 905 → 980)" }
+        availability: "published"
+        old_price_eur: 2.4755
+        new_price_eur: 2.6807
+        percentage_change: 8.29
+      - type: "price_change"
+        product: { fr: "Lettre prioritaire Europe jusqu’à 50 g (HUF 1 440 → 1 555)", en: "Priority letter to Europe up to 50 g (HUF 1,440 → 1,555)", de: "Prioritätsbrief Europa bis 50 g (HUF 1.440 → 1.555)" }
+        availability: "published"
+        old_price_eur: 3.9390
+        new_price_eur: 4.2535
+        percentage_change: 7.99
+      - type: "price_change"
+        product: { fr: "Lettre prioritaire Europe jusqu’à 500 g (HUF 3 830 → 4 135)", en: "Priority letter to Europe up to 500 g (HUF 3,830 → 4,135)", de: "Prioritätsbrief Europa bis 500 g (HUF 3.830 → 4.135)" }
+        availability: "published"
+        old_price_eur: 10.4766
+        new_price_eur: 11.3109
+        percentage_change: 7.96
+      - type: "price_change"
+        product: { fr: "Colis postal international non prioritaire, zone 1, jusqu’à 1 kg (HUF 10 200 → 11 020)", en: "International non-priority parcel, zone 1, up to 1 kg (HUF 10,200 → 11,020)", de: "Internationales Postpaket nicht prioritär, Zone 1, bis 1 kg (HUF 10.200 → 11.020)" }
+        availability: "published"
+        old_price_eur: 27.9011
+        new_price_eur: 30.1441
+        percentage_change: 8.04
+  - country: "SI"
+    operator_id: "posta-slovenije-si"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.posta.si/ceniki"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre standard nationale (timbre A)", en: "Domestic standard letter (A stamp)", de: "Standardbrief Inland (Marke A)" }
+        availability: "published"
+        old_price_eur: 1.00
+        new_price_eur: 1.09
+        percentage_change: 9.0
+      - type: "price_change"
+        product: { fr: "Lettre ordinaire nationale jusqu’à 50 g (timbre B)", en: "Domestic ordinary letter up to 50 g (B stamp)", de: "Gewöhnlicher Inlandsbrief bis 50 g (Marke B)" }
+        availability: "published"
+        old_price_eur: 1.30
+        new_price_eur: 1.41
+        percentage_change: 8.46
+      - type: "price_change"
+        product: { fr: "Lettre recommandée nationale jusqu’à 20 g (prix total)", en: "Domestic registered letter up to 20 g (total price)", de: "Einschreibebrief Inland bis 20 g (Gesamtpreis)" }
+        availability: "published"
+        old_price_eur: 3.05
+        new_price_eur: 3.17
+        percentage_change: 3.93
+      - type: "price_change"
+        product: { fr: "Lettre ordinaire internationale jusqu’à 50 g (timbre D)", en: "International ordinary letter up to 50 g (D stamp)", de: "Gewöhnlicher Auslandsbrief bis 50 g (Marke D)" }
+        availability: "published"
+        old_price_eur: 2.21
+        new_price_eur: 2.34
+        percentage_change: 5.88
+      - type: "price_change"
+        product: { fr: "Colis national jusqu’à 2 kg", en: "Domestic parcel up to 2 kg", de: "Inlandspaket bis 2 kg" }
+        availability: "published"
+        old_price_eur: 5.94
+        new_price_eur: 6.20
+        percentage_change: 4.38
+      - type: "price_change"
+        product: { fr: "Colis national de plus de 5 kg à 10 kg", en: "Domestic parcel over 5 kg up to 10 kg", de: "Inlandspaket über 5 kg bis 10 kg" }
+        availability: "published"
+        old_price_eur: 8.34
+        new_price_eur: 8.10
+        percentage_change: -2.88
+      - type: "price_change"
+        product: { fr: "Colis vers l’UE jusqu’à 2 kg", en: "Parcel to the EU up to 2 kg", de: "Paket in die EU bis 2 kg" }
+        availability: "published"
+        old_price_eur: 16.31
+        new_price_eur: 15.30
+        percentage_change: -6.19
+      - type: "product_removed"
+        product: { fr: "Lettre ordinaire internationale de plus de 1 kg à 2 kg", en: "International ordinary letter over 1 kg up to 2 kg", de: "Gewöhnlicher Auslandsbrief über 1 kg bis 2 kg" }
+        availability: "published"
+  - country: "SK"
+    operator_id: "slovenska-posta-sk"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.teleoff.gov.sk/files/urad/odbory-oddelenia/odbor-regulacie-postovych-sluzieb/statna-regulacia/regulacia-cien/medzinarodny-styk/opatrenie-c-2-ms-2026.pdf"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "announcement"
+        product: { fr: "Nouveaux prix plafonds réglementés du service universel international", en: "New regulated price caps for the international universal service", de: "Neue regulierte Höchstpreise für den internationalen Universaldienst" }
+        availability: "published"
+        details: { fr: "Plafonds pour l’Europe hors Tchéquie : lettre jusqu’à 50 g 3,20 € → 3,30 €, recommandée jusqu’à 50 g 7,20 € → 7,80 €, colis jusqu’à 5 kg 30,00 € → 31,50 €. Ce sont des maxima, pas nécessairement les prix pratiqués.", en: "Caps for Europe excluding Czechia: letter up to 50 g €3.20 → €3.30, registered letter up to 50 g €7.20 → €7.80, parcel up to 5 kg €30.00 → €31.50. These are maximums, not necessarily the prices charged.", de: "Höchstpreise für Europa ohne Tschechien: Brief bis 50 g 3,20 € → 3,30 €, Einschreiben bis 50 g 7,20 € → 7,80 €, Paket bis 5 kg 30,00 € → 31,50 €. Es handelt sich um Obergrenzen, nicht unbedingt um die tatsächlichen Preise." }
+  - country: "LV"
+    operator_id: "latvijas-pasts-lv"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://pasts.lv/media/3752/download/PASTS_2027_IEK_TARIFI_LV.pdf?v=3"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre simple nationale jusqu’à 20 g", en: "Domestic standard letter up to 20 g", de: "Einfacher Inlandsbrief bis 20 g" }
+        availability: "published"
+        old_price_eur: 2.35
+        new_price_eur: 2.45
+        percentage_change: 4.26
+      - type: "price_change"
+        product: { fr: "Lettre simple nationale de 21 à 100 g", en: "Domestic standard letter, 21–100 g", de: "Einfacher Inlandsbrief, 21–100 g" }
+        availability: "published"
+        old_price_eur: 2.60
+        new_price_eur: 2.90
+        percentage_change: 11.54
+      - type: "price_change"
+        product: { fr: "Lettre simple nationale de 101 à 500 g", en: "Domestic standard letter, 101–500 g", de: "Einfacher Inlandsbrief, 101–500 g" }
+        availability: "published"
+        old_price_eur: 4.20
+        new_price_eur: 5.50
+        percentage_change: 30.95
+      - type: "price_change"
+        product: { fr: "Lettre recommandée nationale jusqu’à 20 g", en: "Domestic registered letter up to 20 g", de: "Inlandseinschreiben bis 20 g" }
+        availability: "published"
+        old_price_eur: 3.79
+        new_price_eur: 4.82
+        percentage_change: 27.18
+      - type: "price_change"
+        product: { fr: "Colis national recommandé jusqu’à 1 kg", en: "Domestic registered parcel up to 1 kg", de: "Eingeschriebenes Inlandspaket bis 1 kg" }
+        availability: "published"
+        old_price_eur: 7.01
+        new_price_eur: 6.22
+        percentage_change: -11.27
+      - type: "product_changed"
+        product: { fr: "Lettres contenant des documents", en: "Letters containing documents", de: "Briefe mit Dokumenten" }
+        availability: "published"
+        details: { fr: "Poids maximal ramené de 2 kg à 1 kg ; épaisseur maximale portée de 2 à 3 cm", en: "Maximum weight reduced from 2 kg to 1 kg; maximum thickness raised from 2 to 3 cm", de: "Höchstgewicht von 2 kg auf 1 kg gesenkt; maximale Dicke von 2 auf 3 cm erhöht" }
+  - country: "LV"
+    operator_id: "latvijas-pasts-lv"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://pasts.lv/media/3753/download/PASTS_2027_PAR_TARIFI_LV.pdf?v=3"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre simple vers l’EEE jusqu’à 20 g", en: "Standard letter to the EEA up to 20 g", de: "Einfacher Brief in den EWR bis 20 g" }
+        availability: "published"
+        old_price_eur: 3.00
+        new_price_eur: 3.20
+        percentage_change: 6.67
+      - type: "price_change"
+        product: { fr: "Lettre simple hors EEE jusqu’à 20 g", en: "Standard letter outside the EEA up to 20 g", de: "Einfacher Brief außerhalb des EWR bis 20 g" }
+        availability: "published"
+        old_price_eur: 4.41
+        new_price_eur: 4.55
+        percentage_change: 3.17
+  - country: "LT"
+    operator_id: "lietuvos-pastas-lt"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP_tarifai_2027-01-01.pdf"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre recommandée nationale jusqu’à 50 g", en: "Domestic registered letter up to 50 g", de: "Inlandseinschreiben bis 50 g" }
+        availability: "published"
+        old_price_eur: 3.60
+        new_price_eur: 4.30
+        percentage_change: 19.44
+      - type: "price_change"
+        product: { fr: "Lettre nationale de 51 à 500 g", en: "Domestic letter, 51–500 g", de: "Inlandsbrief, 51–500 g" }
+        availability: "published"
+        old_price_eur: 1.95
+        new_price_eur: 2.30
+        percentage_change: 17.95
+      - type: "price_change"
+        product: { fr: "Lettre vers l’Allemagne jusqu’à 20 g", en: "Letter to Germany up to 20 g", de: "Brief nach Deutschland bis 20 g" }
+        availability: "published"
+        old_price_eur: 2.30
+        new_price_eur: 2.45
+        percentage_change: 6.52
+      - type: "price_change"
+        product: { fr: "Lettre vers la France jusqu’à 20 g", en: "Letter to France up to 20 g", de: "Brief nach Frankreich bis 20 g" }
+        availability: "published"
+        old_price_eur: 2.35
+        new_price_eur: 2.50
+        percentage_change: 6.38
+      - type: "price_change"
+        product: { fr: "Colis postal national jusqu’à 1 kg", en: "Domestic postal parcel up to 1 kg", de: "Inlandspostpaket bis 1 kg" }
+        availability: "published"
+        old_price_eur: 4.50
+        new_price_eur: 5.35
+        percentage_change: 18.89
+  - country: "LT"
+    operator_id: "lietuvos-pastas-lt"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.post.lt/lt/apie-mus/naujienos/keiciasi-paslaugos-pasirasytinai-salygos"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "product_changed"
+        product: { fr: "Colis international « Pasirašytinai (siuntinys L) »", en: "International parcel “Pasirašytinai (siuntinys L)”", de: "Auslandspaket „Pasirašytinai (siuntinys L)“" }
+        availability: "published"
+        details: { fr: "Renommé « Pašto siuntinys » ; suivi conservé, preuve de livraison désormais en option (gratuite jusqu’à 10 kg, 2,24 € TTC au-delà)", en: "Renamed “Pašto siuntinys”; tracking kept, proof of delivery now optional (free up to 10 kg, €2.24 incl. VAT above)", de: "Umbenannt in „Pašto siuntinys“; Sendungsverfolgung bleibt, Zustellnachweis künftig optional (bis 10 kg kostenlos, darüber 2,24 € inkl. MwSt.)" }
+  - country: "EE"
+    operator_id: "omniva-ee"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-02-01"
+    source:
+      url: "https://www.omniva.ee/wp-content/uploads/sites/7/2026/08/UUS-01.10.2026-hinnakiri-universaalse-postiteenuse-kiri-era-ee-2026.pdf"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "product_removed"
+        product: { fr: "Lettre maxi recommandée internationale de 1 001 à 2 000 g", en: "International registered maxi letter, 1,001–2,000 g", de: "Internationaler eingeschriebener Maxibrief, 1.001–2.000 g" }
+        availability: "published"
+        details: { fr: "Tarif supprimé à partir du 1er février 2027", en: "Rate withdrawn from 1 February 2027", de: "Tarif entfällt ab 1. Februar 2027" }
+  - country: "EE"
+    operator_id: "omniva-ee"
+    scope: "consumer"
+    status: "preview"
+    effective_date: null
+    source:
+      url: "https://www.omniva.ee/uudised/omniva-3-kvartali-tulemused-rahvusvahelise-transiidi-pakimaht-kasvas-31-baltikumi-pakiturgu-mojutasid-tollimuudatused/"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "announcement"
+        product: { fr: "Tarification 2027 du service postal universel", en: "2027 universal postal service pricing", de: "Preisgestaltung 2027 für den Universalpostdienst" }
+        availability: "upcoming"
+        details: { fr: "Proposition soumise à l’autorité de la concurrence (Konkurentsiamet) en septembre 2026 ; prix non publiés", en: "Proposal submitted to the Competition Authority (Konkurentsiamet) in September 2026; prices not published", de: "Im September 2026 bei der Wettbewerbsbehörde (Konkurentsiamet) eingereicht; Preise nicht veröffentlicht" }
+  - country: "PL"
+    operator_id: "poczta-polska-pl"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.poczta-polska.pl/news/zmiany-w-zagranicznych-przesylkach-listowych-od-1-stycznia-2027-r/"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "product_changed"
+        product: { fr: "Lettres internationales recommandées et à valeur déclarée", en: "International registered and insured letters", de: "Internationale Einschreiben und Wertbriefe" }
+        availability: "published"
+        details: { fr: "Documents et correspondance uniquement, marchandises interdites ; 1 kg et 3 cm d’épaisseur au maximum", en: "Documents and correspondence only, no goods; maximum 1 kg and 3 cm thick", de: "Nur Dokumente und Korrespondenz, keine Waren; höchstens 1 kg und 3 cm Dicke" }
+      - type: "product_changed"
+        product: { fr: "Lettres internationales ordinaires", en: "International ordinary letters", de: "Gewöhnliche internationale Briefe" }
+        availability: "published"
+        details: { fr: "Documents : 1 kg et 3 cm d’épaisseur au maximum ; marchandises : toujours jusqu’à 2 kg", en: "Documents: maximum 1 kg and 3 cm thick; goods: still up to 2 kg", de: "Dokumente: höchstens 1 kg und 3 cm Dicke; Waren: weiterhin bis 2 kg" }
+      - type: "product_removed"
+        product: { fr: "Coupons-réponse internationaux", en: "International Reply Coupons", de: "Internationale Antwortscheine" }
+        availability: "published"
+        details: { fr: "Retirés ; échange contre des timbres possible jusqu’au 31 décembre 2026", en: "Withdrawn; exchange for stamps possible until 31 December 2026", de: "Eingestellt; Umtausch gegen Briefmarken bis 31. Dezember 2026 möglich" }
+  - country: "RO"
+    operator_id: "posta-romana-ro"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://www.posta-romana.ro/cnpr-data/_editor/files/01_ANEXA_-TARIFE_UNIVERSALE_INTERNE_SI_INTERNATIONALE_01_01_2027.pdf"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre nationale jusqu’à 100 g (RON 5,50 → 8,00)", en: "Domestic letter up to 100 g (RON 5.50 → 8.00)", de: "Inlandsbrief bis 100 g (RON 5,50 → 8,00)" }
+        availability: "published"
+        old_price_eur: 1.0282
+        new_price_eur: 1.4956
+        percentage_change: 45.45
+      - type: "price_change"
+        product: { fr: "Lettre nationale 100–500 g (RON 6,00 → 9,00)", en: "Domestic letter 100–500 g (RON 6.00 → 9.00)", de: "Inlandsbrief 100–500 g (RON 6,00 → 9,00)" }
+        availability: "published"
+        old_price_eur: 1.1217
+        new_price_eur: 1.6825
+        percentage_change: 50.0
+      - type: "price_change"
+        product: { fr: "Lettre internationale jusqu’à 100 g (RON 16,00 → 18,00)", en: "International letter up to 100 g (RON 16.00 → 18.00)", de: "Internationaler Brief bis 100 g (RON 16,00 → 18,00)" }
+        availability: "published"
+        old_price_eur: 2.9912
+        new_price_eur: 3.3651
+        percentage_change: 12.5
+      - type: "price_change"
+        product: { fr: "Recommandé international, supplément (RON 16,00 → 18,00)", en: "International registered mail surcharge (RON 16.00 → 18.00)", de: "Einschreiben international, Zuschlag (RON 16,00 → 18,00)" }
+        availability: "published"
+        old_price_eur: 2.9912
+        new_price_eur: 3.3651
+        percentage_change: 12.5
+      - type: "price_change"
+        product: { fr: "Colis national 10 kg (RON 19,00 → 27,50)", en: "Domestic parcel 10 kg (RON 19.00 → 27.50)", de: "Inlandspaket 10 kg (RON 19,00 → 27,50)" }
+        availability: "published"
+        old_price_eur: 3.5520
+        new_price_eur: 5.1411
+        percentage_change: 44.74
+      - type: "product_changed"
+        product: { fr: "Colis national", en: "Domestic parcel", de: "Inlandspaket" }
+        availability: "published"
+        details: { fr: "Les deux forfaits (14 et 19 RON) sont remplacés par 12,50 RON plus 1,50 RON par kilogramme entamé", en: "The two flat rates (RON 14 and 19) are replaced by RON 12.50 plus RON 1.50 per kilogram or part thereof", de: "Die beiden Pauschalpreise (14 und 19 RON) werden durch 12,50 RON plus 1,50 RON je angefangenes Kilogramm ersetzt" }
+  - country: "BG"
+    operator_id: "balgarski-poshti-bg"
+    scope: "consumer"
+    status: "confirmed"
+    effective_date: "2027-01-01"
+    source:
+      url: "https://bgpost.bg/news/messages/7770"
+      retrieved_at: "2026-12-27"
+    changes:
+      - type: "price_change"
+        product: { fr: "Lettre nationale non prioritaire jusqu’à 50 g", en: "Domestic non-priority letter up to 50 g", de: "Inlandsbrief ohne Vorrang bis 50 g" }
+        availability: "published"
+        new_price_eur: 0.55
+      - type: "price_change"
+        product: { fr: "Lettre non prioritaire vers l’Europe jusqu’à 20 g", en: "Non-priority letter to Europe up to 20 g", de: "Brief ohne Vorrang nach Europa bis 20 g" }
+        availability: "published"
+        new_price_eur: 1.35
+      - type: "price_change"
+        product: { fr: "Recommandé national (supplément)", en: "Domestic registered mail (surcharge)", de: "Einschreiben Inland (Zuschlag)" }
+        availability: "published"
+        new_price_eur: 0.55
+      - type: "price_change"
+        product: { fr: "Colis national jusqu’à 1 kg, entre localités différentes", en: "Domestic parcel up to 1 kg, between different localities", de: "Inlandspaket bis 1 kg, zwischen verschiedenen Orten" }
+        availability: "published"
+        new_price_eur: 2.15
+      - type: "product_introduced"
+        product: { fr: "Preuve de livraison pour les colis internationaux (1,45 €)", en: "Proof of delivery for international parcels (€1.45)", de: "Zustellnachweis für internationale Pakete (1,45 €)" }
+        availability: "published"
+        new_price_eur: 1.45
+      - type: "product_changed"
+        product: { fr: "Colis internationaux", en: "International parcels", de: "Internationale Pakete" }
+        availability: "published"
+        details: { fr: "Poids maximal abaissé de 31,5 kg à 20 kg", en: "Maximum weight reduced from 31.5 kg to 20 kg", de: "Höchstgewicht von 31,5 kg auf 20 kg gesenkt" }
+      - type: "product_changed"
+        product: { fr: "Lettres et petits paquets", en: "Letters and small packets", de: "Briefe und Kleinpakete" }
+        availability: "published"
+        details: { fr: "Documents limités à 1 kg ; marchandises en petit paquet jusqu’à 2 kg. Les livres partent désormais en petit paquet ou en colis", en: "Documents limited to 1 kg; goods sent as small packets up to 2 kg. Books must now be sent as small packets or parcels", de: "Dokumente bis höchstens 1 kg; Waren als Kleinpaket bis 2 kg. Bücher werden nun als Kleinpaket oder Paket versandt" }
+      - type: "product_removed"
+        product: { fr: "Coupons-réponse internationaux", en: "International reply coupons", de: "Internationale Antwortscheine" }
+        availability: "published"
+        details: { fr: "Fin de la vente et de l’échange", en: "Sale and exchange discontinued", de: "Verkauf und Umtausch eingestellt" }

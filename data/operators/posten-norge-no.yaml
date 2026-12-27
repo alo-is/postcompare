@@ -5,115 +5,348 @@ operator:
   currency: "NOK"
   website: "https://www.posten.no"
   logo: "posten-norge-no.svg"
-  last_updated: "2026-02-01"
+  last_updated: "2027-01-01"
   sources:
-    - title: "Posten Norge stamp price list 2026"
-      url: "https://www.posten.no/priser/utskriftsvennlige-prislister-2026/Priser-post-betalt-med-frimerker_01022026.pdf"
-      retrieved_at: "2026-08-10"
-      effective_from: "2026-02-01"
+    - title: "Priser for post frankert med frimerker 2027"
+      url: "https://www.posten.no/priser-2027/utskriftsvennlige-prislister-2027/Priser-post-betalt-med-frimerker_01012027.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Priser for rekommanderte brev 2027"
+      url: "https://www.posten.no/priser-2027/utskriftsvennlige-prislister-2027/Priser-Rekommanderte-brev_01012027.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Priser for Norgespakke 2027"
+      url: "https://www.posten.no/priser-2027/utskriftsvennlige-prislister-2027/Priser-Norgespakke_01012027.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Prissoner Pakke Utland 2027"
+      url: "https://www.posten.no/priser-2027/prissoner-pakke-utland"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
 
 letters:
   domestic:
     - name: "Brev Lite (format)"
       max_weight_g: 50
-      price_eur: 2.38
+      price_eur: 2.72
       delivery_days: [2, 5]
       options:
         - name: "Rekommandert"
-          price_eur: 7.65
+          price_eur: 18.29
     - name: "Brev Stort (format)"
       max_weight_g: 350
-      price_eur: 3.91
+      price_eur: 4.59
       delivery_days: [2, 5]
       options:
         - name: "Rekommandert"
-          price_eur: 7.65
+          price_eur: 18.19
     - name: "Brev Ekstra Stort (format)"
       max_weight_g: 2000
-      price_eur: 5.87
+      price_eur: 6.85
       delivery_days: [2, 5]
+      options:
+        - name: "Rekommandert"
+          price_eur: 21.57
   international:
     zones:
       - name: "Europe"
         countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
         rates:
-          - name: "Brev til Europa"
+          - name: "Brev Lite til Europa (format)"
             max_weight_g: 50
-            price_eur: 3.15
+            price_eur: 3.66
             delivery_days: [4, 10]
             options:
               - name: "Rekommandert internasjonalt"
-                price_eur: 7.65
-          - name: "Brev til Europa"
-            max_weight_g: 100
-            price_eur: 3.91
+                price_eur: 26.44
+          - name: "Brev Stort til Europa (format)"
+            max_weight_g: 350
+            price_eur: 5.91
             delivery_days: [4, 10]
-          - name: "Brev til Europa"
+            options:
+              - name: "Rekommandert internasjonalt"
+                price_eur: 26.44
+          - name: "Brev Ekstra Stort til Europa (format)"
             max_weight_g: 2000
-            price_eur: 5.95
+            price_eur: 10.78
             delivery_days: [4, 10]
 
 parcels:
   domestic:
-    - name: "Norgespakke"
-      max_weight_kg: 0.5
-      price_eur: 5.95
-      delivery_days: [2, 4]
-      tracking: true
-      options:
-        - name: "Forsikring opptil 5000 NOK"
-          price_eur: 3.40
-    - name: "Norgespakke"
-      max_weight_kg: 1
-      price_eur: 7.65
-      delivery_days: [2, 4]
-      tracking: true
-      options:
-        - name: "Forsikring opptil 5000 NOK"
-          price_eur: 3.40
-    - name: "Norgespakke"
+    - name: "Norgespakke liten (posten.no)"
       max_weight_kg: 5
-      price_eur: 10.20
-      delivery_days: [2, 4]
+      price_eur: 7.31
+      delivery_days: [2, 5]
       tracking: true
-      options:
-        - name: "Forsikring opptil 5000 NOK"
-          price_eur: 3.40
-    - name: "Norgespakke"
+    - name: "Norgespakke stor (posten.no)"
       max_weight_kg: 10
-      price_eur: 12.75
-      delivery_days: [2, 4]
+      price_eur: 13.13
+      delivery_days: [1, 5]
       tracking: true
-    - name: "Norgespakke"
+    - name: "Norgespakke stor (posten.no)"
+      max_weight_kg: 25
+      price_eur: 23.54
+      delivery_days: [1, 5]
+      tracking: true
+    - name: "Norgespakke stor (posten.no)"
       max_weight_kg: 35
-      price_eur: 17.00
-      delivery_days: [2, 4]
+      price_eur: 31.41
+      delivery_days: [1, 5]
       tracking: true
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Zone 1"
+        countries: ["DE", "SE", "DK", "FI", "LT", "LV", "EE"]
         rates:
-          - name: "Pakke til Europa"
-            max_weight_kg: 0.5
-            price_eur: 14.45
-            delivery_days: [4, 8]
-            tracking: true
-          - name: "Pakke til Europa"
-            max_weight_kg: 2
-            price_eur: 21.25
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 1
+            price_eur: 19.69
             delivery_days: [4, 8]
             tracking: true
             options:
-              - name: "Forsikring"
-                price_eur: 5.10
-          - name: "Pakke til Europa"
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 2
+            price_eur: 21.10
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
             max_weight_kg: 5
-            price_eur: 29.75
+            price_eur: 25.32
             delivery_days: [4, 8]
             tracking: true
-          - name: "Pakke til Europa"
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
             max_weight_kg: 10
-            price_eur: 42.50
+            price_eur: 32.35
             delivery_days: [4, 8]
             tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 15
+            price_eur: 39.38
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 20
+            price_eur: 46.42
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+      - name: "Zone 2"
+        countries: ["BE", "NL", "AT", "LU", "PL", "CZ", "HU", "BG", "HR", "SK"]
+        rates:
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 1
+            price_eur: 22.50
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 2
+            price_eur: 24.38
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 5
+            price_eur: 30.01
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 10
+            price_eur: 39.38
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 15
+            price_eur: 48.76
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 20
+            price_eur: 58.14
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+      - name: "Zone 3"
+        countries: ["FR", "PT", "CH", "IE", "RO", "SI", "CY", "MT", "LI"]
+        rates:
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 1
+            price_eur: 25.32
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 2
+            price_eur: 27.66
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 5
+            price_eur: 34.69
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 10
+            price_eur: 46.42
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 15
+            price_eur: 58.14
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 20
+            price_eur: 69.86
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+      - name: "Zone 4"
+        countries: ["ES", "IT", "GB", "GR"]
+        rates:
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 1
+            price_eur: 28.60
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 2
+            price_eur: 31.04
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 5
+            price_eur: 38.35
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 10
+            price_eur: 50.54
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 15
+            price_eur: 62.73
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 20
+            price_eur: 74.92
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+      - name: "Zone 6"
+        countries: ["IS"]
+        rates:
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 1
+            price_eur: 34.69
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 2
+            price_eur: 40.60
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 5
+            price_eur: 58.32
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 10
+            price_eur: 87.86
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 15
+            price_eur: 117.40
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34
+          - name: "Pakke Utland (posten.no)"
+            max_weight_kg: 20
+            price_eur: 146.94
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Leveringsbekreftelse (POD)"
+                price_eur: 2.34

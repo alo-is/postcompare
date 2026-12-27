@@ -6,6 +6,14 @@ operator:
   website: "https://www.correos.es"
   logo: "correos-es.svg"
   last_updated: "2026-01-01"
+  sources:
+    - title: "Tarifas Correos 2026 - Península y Baleares"
+      url: "https://www.correos.es/content/dam/correos/documentos/atc/tarifas/2026/Tarifas_Correos_2026_Peninsula_y_Baleares.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-01-01"
+    - title: "Correos - Zonas internacionales"
+      url: "https://www.correos.es/es/es/particulares/enviar/enviar-al-extranjero/zonas-internacionales"
+      retrieved_at: "2026-12-27"
 
 letters:
   domestic:
@@ -22,39 +30,39 @@ letters:
       delivery_days: [2, 3]
       options:
         - name: "Certificado"
-          price_eur: 4.97
+          price_eur: 4.78
     - name: "Carta ordinaria"
       max_weight_g: 100
       price_eur: 1.75
       delivery_days: [2, 3]
       options:
         - name: "Certificado"
-          price_eur: 5.57
+          price_eur: 4.78
     - name: "Carta ordinaria"
       max_weight_g: 500
       price_eur: 3.70
       delivery_days: [2, 3]
       options:
         - name: "Certificado"
-          price_eur: 7.52
+          price_eur: 4.78
     - name: "Carta ordinaria"
       max_weight_g: 1000
       price_eur: 6.90
       delivery_days: [2, 3]
       options:
         - name: "Certificado"
-          price_eur: 10.72
+          price_eur: 4.78
     - name: "Carta ordinaria"
       max_weight_g: 2000
       price_eur: 7.45
       delivery_days: [2, 3]
       options:
         - name: "Certificado"
-          price_eur: 11.27
+          price_eur: 4.78
   international:
     zones:
-      - name: "Europe"
-        countries: ["FR", "DE", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Europe 1"
+        countries: ["FR", "DE", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "IS", "LI"]
         rates:
           - name: "Carta internacional"
             max_weight_g: 20
@@ -69,35 +77,80 @@ letters:
             delivery_days: [3, 7]
             options:
               - name: "Certificado internacional"
-                price_eur: 5.45
+                price_eur: 5.15
           - name: "Carta internacional"
             max_weight_g: 100
             price_eur: 3.10
             delivery_days: [3, 7]
             options:
               - name: "Certificado internacional"
-                price_eur: 6.25
+                price_eur: 5.15
           - name: "Carta internacional"
             max_weight_g: 500
             price_eur: 7.40
             delivery_days: [3, 7]
             options:
               - name: "Certificado internacional"
-                price_eur: 11.55
+                price_eur: 5.15
           - name: "Carta internacional"
             max_weight_g: 1000
             price_eur: 14.00
             delivery_days: [3, 7]
             options:
               - name: "Certificado internacional"
-                price_eur: 18.15
+                price_eur: 5.15
           - name: "Carta internacional"
             max_weight_g: 2000
             price_eur: 22.10
             delivery_days: [3, 7]
             options:
               - name: "Certificado internacional"
-                price_eur: 26.25
+                price_eur: 5.15
+      - name: "Europe 2"
+        countries: ["CY", "MT"]
+        rates:
+          - name: "Carta internacional"
+            max_weight_g: 20
+            price_eur: 2.10
+            delivery_days: [3, 7]
+            options:
+              - name: "Certificado internacional"
+                price_eur: 5.15
+          - name: "Carta internacional"
+            max_weight_g: 50
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Certificado internacional"
+                price_eur: 5.15
+          - name: "Carta internacional"
+            max_weight_g: 100
+            price_eur: 4.30
+            delivery_days: [3, 7]
+            options:
+              - name: "Certificado internacional"
+                price_eur: 5.15
+          - name: "Carta internacional"
+            max_weight_g: 500
+            price_eur: 11.08
+            delivery_days: [3, 7]
+            options:
+              - name: "Certificado internacional"
+                price_eur: 5.15
+          - name: "Carta internacional"
+            max_weight_g: 1000
+            price_eur: 22.30
+            delivery_days: [3, 7]
+            options:
+              - name: "Certificado internacional"
+                price_eur: 5.15
+          - name: "Carta internacional"
+            max_weight_g: 2000
+            price_eur: 38.40
+            delivery_days: [3, 7]
+            options:
+              - name: "Certificado internacional"
+                price_eur: 5.15
 
 parcels:
   domestic:
@@ -116,39 +169,39 @@ parcels:
       price_eur: 10.61
       delivery_days: [2, 4]
       tracking: true
-    - name: "Paq Ligero"
-      max_weight_kg: 2
-      price_eur: 12.64
-      delivery_days: [2, 4]
-      tracking: true
     - name: "Paq Estándar"
       max_weight_kg: 1
       price_eur: 13.65
       delivery_days: [2, 4]
       tracking: true
       options:
-        - name: "Valor declarado"
+        - name: "Valor declarado (1,5 % del valor, mín. 1,67 €)"
+          price_eur: 1.67
+        - name: "Reembolso (2,75 % del importe, mín. 2,50 €)"
           price_eur: 2.50
-        - name: "Reembolso"
-          price_eur: 3.00
+    - name: "Paq Ligero"
+      max_weight_kg: 2
+      price_eur: 12.64
+      delivery_days: [2, 4]
+      tracking: true
     - name: "Paq Estándar"
       max_weight_kg: 5
       price_eur: 17.10
       delivery_days: [2, 4]
       tracking: true
       options:
-        - name: "Valor declarado"
+        - name: "Valor declarado (1,5 % del valor, mín. 1,67 €)"
+          price_eur: 1.67
+        - name: "Reembolso (2,75 % del importe, mín. 2,50 €)"
           price_eur: 2.50
-        - name: "Reembolso"
-          price_eur: 3.00
     - name: "Paq Estándar"
       max_weight_kg: 10
       price_eur: 22.95
       delivery_days: [2, 4]
       tracking: true
       options:
-        - name: "Valor declarado"
-          price_eur: 2.50
+        - name: "Valor declarado (1,5 % del valor, mín. 1,67 €)"
+          price_eur: 1.67
     - name: "Paq Estándar"
       max_weight_kg: 15
       price_eur: 27.81
@@ -166,29 +219,178 @@ parcels:
       tracking: true
   international:
     zones:
-      - name: "Europe"
-        countries: ["FR", "DE", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Europe 1 (UE)"
+        countries: ["DE", "AT", "BE", "DK", "FR", "GR", "IE", "IT", "LU", "NL", "PT", "SE"]
         rates:
-          - name: "Paq Estándar Internacional"
+          - name: "Paq Standard Internacional"
             max_weight_kg: 2
-            price_eur: 22.50
+            price_eur: 36.48
             delivery_days: [5, 10]
             tracking: true
             options:
-              - name: "Valor declarado internacional"
-                price_eur: 3.50
-          - name: "Paq Estándar Internacional"
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
             max_weight_kg: 5
-            price_eur: 30.50
+            price_eur: 46.83
             delivery_days: [5, 10]
             tracking: true
-          - name: "Paq Estándar Internacional"
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
             max_weight_kg: 10
-            price_eur: 39.50
+            price_eur: 64.08
             delivery_days: [5, 10]
             tracking: true
-          - name: "Paq Estándar Internacional"
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
             max_weight_kg: 20
-            price_eur: 55.00
+            price_eur: 98.58
             delivery_days: [5, 10]
             tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+      - name: "Europe 1 (no UE)"
+        countries: ["CH", "GB", "NO"]
+        rates:
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 2
+            price_eur: 30.15
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 5
+            price_eur: 38.70
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 10
+            price_eur: 52.95
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 20
+            price_eur: 81.45
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+      - name: "Europe 2 (UE)"
+        countries: ["BG", "CY", "HR", "SK", "SI", "EE", "FI", "HU", "LV", "LT", "PL", "CZ", "RO"]
+        rates:
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 2
+            price_eur: 39.29
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 5
+            price_eur: 52.90
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 10
+            price_eur: 75.60
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 20
+            price_eur: 121.00
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+      - name: "Europe 2 (no UE)"
+        countries: ["IS", "LI"]
+        rates:
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 2
+            price_eur: 32.47
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 5
+            price_eur: 43.72
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 10
+            price_eur: 62.47
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 20
+            price_eur: 99.97
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+      - name: "Europe 3"
+        countries: ["MT"]
+        rates:
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 2
+            price_eur: 47.23
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 5
+            price_eur: 85.05
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 10
+            price_eur: 148.10
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04
+          - name: "Paq Standard Internacional"
+            max_weight_kg: 20
+            price_eur: 274.20
+            delivery_days: [5, 10]
+            tracking: true
+            options:
+              - name: "Seguro opcional (1 % del valor, mín. 2,04 €)"
+                price_eur: 2.04

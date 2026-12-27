@@ -29,13 +29,13 @@ function internationalRate(
 }
 
 describe('verified current postal rates', () => {
-  it('uses bpost Europe priority letter rate up to 50g from the 2026 tariff', () => {
+  it('uses bpost Europe letter rate up to 50g from the 2027 tariff', () => {
     const bpost = loadOperator('bpost-be.yaml');
 
-    expect(internationalRate(bpost, 'FR', 50)?.price_eur).toBe(3.07);
+    expect(internationalRate(bpost, 'FR', 50)?.price_eur).toBe(3.36);
     expect(bpost.operator.sources).toContainEqual(expect.objectContaining({
-      url: 'https://www.bpost.be/fr/tarifs-particuliers',
-      retrieved_at: '2026-08-10',
+      url: 'https://www.bpost.be/fr/tarifs-particuliers-2027',
+      retrieved_at: '2026-12-27',
     }));
   });
 
@@ -57,28 +57,23 @@ describe('verified current postal rates', () => {
   it('uses only the verified Posti domestic and international priority letter tiers', () => {
     const posti = loadOperator('posti-fi.yaml');
 
-    expect(posti.letters.domestic).toEqual([
-      expect.objectContaining({ name: 'Kirje', max_weight_g: 50, price_eur: 3.00 }),
-      expect.objectContaining({ name: 'Kirje', max_weight_g: 250, price_eur: 6.00 }),
-    ]);
-    expect(posti.letters.international.zones[0].rates).toEqual([
-      expect.objectContaining({ name: 'Ulkomaankirje Priority', max_weight_g: 20, price_eur: 3.35 }),
-      expect.objectContaining({ name: 'Ulkomaankirje Priority', max_weight_g: 100, price_eur: 6.70 }),
-      expect.objectContaining({ name: 'Ulkomaankirje Priority', max_weight_g: 500, price_eur: 16.75 }),
-    ]);
+    expect(posti.letters.domestic.map(({ max_weight_g, price_eur }) => [max_weight_g, price_eur]))
+      .toEqual([[50, 3.00], [250, 6.00], [1000, 12.00], [2000, 18.00]]);
+    expect(posti.letters.international.zones[0].rates.map(({ max_weight_g, price_eur }) => [max_weight_g, price_eur]))
+      .toEqual([[20, 3.35], [50, 4.25], [100, 6.70], [250, 10.05], [500, 16.75], [1000, 30.15], [2000, 50.25]]);
     expect(posti.operator.sources).toContainEqual(expect.objectContaining({
       url: 'https://www.posti.fi/en/sending/letters-and-postcards/letter-price-lists',
-      effective_from: '2026-06-02',
+      effective_from: '2027-01-01',
     }));
   });
 
   it('uses the converted Posten Norge Europe letter price up to 50g', () => {
     const posten = loadOperator('posten-norge-no.yaml');
 
-    expect(internationalRate(posten, 'FR', 50)?.price_eur).toBe(3.15);
+    expect(internationalRate(posten, 'FR', 50)?.price_eur).toBe(3.66);
     expect(posten.operator.sources).toContainEqual(expect.objectContaining({
-      url: 'https://www.posten.no/priser/utskriftsvennlige-prislister-2026/Priser-post-betalt-med-frimerker_01022026.pdf',
-      effective_from: '2026-02-01',
+      url: 'https://www.posten.no/priser-2027/utskriftsvennlige-prislister-2027/Priser-post-betalt-med-frimerker_01012027.pdf',
+      effective_from: '2027-01-01',
     }));
   });
 
@@ -128,17 +123,17 @@ describe('verified current postal rates', () => {
   it('uses the Croatia domestic and international letter rates up to 50g and universal parcel tier up to 2kg', () => {
     const hrvatskaPosta = loadOperator('hrvatska-posta-hr.yaml');
 
-    expect(domesticRate(hrvatskaPosta, 50)?.price_eur).toBe(0.72);
+    expect(domesticRate(hrvatskaPosta, 50)?.price_eur).toBe(0.90);
     expect(internationalRate(hrvatskaPosta, 'FR', 50)?.price_eur).toBe(1.70);
     expect(hrvatskaPosta.parcels.domestic.filter((rate) => rate.max_weight_kg <= 2))
       .toEqual([expect.objectContaining({ max_weight_kg: 2, price_eur: 5.96 })]);
     expect(hrvatskaPosta.operator.sources).toContainEqual(expect.objectContaining({
-      url: 'https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/IZVADAK_IZ_CJENIKA_POSTANSKIH_USLUGA_U_UNUTARNJEM_PROMETU_1-5-26..pdf?vel=215700',
-      effective_from: '2026-05-01',
+      url: 'https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/IZVADAK_IZ_CJENIKA_POSTANSKIH_USLUGA_U_UNUTARNJEM_PROMETU%204-12-26.pdf?vel=308244',
+      effective_from: '2026-12-04',
     }));
     expect(hrvatskaPosta.operator.sources).toContainEqual(expect.objectContaining({
-      url: 'https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Izvadak_iz_cjenika_usluga_servisa_ePosta_1-5-26.pdf',
-      effective_from: '2026-05-01',
+      url: 'https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/IZVADAK_IZ_CJENIKA_POSTANSKIH_USLUGA_U_MEDJUNARODNOM_PROMETU_1-8-26_2.pdf?vel=358201',
+      effective_from: '2026-08-01',
     }));
   });
 
@@ -147,15 +142,15 @@ describe('verified current postal rates', () => {
 
     expect(domesticRate(lietuvosPastas, 50)?.price_eur).toBe(1.65);
     expect(lietuvosPastas.operator.sources).toContainEqual(expect.objectContaining({
-      url: 'https://www.post.lt/lt/apie-mus/naujienos/nuo-2026-m-liepos-13-d-nauji-upp-tarifai-daugiau-prieinamumo-klientams',
-      effective_from: '2026-07-13',
+      url: 'https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP_tarifai_2027-01-01.pdf',
+      effective_from: '2027-01-01',
     }));
   });
 
   it.each([
-    { origin: 'GR', type: 'letter' as const, boundary: 20, above: 21, price: 2.20 },
-    { origin: 'LT', type: 'letter' as const, boundary: 50, above: 51, price: 1.65 },
-    { origin: 'HR', type: 'parcel' as const, boundary: 2, above: 2.01, price: 5.96 },
+    { origin: 'GR', type: 'letter' as const, boundary: 2000, above: 2001, price: 5.20 },
+    { origin: 'LT', type: 'letter' as const, boundary: 2000, above: 2001, price: 5.80 },
+    { origin: 'HR', type: 'parcel' as const, boundary: 10, above: 10.01, price: 6.84 },
   ])('stops $origin current $type results at the verified weight boundary', ({
     origin,
     type,
@@ -180,48 +175,49 @@ describe('verified current postal rates', () => {
   });
 });
 
-describe('current rates verified on 2026-11-16', () => {
-  it('uses the Deutsche Post prices printed as valid until 2026-12-31', () => {
+describe('rates effective 2027-01-01, verified on 2026-12-27', () => {
+  const prices = (rates: Array<{ price_eur: number }>) => rates.map(({ price_eur }) => price_eur);
+
+  it('uses the La Poste 2027 green letter and Colissimo grids', () => {
+    const fr = loadOperator('la-poste-fr.yaml');
+
+    expect(prices(fr.letters.domestic)).toEqual([1.67, 3.34, 5.76, 7.98, 10.13, 12.26]);
+    expect(prices(fr.parcels.domestic)).toEqual([5.79, 7.99, 9.79, 10.09, 11.79, 18.29, 26.69, 33.79, 41.79]);
+    expect(internationalRate(fr, 'DE', 20)?.price_eur).toBe(2.45);
+  });
+
+  it('uses the Deutsche Post 2027 prices and weight limits', () => {
     const dp = loadOperator('deutsche-post-de.yaml');
 
-    expect(domesticRate(dp, 50)?.price_eur).toBe(1.10);
-    expect(internationalRate(dp, 'FR', 20)?.price_eur).toBe(1.25);
-    expect(internationalRate(dp, 'FR', 500)?.price_eur).toBe(3.30);
-    expect(dp.parcels.domestic.map(({ max_weight_kg, price_eur }) => [max_weight_kg, price_eur]))
-      .toEqual(expect.arrayContaining([[2, 4.19], [5, 7.69], [10, 10.49], [20, 18.99], [31.5, 23.99]]));
+    expect(dp.letters.domestic.map(({ max_weight_g, price_eur }) => [max_weight_g, price_eur]))
+      .toEqual([[20, 1.15], [50, 1.25], [1000, 2.35], [2000, 5.00]]);
+    expect([20, 50, 500, 1000].map((weight) => internationalRate(dp, 'FR', weight)?.price_eur))
+      .toEqual([1.45, 2.10, 3.80, 6.80]);
     expect(dp.operator.sources).toContainEqual(expect.objectContaining({
       url: 'https://www.deutschepost.de/de/a/aenderungen2027.html',
-      retrieved_at: '2026-11-16',
+      effective_from: '2027-01-01',
     }));
   });
 
-  it('uses the Austrian Post PRIORITY international letter formats valid from 2026-09-01', () => {
+  it('uses the Austrian Post 2027 PRIORITY international letter prices', () => {
     const at = loadOperator('osterreichische-post-at.yaml');
 
     expect([20, 75, 2000].map((weight) => internationalRate(at, 'DE', weight)?.price_eur))
-      .toEqual([1.45, 2.40, 8.45]);
+      .toEqual([1.50, 2.45, 8.70]);
   });
 
-  it('uses the Swiss and Liechtenstein Zone 1 letter prices from the official previous-price column', () => {
+  it('uses the Swiss and Liechtenstein 2027 letter prices at the ECB rate of 2026-12-24', () => {
     for (const filename of ['la-poste-suisse-ch.yaml', 'liechtenstein-post-li.yaml']) {
       const operator = loadOperator(filename);
+      const standard = operator.letters.domestic.filter(({ max_weight_g }) => max_weight_g === 50);
+
+      expect(prices(standard).sort()).toEqual([1.19, 1.51]); // CHF 1.10 and 1.40
       expect([20, 100, 500].map((weight) => internationalRate(operator, 'FR', weight)?.price_eur))
-        .toEqual([1.84, 4.17, 11.64]);
+        .toEqual([2.16, 4.87, 13.52]);
     }
-    const li = loadOperator('liechtenstein-post-li.yaml');
-    expect(li.letters.domestic.map(({ name, max_weight_g, price_eur }) => [name, max_weight_g, price_eur]))
-      .toEqual(expect.arrayContaining([
-        ['A-Post Brief', 20, 1.16],
-        ['B-Post Brief', 20, 0.97],
-        ['A-Post Brief', 100, 1.16],
-      ]));
-    expect(li.parcels.domestic.map(({ max_weight_kg, price_eur }) => [max_weight_kg, price_eur]))
-      .toEqual([[0.5, 8.25], [2, 8.25], [5, 9.70], [10, 11.16]]);
   });
 
-  it('uses the Posten Norge 2026 domestic Ekstra stort stamp price', () => {
-    const posten = loadOperator('posten-norge-no.yaml');
-
-    expect(domesticRate(posten, 2000)?.price_eur).toBe(5.87);
+  it('uses the Posten Norge 2027 domestic Ekstra stort stamp price', () => {
+    expect(domesticRate(loadOperator('posten-norge-no.yaml'), 2000)?.price_eur).toBe(6.85);
   });
 });

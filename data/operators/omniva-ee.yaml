@@ -7,9 +7,14 @@ operator:
   logo: "omniva-ee.svg"
   last_updated: "2026-10-01"
   sources:
-    - title: "Omniva — Postiteenuste uus hinnakiri alates 1. oktoobrist (01.09.2026)"
-      url: "https://www.omniva.ee/uudised/postiteenuste-uus-hinnakiri-alates-1-oktoobrist/"
-      retrieved_at: "2026-09-27"
+    - title: "Omniva — Universaalse postiteenuse kirjateenuste hinnakiri (alates 01.10.2026)"
+      url: "https://www.omniva.ee/wp-content/uploads/sites/7/2026/08/UUS-01.10.2026-hinnakiri-universaalse-postiteenuse-kiri-era-ee-2026.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-10-01"
+    - title: "Omniva — Rahvusvaheline standardpakk erakliendile, hinnakiri (alates 01.10.2026)"
+      url: "https://www.omniva.ee/wp-content/uploads/sites/7/2026/08/UUS-01.10.2026-hinnakiri-pakk-standardpakk-era-est-ee-2026.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-10-01"
 
 letters:
   domestic:
@@ -20,18 +25,77 @@ letters:
       options:
         - name: "Tähitud"
           price_eur: 6.30
+    - name: "Maksikiri"
+      max_weight_g: 500
+      price_eur: 4.25
+      delivery_days: [3, 3]
+      options:
+        - name: "Tähitud"
+          price_eur: 5.15
+    - name: "Maksikiri"
+      max_weight_g: 1000
+      price_eur: 4.85
+      delivery_days: [3, 3]
+      options:
+        - name: "Tähitud"
+          price_eur: 4.85
+    - name: "Maksikiri"
+      max_weight_g: 2000
+      price_eur: 6.85
+      delivery_days: [3, 3]
+      options:
+        - name: "Tähitud"
+          price_eur: 4.60
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "CY", "MT", "IS", "LI"]
+      - name: "I tsoon"
+        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "CY", "MT", "IS"]
         rates:
           - name: "Rahvusvaheline kiri"
-            max_weight_g: 20
+            max_weight_g: 250
             price_eur: 4.30
             delivery_days: [3, 7]
             options:
               - name: "Tähitud rahvusvaheline"
                 price_eur: 5.40
+          - name: "Rahvusvaheline maksikiri"
+            max_weight_g: 500
+            price_eur: 15.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Tähitud rahvusvaheline"
+                price_eur: 3.40
+          - name: "Rahvusvaheline maksikiri"
+            max_weight_g: 1000
+            price_eur: 22.40
+            delivery_days: [3, 7]
+            options:
+              - name: "Tähitud rahvusvaheline"
+                price_eur: 2.80
+      - name: "II tsoon"
+        countries: ["LI"]
+        rates:
+          - name: "Rahvusvaheline kiri"
+            max_weight_g: 250
+            price_eur: 4.30
+            delivery_days: [3, 7]
+            options:
+              - name: "Tähitud rahvusvaheline"
+                price_eur: 6.90
+          - name: "Rahvusvaheline maksikiri"
+            max_weight_g: 500
+            price_eur: 19.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Tähitud rahvusvaheline"
+                price_eur: 3.05
+          - name: "Rahvusvaheline maksikiri"
+            max_weight_g: 1000
+            price_eur: 28.20
+            delivery_days: [3, 7]
+            options:
+              - name: "Tähitud rahvusvaheline"
+                price_eur: 2.25
 
 parcels:
   domestic:
@@ -42,7 +106,7 @@ parcels:
       tracking: true
       options:
         - name: "Kindlustus kuni 500 EUR"
-          price_eur: 1.20
+          price_eur: 5.00
     - name: "Pakk pakiautomaati"
       max_weight_kg: 1
       price_eur: 2.90
@@ -50,7 +114,7 @@ parcels:
       tracking: true
       options:
         - name: "Kindlustus kuni 500 EUR"
-          price_eur: 1.20
+          price_eur: 5.00
     - name: "Pakk pakiautomaati"
       max_weight_kg: 5
       price_eur: 3.70
@@ -58,7 +122,7 @@ parcels:
       tracking: true
       options:
         - name: "Kindlustus kuni 500 EUR"
-          price_eur: 1.20
+          price_eur: 5.00
     - name: "Pakk kulleriga"
       max_weight_kg: 10
       price_eur: 5.50
@@ -71,29 +135,1026 @@ parcels:
       tracking: true
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "CY", "MT", "IS", "LI"]
+      - name: "Saksamaa"
+        countries: ["DE"]
         rates:
-          - name: "Rahvusvaheline pakk"
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 19.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
             max_weight_kg: 0.5
-            price_eur: 7.00
+            price_eur: 25.40
             delivery_days: [4, 8]
             tracking: true
-          - name: "Rahvusvaheline pakk"
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
             max_weight_kg: 2
-            price_eur: 11.00
+            price_eur: 43.40
             delivery_days: [4, 8]
             tracking: true
-            options:
-              - name: "Kindlustus"
-                price_eur: 2.50
-          - name: "Rahvusvaheline pakk"
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
             max_weight_kg: 5
-            price_eur: 16.00
+            price_eur: 45.00
             delivery_days: [4, 8]
             tracking: true
-          - name: "Rahvusvaheline pakk"
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
             max_weight_kg: 10
-            price_eur: 23.00
+            price_eur: 54.95
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Prantsusmaa"
+        countries: ["FR"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 56.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 66.45
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Hispaania"
+        countries: ["ES"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 60.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 72.80
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Itaalia"
+        countries: ["IT"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 54.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 66.00
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Belgia"
+        countries: ["BE"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 43.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 53.20
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Holland"
+        countries: ["NL"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 44.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 54.35
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Portugal"
+        countries: ["PT"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 55.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 75.55
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Austria"
+        countries: ["AT"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 44.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 54.55
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Šveits"
+        countries: ["CH"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 82.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 92.55
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Suurbritannia"
+        countries: ["GB"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 53.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 64.10
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Iirimaa"
+        countries: ["IE"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 55.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 67.20
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Luksemburg"
+        countries: ["LU"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 46.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 61.60
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Rootsi"
+        countries: ["SE"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 43.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 49.95
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Taani"
+        countries: ["DK"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 41.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 49.10
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Norra"
+        countries: ["NO"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 50.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 57.70
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Soome"
+        countries: ["FI"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 48.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 55.00
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Poola"
+        countries: ["PL"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 43.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 52.40
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Tšehhi"
+        countries: ["CZ"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 43.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 53.00
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Rumeenia"
+        countries: ["RO"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 58.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 73.25
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Ungari"
+        countries: ["HU"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 48.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 65.85
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Kreeka"
+        countries: ["GR"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 52.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 62.75
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Bulgaaria"
+        countries: ["BG"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 39.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 46.75
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Horvaatia"
+        countries: ["HR"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 47.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 63.10
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Slovakkia"
+        countries: ["SK"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 51.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 68.75
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Sloveenia"
+        countries: ["SI"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 54.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 78.50
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Leedu"
+        countries: ["LT"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 42.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 50.10
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Läti"
+        countries: ["LV"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 46.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 61.75
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Küpros"
+        countries: ["CY"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 46.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 56.50
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Malta"
+        countries: ["MT"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 62.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 91.80
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Island"
+        countries: ["IS"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 25.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 38.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 89.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 108.15
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Liechtenstein"
+        countries: ["LI"]
+        rates:
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.25
+            price_eur: 19.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 0.5
+            price_eur: 34.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 1
+            price_eur: 48.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (kuni 2 kg)"
+            max_weight_kg: 2
+            price_eur: 55.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 5
+            price_eur: 82.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Rahvusvaheline standardpakk (üle 2 kg)"
+            max_weight_kg: 10
+            price_eur: 92.55
             delivery_days: [4, 8]
             tracking: true

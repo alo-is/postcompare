@@ -5,47 +5,70 @@ operator:
   currency: "EUR"
   website: "https://www.deutschepost.de"
   logo: "deutsche-post-de.svg"
-  last_updated: "2026-04-01"
+  last_updated: "2027-01-01"
   sources:
-    - title: "Deutsche Post Änderungen 2027 ('Preis bis 31.12.2026' column)"
+    - title: "Deutsche Post: Brief und Paket, das ändert sich 2027 ('Preis ab 01.01.2027' column)"
       url: "https://www.deutschepost.de/de/a/aenderungen2027.html"
-      retrieved_at: "2026-11-16"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "DHL Paket International Preise 2027"
+      url: "https://www.deutschepost.de/dam/jcr:18ca01cd-7ecc-48f7-8427-d8d79d172b64/dhl-preisliste-2027-paket-international.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Bundesnetzagentur: provisional approval of the 2027 postage rates (2026-12-18)"
+      url: "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2026/20261218_Porto.html"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Deutsche Post Einschreiben (surcharges unchanged in 2027)"
+      url: "https://www.deutschepost.de/de/e/einschreiben.html"
+      retrieved_at: "2026-12-27"
 
 letters:
   domestic:
     - name: "Standardbrief"
       max_weight_g: 20
-      price_eur: 0.95
+      price_eur: 1.15
       delivery_days: [1, 2]
       options:
         - name: "Einschreiben Einwurf"
           price_eur: 2.35
         - name: "Einschreiben Standard"
           price_eur: 2.65
-        - name: "Einschreiben Eigenhändig"
-          price_eur: 4.65
+        - name: "Einschreiben Rückschein"
+          price_eur: 4.85
     - name: "Kompaktbrief"
       max_weight_g: 50
-      price_eur: 1.10
+      price_eur: 1.25
       delivery_days: [1, 2]
       options:
         - name: "Einschreiben Einwurf"
           price_eur: 2.35
         - name: "Einschreiben Standard"
           price_eur: 2.65
-        - name: "Einschreiben Eigenhändig"
-          price_eur: 4.65
+        - name: "Einschreiben Rückschein"
+          price_eur: 4.85
     - name: "Großbrief"
-      max_weight_g: 500
-      price_eur: 1.80
+      max_weight_g: 1000
+      price_eur: 2.35
       delivery_days: [1, 2]
       options:
         - name: "Einschreiben Einwurf"
           price_eur: 2.35
         - name: "Einschreiben Standard"
           price_eur: 2.65
-        - name: "Einschreiben Eigenhändig"
-          price_eur: 4.65
+        - name: "Einschreiben Rückschein"
+          price_eur: 4.85
+    - name: "Maxibrief"
+      max_weight_g: 2000
+      price_eur: 5.00
+      delivery_days: [1, 2]
+      options:
+        - name: "Einschreiben Einwurf"
+          price_eur: 2.35
+        - name: "Einschreiben Standard"
+          price_eur: 2.65
+        - name: "Einschreiben Rückschein"
+          price_eur: 4.85
   international:
     zones:
       - name: "Europe"
@@ -53,71 +76,101 @@ letters:
         rates:
           - name: "Standardbrief International"
             max_weight_g: 20
-            price_eur: 1.25
+            price_eur: 1.45
             delivery_days: [2, 5]
             options:
               - name: "Einschreiben International"
-                price_eur: 3.70
-          - name: "Großbrief International"
+                price_eur: 3.95
+          - name: "Kompaktbrief International"
+            max_weight_g: 50
+            price_eur: 2.10
+            delivery_days: [2, 5]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 3.95
+          - name: "Midibrief International"
             max_weight_g: 500
-            price_eur: 3.30
+            price_eur: 3.80
             delivery_days: [2, 5]
             options:
               - name: "Einschreiben International"
-                price_eur: 3.70
+                price_eur: 3.95
+          - name: "Großbrief International"
+            max_weight_g: 1000
+            price_eur: 6.80
+            delivery_days: [2, 5]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 3.95
 
 parcels:
   domestic:
-    - name: "DHL Päckchen XS"
-      max_weight_kg: 0.5
-      price_eur: 2.99
+    - name: "DHL Päckchen S (en ligne)"
+      max_weight_kg: 1
+      price_eur: 4.49
       delivery_days: [1, 2]
-      tracking: false
-    - name: "DHL Päckchen S"
+      tracking: true
+      options:
+        - name: "Filiale (guichet)"
+          price_eur: 0.70
+    - name: "DHL Päckchen M (en ligne)"
+      max_weight_kg: 1
+      price_eur: 5.19
+      delivery_days: [1, 2]
+      tracking: true
+      options:
+        - name: "Filiale (guichet)"
+          price_eur: 0.60
+    - name: "DHL Paket (en ligne)"
       max_weight_kg: 2
-      price_eur: 4.19
+      price_eur: 6.19
       delivery_days: [1, 2]
-      tracking: false
-    - name: "DHL Paket"
+      tracking: true
+      options:
+        - name: "Filiale (guichet)"
+          price_eur: 0.60
+        - name: "Transportversicherung bis 2.500 EUR"
+          price_eur: 7.99
+    - name: "DHL Paket (en ligne)"
       max_weight_kg: 5
       price_eur: 7.69
       delivery_days: [1, 2]
       tracking: true
       options:
-        - name: "Transportversicherung"
-          price_eur: 3.00
-        - name: "Wunschzustellung"
-          price_eur: 1.99
-    - name: "DHL Paket"
+        - name: "Filiale (guichet)"
+          price_eur: 0.60
+        - name: "Transportversicherung bis 2.500 EUR"
+          price_eur: 7.99
+    - name: "DHL Paket (en ligne)"
       max_weight_kg: 10
-      price_eur: 10.49
+      price_eur: 11.49
       delivery_days: [1, 2]
       tracking: true
       options:
-        - name: "Transportversicherung"
-          price_eur: 3.00
-        - name: "Wunschzustellung"
-          price_eur: 1.99
-    - name: "DHL Paket"
+        - name: "Filiale (guichet)"
+          price_eur: 1.00
+        - name: "Transportversicherung bis 2.500 EUR"
+          price_eur: 7.99
+    - name: "DHL Paket (en ligne)"
       max_weight_kg: 20
-      price_eur: 18.99
+      price_eur: 19.99
       delivery_days: [1, 2]
       tracking: true
       options:
-        - name: "Transportversicherung"
-          price_eur: 3.00
-        - name: "Wunschzustellung"
-          price_eur: 1.99
-    - name: "DHL Paket"
+        - name: "Filiale (guichet)"
+          price_eur: 1.00
+        - name: "Transportversicherung bis 2.500 EUR"
+          price_eur: 7.99
+    - name: "DHL Paket (en ligne)"
       max_weight_kg: 31.5
-      price_eur: 23.99
+      price_eur: 24.99
       delivery_days: [1, 2]
       tracking: true
       options:
-        - name: "Transportversicherung"
-          price_eur: 3.00
-        - name: "Wunschzustellung"
-          price_eur: 1.99
+        - name: "Filiale (guichet)"
+          price_eur: 1.00
+        - name: "Transportversicherung bis 2.500 EUR"
+          price_eur: 7.99
   international:
     zones:
       - name: "EU"
@@ -144,8 +197,8 @@ parcels:
             options:
               - name: "Filiale (guichet)"
                 price_eur: 3.00
-              - name: "Transportversicherung"
-                price_eur: 4.50
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
           - name: "DHL Paket (en ligne)"
             max_weight_kg: 10
             price_eur: 22.49
@@ -154,8 +207,8 @@ parcels:
             options:
               - name: "Filiale (guichet)"
                 price_eur: 3.00
-              - name: "Transportversicherung"
-                price_eur: 4.50
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
           - name: "DHL Paket (en ligne)"
             max_weight_kg: 20
             price_eur: 28.49
@@ -164,8 +217,8 @@ parcels:
             options:
               - name: "Filiale (guichet)"
                 price_eur: 3.00
-              - name: "Transportversicherung"
-                price_eur: 4.50
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
           - name: "DHL Paket (en ligne)"
             max_weight_kg: 30
             price_eur: 45.49
@@ -174,28 +227,117 @@ parcels:
             options:
               - name: "Filiale (guichet)"
                 price_eur: 3.00
-              - name: "Transportversicherung"
-                price_eur: 4.50
-      - name: "Europe hors UE"
-        countries: ["CH", "GB", "NO", "IS", "LI"]
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
+      - name: "Suisse et Royaume-Uni"
+        countries: ["CH", "GB"]
         rates:
+          - name: "DHL Päckchen XS (en ligne)"
+            max_weight_kg: 2
+            price_eur: 10.99
+            delivery_days: [4, 10]
+            tracking: false
+          - name: "DHL Päckchen M (en ligne)"
+            max_weight_kg: 2
+            price_eur: 15.49
+            delivery_days: [4, 10]
+            tracking: false
+            options:
+              - name: "Filiale (guichet)"
+                price_eur: 3.50
           - name: "DHL Paket International (en ligne)"
             max_weight_kg: 5
-            price_eur: 20.99
+            price_eur: 26.99
             delivery_days: [4, 10]
             tracking: true
             options:
               - name: "Filiale (guichet)"
-                price_eur: 3.00
-              - name: "Transportversicherung"
-                price_eur: 4.50
+                price_eur: 5.00
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
           - name: "DHL Paket International (en ligne)"
             max_weight_kg: 10
-            price_eur: 28.99
+            price_eur: 34.99
             delivery_days: [4, 10]
             tracking: true
             options:
               - name: "Filiale (guichet)"
-                price_eur: 3.00
-              - name: "Transportversicherung"
-                price_eur: 4.50
+                price_eur: 5.00
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
+          - name: "DHL Paket International (en ligne)"
+            max_weight_kg: 20
+            price_eur: 48.99
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Filiale (guichet)"
+                price_eur: 5.00
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
+          - name: "DHL Paket International (en ligne)"
+            max_weight_kg: 30
+            price_eur: 62.99
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Filiale (guichet)"
+                price_eur: 5.00
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
+      - name: "Reste de l'Europe"
+        countries: ["NO", "IS", "LI"]
+        rates:
+          - name: "DHL Päckchen XS (en ligne)"
+            max_weight_kg: 2
+            price_eur: 13.49
+            delivery_days: [4, 10]
+            tracking: false
+          - name: "DHL Päckchen M (en ligne)"
+            max_weight_kg: 2
+            price_eur: 19.49
+            delivery_days: [4, 10]
+            tracking: false
+            options:
+              - name: "Filiale (guichet)"
+                price_eur: 3.50
+          - name: "DHL Paket International (en ligne)"
+            max_weight_kg: 5
+            price_eur: 30.99
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Filiale (guichet)"
+                price_eur: 5.00
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
+          - name: "DHL Paket International (en ligne)"
+            max_weight_kg: 10
+            price_eur: 38.99
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Filiale (guichet)"
+                price_eur: 5.00
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
+          - name: "DHL Paket International (en ligne)"
+            max_weight_kg: 20
+            price_eur: 54.99
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Filiale (guichet)"
+                price_eur: 5.00
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00
+          - name: "DHL Paket International (en ligne)"
+            max_weight_kg: 30
+            price_eur: 69.99
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Filiale (guichet)"
+                price_eur: 5.00
+              - name: "Höherversicherung bis 1.000 EUR"
+                price_eur: 14.00

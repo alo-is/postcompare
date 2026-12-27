@@ -127,7 +127,7 @@ countries:
     name_en: "Bulgaria"
     name_de: "Bulgarien"
     flag: "🇧🇬"
-    eurozone: false
+    eurozone: true
   - code: "HR"
     name_fr: "Croatie"
     name_en: "Croatia"

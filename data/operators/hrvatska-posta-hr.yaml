@@ -5,37 +5,69 @@ operator:
   currency: "EUR"
   website: "https://www.posta.hr"
   logo: "hrvatska-posta-hr.svg"
-  last_updated: "2026-05-01"
+  last_updated: "2026-12-04"
   sources:
     - title: "Hrvatska pošta domestic tariff extract"
-      url: "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/IZVADAK_IZ_CJENIKA_POSTANSKIH_USLUGA_U_UNUTARNJEM_PROMETU_1-5-26..pdf?vel=215700"
-      retrieved_at: "2026-08-10"
-      effective_from: "2026-05-01"
-    - title: "Hrvatska pošta ePosta tariff extract"
-      url: "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Izvadak_iz_cjenika_usluga_servisa_ePosta_1-5-26.pdf"
-      retrieved_at: "2026-08-10"
-      effective_from: "2026-05-01"
+      url: "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/IZVADAK_IZ_CJENIKA_POSTANSKIH_USLUGA_U_UNUTARNJEM_PROMETU%204-12-26.pdf?vel=308244"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-12-04"
+    - title: "Hrvatska pošta international tariff extract"
+      url: "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/IZVADAK_IZ_CJENIKA_POSTANSKIH_USLUGA_U_MEDJUNARODNOM_PROMETU_1-8-26_2.pdf?vel=358201"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-08-01"
+    - title: "Hrvatska pošta international price list (zones)"
+      url: "https://www.posta.hr/UserDocsImages/hp/dokumenti/cjenici/2026/Cjenik_postanskih_usluga_u_medjunarodnom_prometu_1-8-26_2.pdf?vel=618471"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-08-01"
+    - title: "Hrvatska pošta universal service terms"
+      url: "https://www.posta.hr/UserDocsImages/Dokumenti_2026/Opci_uvjeti_za_obavljanje_univerzalne_usluge_1.1.2027.pdf?vel=654713"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
 
 letters:
   domestic:
     - name: "Pismo"
       max_weight_g: 50
-      price_eur: 0.72
+      price_eur: 0.90
       delivery_days: [2, 3]
       options:
         - name: "Preporučeno"
-          price_eur: 1.70
+          price_eur: 1.50
     - name: "Pismo"
       max_weight_g: 100
       price_eur: 1.00
       delivery_days: [2, 3]
       options:
         - name: "Preporučeno"
-          price_eur: 1.70
+          price_eur: 1.48
+    - name: "Pismo"
+      max_weight_g: 250
+      price_eur: 1.04
+      delivery_days: [2, 3]
+      options:
+        - name: "Preporučeno"
+          price_eur: 1.68
     - name: "Pismo"
       max_weight_g: 500
-      price_eur: 1.70
+      price_eur: 1.44
       delivery_days: [2, 3]
+      options:
+        - name: "Preporučeno"
+          price_eur: 1.68
+    - name: "Pismo"
+      max_weight_g: 1000
+      price_eur: 1.96
+      delivery_days: [2, 3]
+      options:
+        - name: "Preporučeno"
+          price_eur: 1.56
+    - name: "Pismo"
+      max_weight_g: 2000
+      price_eur: 2.84
+      delivery_days: [2, 3]
+      options:
+        - name: "Preporučeno"
+          price_eur: 1.36
   international:
     zones:
       - name: "Europe"
@@ -47,15 +79,35 @@ letters:
             delivery_days: [3, 7]
             options:
               - name: "Preporučeno međunarodno"
-                price_eur: 2.50
+                price_eur: 3.70
           - name: "Međunarodno pismo"
             max_weight_g: 100
-            price_eur: 1.90
+            price_eur: 2.60
             delivery_days: [3, 7]
+            options:
+              - name: "Preporučeno međunarodno"
+                price_eur: 4.00
+          - name: "Međunarodno pismo"
+            max_weight_g: 250
+            price_eur: 5.00
+            delivery_days: [3, 7]
+            options:
+              - name: "Preporučeno međunarodno"
+                price_eur: 4.96
           - name: "Međunarodno pismo"
             max_weight_g: 500
-            price_eur: 4.00
+            price_eur: 7.80
             delivery_days: [3, 7]
+            options:
+              - name: "Preporučeno međunarodno"
+                price_eur: 5.00
+          - name: "Međunarodno pismo"
+            max_weight_g: 1000
+            price_eur: 11.52
+            delivery_days: [3, 7]
+            options:
+              - name: "Preporučeno međunarodno"
+                price_eur: 4.68
 
 parcels:
   domestic:
@@ -64,31 +116,155 @@ parcels:
       price_eur: 5.96
       delivery_days: [2, 4]
       tracking: true
+    - name: "Paket"
+      max_weight_kg: 5
+      price_eur: 6.40
+      delivery_days: [2, 4]
+      tracking: true
+    - name: "Paket"
+      max_weight_kg: 10
+      price_eur: 6.84
+      delivery_days: [2, 4]
+      tracking: true
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "I. zona"
+        countries: ["DE", "FR", "IT", "BE", "NL", "AT", "DK", "PL", "CZ", "HU", "SK", "SI"]
         rates:
           - name: "Međunarodni paket"
-            max_weight_kg: 0.5
-            price_eur: 7.00
-            delivery_days: [4, 10]
-            tracking: true
-          - name: "Međunarodni paket"
-            max_weight_kg: 2
-            price_eur: 11.00
+            max_weight_kg: 1
+            price_eur: 10.50
             delivery_days: [4, 10]
             tracking: true
             options:
-              - name: "Osiguranje"
-                price_eur: 2.50
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
           - name: "Međunarodni paket"
-            max_weight_kg: 5
-            price_eur: 16.00
+            max_weight_kg: 2
+            price_eur: 12.50
             delivery_days: [4, 10]
             tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 5
+            price_eur: 15.50
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
           - name: "Međunarodni paket"
             max_weight_kg: 10
+            price_eur: 21.50
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+      - name: "II. zona"
+        countries: ["ES", "PT", "IE", "LU", "SE", "FI", "RO", "GR", "BG", "LT", "LV", "EE", "CY", "MT"]
+        rates:
+          - name: "Međunarodni paket"
+            max_weight_kg: 1
+            price_eur: 12.50
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 2
+            price_eur: 16.50
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 5
             price_eur: 23.00
             delivery_days: [4, 10]
             tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 10
+            price_eur: 32.50
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+      - name: "III. zona"
+        countries: ["CH", "GB", "NO", "LI"]
+        rates:
+          - name: "Međunarodni paket"
+            max_weight_kg: 1
+            price_eur: 14.00
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 2
+            price_eur: 18.00
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 5
+            price_eur: 25.00
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 10
+            price_eur: 35.00
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+      - name: "IV. zona"
+        countries: ["IS"]
+        rates:
+          - name: "Međunarodni paket"
+            max_weight_kg: 1
+            price_eur: 23.00
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 2
+            price_eur: 32.50
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 5
+            price_eur: 45.00
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00
+          - name: "Međunarodni paket"
+            max_weight_kg: 10
+            price_eur: 69.00
+            delivery_days: [4, 10]
+            tracking: true
+            options:
+              - name: "Osiguranje (vrijednost 165–390 €)"
+                price_eur: 6.00

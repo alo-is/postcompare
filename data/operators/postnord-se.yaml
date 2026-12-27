@@ -5,107 +5,273 @@ operator:
   currency: "SEK"
   website: "https://www.postnord.se"
   logo: "postnord-se.svg"
-  last_updated: "2026-01-01"
+  last_updated: "2027-01-01"
+  sources:
+    - title: "Nya portopriser från 1 januari 2027"
+      url: "https://news.cision.com/se/postnord-sverige/r/nya-portopriser-fran-1-januari-2027,c4428486"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "PostNord — Letter domestic, price list 2027"
+      url: "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30306?disposition=inline"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "PostNord — Brev utrikes, prislista 2027"
+      url: "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30312?disposition=inline"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "PostNord — Prislista för kunder som köper frakt hos PostNords ombud 2027"
+      url: "https://api2.postnord.com/rest/customer/v2/ptm/file/download/0000.30266?disposition=inline"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
 
 letters:
   domestic:
     - name: "Brev"
       max_weight_g: 50
-      price_eur: 1.96
+      price_eur: 2.14
       delivery_days: [1, 3]
       options:
         - name: "Rekommenderat brev"
-          price_eur: 7.12
+          price_eur: 11.92
     - name: "Brev"
       max_weight_g: 100
-      price_eur: 1.96
+      price_eur: 4.27
       delivery_days: [1, 3]
+      options:
+        - name: "Rekommenderat brev"
+          price_eur: 11.92
+    - name: "Brev"
+      max_weight_g: 250
+      price_eur: 6.41
+      delivery_days: [1, 3]
+      options:
+        - name: "Rekommenderat brev"
+          price_eur: 11.92
     - name: "Brev"
       max_weight_g: 500
-      price_eur: 3.56
+      price_eur: 8.54
       delivery_days: [1, 3]
+      options:
+        - name: "Rekommenderat brev"
+          price_eur: 11.92
+    - name: "Brev"
+      max_weight_g: 1000
+      price_eur: 10.68
+      delivery_days: [1, 3]
+      options:
+        - name: "Rekommenderat brev"
+          price_eur: 11.92
+    - name: "Brev"
+      max_weight_g: 2000
+      price_eur: 12.81
+      delivery_days: [1, 3]
+      options:
+        - name: "Rekommenderat brev"
+          price_eur: 11.92
   international:
     zones:
       - name: "Europe"
         countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
         rates:
           - name: "Utrikes brev"
-            max_weight_g: 20
-            price_eur: 3.92
+            max_weight_g: 50
+            price_eur: 4.27
             delivery_days: [3, 7]
             options:
               - name: "Rekommenderat internationellt"
-                price_eur: 7.12
+                price_eur: 16.46
           - name: "Utrikes brev"
             max_weight_g: 100
-            price_eur: 3.92
+            price_eur: 6.41
             delivery_days: [3, 7]
+            options:
+              - name: "Rekommenderat internationellt"
+                price_eur: 16.46
+          - name: "Utrikes brev"
+            max_weight_g: 250
+            price_eur: 10.68
+            delivery_days: [3, 7]
+            options:
+              - name: "Rekommenderat internationellt"
+                price_eur: 16.46
           - name: "Utrikes brev"
             max_weight_g: 500
-            price_eur: 6.23
+            price_eur: 14.24
+            delivery_days: [3, 7]
+            options:
+              - name: "Rekommenderat internationellt"
+                price_eur: 16.46
+          - name: "Utrikes brev"
+            max_weight_g: 1000
+            price_eur: 20.47
+            delivery_days: [3, 7]
+            options:
+              - name: "Rekommenderat internationellt"
+                price_eur: 16.46
+          - name: "Utrikes brev"
+            max_weight_g: 2000
+            price_eur: 24.47
             delivery_days: [3, 7]
 
 parcels:
   domestic:
-    - name: "Skicka Lätt"
-      max_weight_kg: 0.5
-      price_eur: 4.45
-      delivery_days: [1, 3]
-      tracking: true
-    - name: "MyPack"
+    - name: "PostNord Service Point"
       max_weight_kg: 1
-      price_eur: 5.34
+      price_eur: 10.59
       delivery_days: [1, 3]
       tracking: true
       options:
-        - name: "Försäkring upp till 5000 SEK"
-          price_eur: 2.67
-    - name: "MyPack"
+        - name: "Varuförsäkring upp till 5000 SEK"
+          price_eur: 2.31
+    - name: "PostNord Service Point"
+      max_weight_kg: 2
+      price_eur: 13.79
+      delivery_days: [1, 3]
+      tracking: true
+      options:
+        - name: "Varuförsäkring upp till 5000 SEK"
+          price_eur: 2.31
+    - name: "PostNord Service Point"
+      max_weight_kg: 3
+      price_eur: 15.13
+      delivery_days: [1, 3]
+      tracking: true
+      options:
+        - name: "Varuförsäkring upp till 5000 SEK"
+          price_eur: 2.31
+    - name: "PostNord Service Point"
       max_weight_kg: 5
-      price_eur: 7.12
+      price_eur: 17.88
       delivery_days: [1, 3]
       tracking: true
       options:
-        - name: "Försäkring upp till 5000 SEK"
-          price_eur: 2.67
-    - name: "MyPack"
+        - name: "Varuförsäkring upp till 5000 SEK"
+          price_eur: 2.31
+    - name: "PostNord Service Point"
       max_weight_kg: 10
-      price_eur: 8.90
+      price_eur: 22.87
       delivery_days: [1, 3]
       tracking: true
       options:
-        - name: "Försäkring upp till 5000 SEK"
-          price_eur: 2.67
-    - name: "MyPack"
-      max_weight_kg: 20
-      price_eur: 13.35
+        - name: "Varuförsäkring upp till 5000 SEK"
+          price_eur: 2.31
+    - name: "PostNord Service Point"
+      max_weight_kg: 15
+      price_eur: 27.05
       delivery_days: [1, 3]
       tracking: true
+      options:
+        - name: "Varuförsäkring upp till 5000 SEK"
+          price_eur: 2.31
+    - name: "PostNord Service Point"
+      max_weight_kg: 20
+      price_eur: 31.59
+      delivery_days: [1, 3]
+      tracking: true
+      options:
+        - name: "Varuförsäkring upp till 5000 SEK"
+          price_eur: 2.31
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "EU"
+        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "IE", "LU", "DK", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT"]
         rates:
-          - name: "Paket Utrikes"
-            max_weight_kg: 0.5
-            price_eur: 10.68
-            delivery_days: [3, 7]
-            tracking: true
-          - name: "Paket Utrikes"
-            max_weight_kg: 2
-            price_eur: 15.58
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 1
+            price_eur: 35.41
             delivery_days: [3, 7]
             tracking: true
             options:
-              - name: "Försäkring"
-                price_eur: 4.45
-          - name: "Paket Utrikes"
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 2
+            price_eur: 39.77
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
             max_weight_kg: 5
-            price_eur: 22.25
+            price_eur: 52.77
             delivery_days: [3, 7]
             tracking: true
-          - name: "Paket Utrikes"
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
             max_weight_kg: 10
-            price_eur: 31.15
+            price_eur: 74.83
             delivery_days: [3, 7]
             tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 15
+            price_eur: 96.81
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 20
+            price_eur: 118.70
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+      - name: "Europe (non-EU)"
+        countries: ["CH", "GB", "NO", "IS", "LI"]
+        rates:
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 1
+            price_eur: 40.75
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 2
+            price_eur: 45.11
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 5
+            price_eur: 58.19
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 10
+            price_eur: 80.17
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 15
+            price_eur: 102.15
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25
+          - name: "Postpaket Utrikes"
+            max_weight_kg: 20
+            price_eur: 124.04
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Varuförsäkring"
+                price_eur: 9.25

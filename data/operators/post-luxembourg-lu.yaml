@@ -5,7 +5,16 @@ operator:
   currency: "EUR"
   website: "https://www.post.lu"
   logo: "post-luxembourg-lu.svg"
-  last_updated: "2026-02-01"
+  last_updated: "2026-08-01"
+  sources:
+    - title: "Liste de prix des services postaux n° 60"
+      url: "https://www.post.lu/documents/20125/2560773/post-courrier-colis-telechargements-Liste-de-prix.pdf/de6d664e-a27c-be81-0db4-5e4ed16d425a"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-08-01"
+    - title: "Our postage rates"
+      url: "https://www.post.lu/en/particuliers/colis-courrier/prix"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-08-01"
 
 letters:
   domestic:
@@ -15,19 +24,31 @@ letters:
       delivery_days: [1, 1]
       options:
         - name: "Recommandé"
-          price_eur: 4.50
-    - name: "Lettre domestique"
-      max_weight_g: 100
-      price_eur: 1.80
-      delivery_days: [1, 1]
+          price_eur: 5.50
+        - name: "Avis de réception"
+          price_eur: 2.10
     - name: "Lettre domestique"
       max_weight_g: 500
-      price_eur: 3.00
+      price_eur: 2.40
       delivery_days: [1, 1]
+      options:
+        - name: "Recommandé"
+          price_eur: 5.50
+        - name: "Avis de réception"
+          price_eur: 2.10
+    - name: "Lettre domestique"
+      max_weight_g: 2000
+      price_eur: 4.80
+      delivery_days: [1, 1]
+      options:
+        - name: "Recommandé"
+          price_eur: 5.50
+        - name: "Avis de réception"
+          price_eur: 2.10
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Zone 1"
+        countries: ["BE", "DE", "FR", "NL", "PT"]
         rates:
           - name: "Lettre internationale"
             max_weight_g: 50
@@ -37,75 +58,143 @@ letters:
               - name: "Recommandé international"
                 price_eur: 5.50
           - name: "Lettre internationale"
-            max_weight_g: 100
-            price_eur: 2.80
+            max_weight_g: 500
+            price_eur: 5.10
             delivery_days: [2, 5]
+            options:
+              - name: "Recommandé international"
+                price_eur: 5.50
+          - name: "Lettre internationale"
+            max_weight_g: 2000
+            price_eur: 8.50
+            delivery_days: [2, 5]
+            options:
+              - name: "Recommandé international"
+                price_eur: 5.50
+      - name: "Zone 2"
+        countries: ["AT", "BG", "HR", "DK", "ES", "EE", "FI", "GR", "HU", "IE", "IT", "LV", "LT", "NO", "PL", "RO", "GB", "SK", "SI", "SE", "CH", "CZ"]
+        rates:
+          - name: "Lettre internationale"
+            max_weight_g: 50
+            price_eur: 1.70
+            delivery_days: [2, 5]
+            options:
+              - name: "Recommandé international"
+                price_eur: 5.50
           - name: "Lettre internationale"
             max_weight_g: 500
-            price_eur: 5.50
+            price_eur: 5.10
             delivery_days: [2, 5]
+            options:
+              - name: "Recommandé international"
+                price_eur: 5.50
+          - name: "Lettre internationale"
+            max_weight_g: 2000
+            price_eur: 12.00
+            delivery_days: [2, 5]
+            options:
+              - name: "Recommandé international"
+                price_eur: 5.50
+      - name: "Zone 3"
+        countries: ["CY", "IS", "LI", "MT"]
+        rates:
+          - name: "Lettre internationale"
+            max_weight_g: 50
+            price_eur: 1.70
+            delivery_days: [2, 5]
+            options:
+              - name: "Recommandé international"
+                price_eur: 5.50
+          - name: "Lettre internationale"
+            max_weight_g: 500
+            price_eur: 5.10
+            delivery_days: [2, 5]
+            options:
+              - name: "Recommandé international"
+                price_eur: 5.50
+          - name: "Lettre internationale"
+            max_weight_g: 2000
+            price_eur: 25.00
+            delivery_days: [2, 5]
+            options:
+              - name: "Recommandé international"
+                price_eur: 5.50
 
 parcels:
   domestic:
-    - name: "Pack Up"
-      max_weight_kg: 0.5
-      price_eur: 4.50
+    - name: "Colis"
+      max_weight_kg: 2
+      price_eur: 7.00
       delivery_days: [1, 1]
       tracking: true
-      options:
-        - name: "Assurance jusqu'à 500 EUR"
-          price_eur: 2.50
-    - name: "Pack Up"
-      max_weight_kg: 1
-      price_eur: 4.50
+    - name: "Petit Colis (épaisseur max. 3 cm)"
+      max_weight_kg: 2
+      price_eur: 6.00
       delivery_days: [1, 1]
       tracking: true
-      options:
-        - name: "Assurance jusqu'à 500 EUR"
-          price_eur: 2.50
-    - name: "Pack Up"
-      max_weight_kg: 5
-      price_eur: 5.50
-      delivery_days: [1, 1]
-      tracking: true
-      options:
-        - name: "Assurance jusqu'à 500 EUR"
-          price_eur: 2.50
-    - name: "Pack Up"
+    - name: "Colis"
       max_weight_kg: 10
-      price_eur: 7.50
+      price_eur: 9.00
       delivery_days: [1, 1]
       tracking: true
-    - name: "Pack Up"
+    - name: "Colis"
       max_weight_kg: 30
-      price_eur: 9.50
+      price_eur: 22.00
       delivery_days: [1, 1]
       tracking: true
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Zone 1"
+        countries: ["BE", "DE", "FR", "NL", "PT"]
         rates:
-          - name: "Paquet international"
-            max_weight_kg: 0.5
-            price_eur: 8.50
-            delivery_days: [3, 6]
-            tracking: true
-          - name: "Paquet international"
+          - name: "Colis international"
             max_weight_kg: 2
-            price_eur: 12.50
+            price_eur: 12.00
             delivery_days: [3, 6]
             tracking: true
-            options:
-              - name: "Assurance"
-                price_eur: 3.50
-          - name: "Paquet international"
-            max_weight_kg: 5
-            price_eur: 17.50
-            delivery_days: [3, 6]
-            tracking: true
-          - name: "Paquet international"
+          - name: "Colis international"
             max_weight_kg: 10
-            price_eur: 24.50
+            price_eur: 20.00
+            delivery_days: [3, 6]
+            tracking: true
+          - name: "Colis international"
+            max_weight_kg: 30
+            price_eur: 40.00
+            delivery_days: [3, 6]
+            tracking: true
+      - name: "Zone 2"
+        countries: ["AT", "BG", "HR", "DK", "ES", "EE", "FI", "GR", "HU", "IE", "IT", "LV", "LT", "NO", "PL", "RO", "GB", "SK", "SI", "SE", "CH", "CZ"]
+        rates:
+          - name: "Colis international"
+            max_weight_kg: 2
+            price_eur: 16.00
+            delivery_days: [3, 6]
+            tracking: true
+          - name: "Colis international"
+            max_weight_kg: 10
+            price_eur: 45.00
+            delivery_days: [3, 6]
+            tracking: true
+          - name: "Colis international"
+            max_weight_kg: 30
+            price_eur: 75.00
+            delivery_days: [3, 6]
+            tracking: true
+      - name: "Zone 3"
+        countries: ["CY", "IS", "LI", "MT"]
+        rates:
+          - name: "Colis international"
+            max_weight_kg: 2
+            price_eur: 25.00
+            delivery_days: [3, 6]
+            tracking: true
+          - name: "Colis international"
+            max_weight_kg: 10
+            price_eur: 90.00
+            delivery_days: [3, 6]
+            tracking: true
+          - name: "Colis international"
+            max_weight_kg: 30
+            price_eur: 110.00
             delivery_days: [3, 6]
             tracking: true

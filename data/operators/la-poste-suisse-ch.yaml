@@ -5,113 +5,542 @@ operator:
   currency: "CHF"
   website: "https://www.post.ch"
   logo: "la-poste-suisse-ch.svg"
-  last_updated: "2026-01-01"
+  last_updated: "2027-01-01"
   sources:
-    - title: "Post CH price adjustments from 2027-01-01 (current prices: 'Preis bisher' column)"
-      url: "https://site.post.ch/de/ueber-uns/anpassung-angebot-briefe-und-pakete"
-      retrieved_at: "2026-11-16"
+    - title: "Post CH: Anpassungen der Dienstleistungen für Privatkundinnen und -kunden, gültig ab 1. Januar 2027"
+      url: "https://cdn.sanity.io/media-libraries/mlO0GuIhhoO8/files/containers/3H7shKALqAgRDBRsSB7BHQZaIbD/PRIME-26-Dienstleistungen-PK-2027-de"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Post CH: Das Angebot im Überblick, Januar 2026 (parcels and goods abroad, not changed in 2027)"
+      url: "https://www.post.ch/-/media/post/pk/dokumente/das-angebot-im-ueberblick.pdf?sc_lang=de&hash=01BA62EB4195D9071B2CA3094C98E4B0"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-01-01"
+    - title: "Post CH: PostPac International price zones by country"
+      url: "https://www.post.ch/-/media/portal-opp/pl/dokumente/laenderinformationen-preiszonen-befoerderungszeit-pakete.pdf?vs=16&sc_lang=en&hash=E62403CEF542B1C2C4E341C7E8A19969"
+      retrieved_at: "2026-12-27"
 
 letters:
   domestic:
     - name: "B-Post"
-      max_weight_g: 100
-      price_eur: 0.97
+      max_weight_g: 50
+      price_eur: 1.19
       delivery_days: [2, 3]
       options:
         - name: "Einschreiben"
-          price_eur: 5.63
+          price_eur: 6.38
     - name: "A-Post"
-      max_weight_g: 100
-      price_eur: 1.16
+      max_weight_g: 50
+      price_eur: 1.51
       delivery_days: [1, 1]
       options:
         - name: "Einschreiben"
-          price_eur: 5.63
+          price_eur: 6.05
+    - name: "B-Post Midibrief"
+      max_weight_g: 500
+      price_eur: 1.46
+      delivery_days: [2, 3]
+      options:
+        - name: "Einschreiben"
+          price_eur: 6.11
+    - name: "A-Post Midibrief"
+      max_weight_g: 500
+      price_eur: 1.84
+      delivery_days: [1, 1]
+      options:
+        - name: "Einschreiben"
+          price_eur: 5.73
     - name: "B-Post Grossbrief"
       max_weight_g: 1000
-      price_eur: 1.94
+      price_eur: 2.43
       delivery_days: [2, 3]
       options:
         - name: "Einschreiben"
-          price_eur: 5.63
+          price_eur: 5.14
     - name: "A-Post Grossbrief"
       max_weight_g: 1000
-      price_eur: 2.43
+      price_eur: 2.97
       delivery_days: [1, 1]
+      options:
+        - name: "Einschreiben"
+          price_eur: 4.60
   international:
     zones:
+      - name: "Liechtenstein (tarif national)"
+        countries: ["LI"]
+        rates:
+          - name: "B-Post"
+            max_weight_g: 50
+            price_eur: 1.19
+            delivery_days: [2, 3]
+            options:
+              - name: "Einschreiben"
+                price_eur: 6.38
+          - name: "A-Post"
+            max_weight_g: 50
+            price_eur: 1.51
+            delivery_days: [1, 1]
+            options:
+              - name: "Einschreiben"
+                price_eur: 6.05
+          - name: "B-Post Midibrief"
+            max_weight_g: 500
+            price_eur: 1.46
+            delivery_days: [2, 3]
+            options:
+              - name: "Einschreiben"
+                price_eur: 6.11
+          - name: "A-Post Midibrief"
+            max_weight_g: 500
+            price_eur: 1.84
+            delivery_days: [1, 1]
+            options:
+              - name: "Einschreiben"
+                price_eur: 5.73
+          - name: "B-Post Grossbrief"
+            max_weight_g: 1000
+            price_eur: 2.43
+            delivery_days: [2, 3]
+            options:
+              - name: "Einschreiben"
+                price_eur: 5.14
+          - name: "A-Post Grossbrief"
+            max_weight_g: 1000
+            price_eur: 2.97
+            delivery_days: [1, 1]
+            options:
+              - name: "Einschreiben"
+                price_eur: 4.60
       - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS"]
         rates:
           - name: "Priority"
             max_weight_g: 20
-            price_eur: 1.84
+            price_eur: 2.16
             delivery_days: [3, 5]
             options:
               - name: "Einschreiben International"
-                price_eur: 5.63
+                price_eur: 7.35
+          - name: "Priority"
+            max_weight_g: 50
+            price_eur: 3.46
+            delivery_days: [3, 5]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 7.35
           - name: "Priority"
             max_weight_g: 100
-            price_eur: 4.17
+            price_eur: 4.87
             delivery_days: [3, 5]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 7.35
+          - name: "Priority"
+            max_weight_g: 250
+            price_eur: 8.65
+            delivery_days: [3, 5]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 7.35
           - name: "Priority"
             max_weight_g: 500
-            price_eur: 11.64
+            price_eur: 13.52
             delivery_days: [3, 5]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 7.35
+          - name: "Priority"
+            max_weight_g: 1000
+            price_eur: 20.54
+            delivery_days: [3, 5]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 7.35
 
 parcels:
   domestic:
     - name: "PostPac Economy"
       max_weight_kg: 2
-      price_eur: 8.73
+      price_eur: 9.73
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Versicherung bis 500 CHF"
-          price_eur: 2.91
-    - name: "PostPac Economy"
-      max_weight_kg: 5
-      price_eur: 10.19
-      delivery_days: [2, 3]
-      tracking: true
-      options:
-        - name: "Versicherung bis 500 CHF"
-          price_eur: 2.91
+        - name: "Signature"
+          price_eur: 1.62
+        - name: "Assurance"
+          price_eur: 7.57
     - name: "PostPac Economy"
       max_weight_kg: 10
-      price_eur: 12.13
+      price_eur: 12.97
       delivery_days: [2, 3]
       tracking: true
+      options:
+        - name: "Signature"
+          price_eur: 1.62
+        - name: "Assurance"
+          price_eur: 7.57
     - name: "PostPac Economy"
       max_weight_kg: 30
-      price_eur: 16.01
+      price_eur: 22.71
       delivery_days: [2, 3]
       tracking: true
+      options:
+        - name: "Signature"
+          price_eur: 1.62
+        - name: "Assurance"
+          price_eur: 7.57
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Liechtenstein (tarif national)"
+        countries: ["LI"]
         rates:
-          - name: "PostPac Economy International"
+          - name: "PostPac Economy"
+            max_weight_kg: 2
+            price_eur: 9.73
+            delivery_days: [2, 3]
+            tracking: true
+            options:
+              - name: "Signature"
+                price_eur: 1.62
+              - name: "Assurance"
+                price_eur: 7.57
+          - name: "PostPac Economy"
+            max_weight_kg: 10
+            price_eur: 12.97
+            delivery_days: [2, 3]
+            tracking: true
+            options:
+              - name: "Signature"
+                price_eur: 1.62
+              - name: "Assurance"
+                price_eur: 7.57
+          - name: "PostPac Economy"
+            max_weight_kg: 30
+            price_eur: 22.71
+            delivery_days: [2, 3]
+            tracking: true
+            options:
+              - name: "Signature"
+                price_eur: 1.62
+              - name: "Assurance"
+                price_eur: 7.57
+      - name: "1"
+        countries: ["DE", "FR", "IT", "BE", "NL", "AT", "GB", "LU", "DK"]
+        rates:
+          - name: "Kleinwaren International"
+            max_weight_kg: 0.1
+            price_eur: 4.87
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 0.25
+            price_eur: 10.27
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
             max_weight_kg: 0.5
-            price_eur: 15.52
+            price_eur: 15.68
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 1
+            price_eur: 22.16
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 1.5
+            price_eur: 27.57
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 2
+            price_eur: 32.98
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "PostPac International"
+            max_weight_kg: 2
+            price_eur: 38.92
             delivery_days: [4, 8]
             tracking: true
             options:
-              - name: "Versicherung International"
-                price_eur: 4.85
-          - name: "PostPac Economy International"
-            max_weight_kg: 2
-            price_eur: 19.40
-            delivery_days: [4, 8]
-            tracking: true
-          - name: "PostPac Economy International"
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
             max_weight_kg: 5
-            price_eur: 29.10
+            price_eur: 49.74
             delivery_days: [4, 8]
             tracking: true
-          - name: "PostPac Economy International"
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
             max_weight_kg: 10
-            price_eur: 38.80
+            price_eur: 56.22
             delivery_days: [4, 8]
             tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 15
+            price_eur: 63.79
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 20
+            price_eur: 70.28
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 25
+            price_eur: 76.77
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 30
+            price_eur: 82.17
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+      - name: "2"
+        countries: ["ES", "PT", "IE", "SE", "NO", "FI", "PL", "CZ", "HU", "SK", "SI", "LT", "LV", "EE"]
+        rates:
+          - name: "Kleinwaren International"
+            max_weight_kg: 0.1
+            price_eur: 4.87
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 0.25
+            price_eur: 10.27
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 0.5
+            price_eur: 15.68
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 1
+            price_eur: 22.16
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 1.5
+            price_eur: 27.57
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 2
+            price_eur: 32.98
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "PostPac International"
+            max_weight_kg: 2
+            price_eur: 43.25
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 5
+            price_eur: 55.14
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 10
+            price_eur: 65.95
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 15
+            price_eur: 78.93
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 20
+            price_eur: 89.74
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 25
+            price_eur: 100.55
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 30
+            price_eur: 111.36
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+      - name: "3"
+        countries: ["RO", "GR", "BG", "HR", "CY", "MT", "IS"]
+        rates:
+          - name: "Kleinwaren International"
+            max_weight_kg: 0.1
+            price_eur: 4.87
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 0.25
+            price_eur: 10.27
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 0.5
+            price_eur: 15.68
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 1
+            price_eur: 22.16
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 1.5
+            price_eur: 27.57
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "Kleinwaren International"
+            max_weight_kg: 2
+            price_eur: 32.98
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "PRIORITY Plus"
+                price_eur: 5.41
+          - name: "PostPac International"
+            max_weight_kg: 2
+            price_eur: 45.41
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 5
+            price_eur: 61.63
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 10
+            price_eur: 73.52
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 15
+            price_eur: 89.74
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 20
+            price_eur: 102.71
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 25
+            price_eur: 118.93
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22
+          - name: "PostPac International"
+            max_weight_kg: 30
+            price_eur: 132.99
+            delivery_days: [4, 8]
+            tracking: true
+            options:
+              - name: "Zusatzversicherung bis 3000 CHF"
+                price_eur: 16.22

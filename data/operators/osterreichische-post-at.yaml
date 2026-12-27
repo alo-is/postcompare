@@ -5,11 +5,23 @@ operator:
   currency: "EUR"
   website: "https://www.post.at"
   logo: "osterreichische-post-at.svg"
-  last_updated: "2026-02-01"
+  last_updated: "2027-01-01"
   sources:
-    - title: "Österreichische Post Produkt- und Preisverzeichnis Brief International (Ausgabe 3/2026, PRIORITY)"
-      url: "https://assets.post.at/-/media/Dokumente/De/AGB/PPV-Brief-International-01092026.pdf"
-      retrieved_at: "2026-11-16"
+    - title: "Österreichische Post Produkt- und Preisverzeichnis Brief International (Ausgabe 1/2027, PRIORITY)"
+      url: "https://assets.post.at/-/media/Dokumente/De/AGB/PPV-Brief-International_01012027.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Österreichische Post AGB Brief National mit Entgelten (Ausgabe 1/2027)"
+      url: "https://assets.post.at/-/media/Dokumente/De/AGB/AGB-Brief-National_01012027.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Österreichische Post Produkt- und Preisverzeichnis Paket Österreich (incl. LKW-Mautzuschlag)"
+      url: "https://assets.post.at/-/media/Dokumente/De/AGB/PPV-Paket-Oesterreich-01072026.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-07-01"
+    - title: "Österreichische Post Produkt- und Preisverzeichnis Paket International (incl. LKW-Mautzuschlag)"
+      url: "https://assets.post.at/-/media/Dokumente/De/AGB/PPV-Paket-International-01092026.pdf"
+      retrieved_at: "2026-12-27"
       effective_from: "2026-09-01"
 
 letters:
@@ -19,24 +31,34 @@ letters:
       price_eur: 1.00
       delivery_days: [2, 3]
       options:
+        - name: "Einschreiben Einfach"
+          price_eur: 2.50
         - name: "Einschreiben"
-          price_eur: 2.75
+          price_eur: 3.50
         - name: "Premium"
-          price_eur: 0.30
-    - name: "Brief S"
-      max_weight_g: 50
-      price_eur: 1.00
-      delivery_days: [2, 3]
-      options:
-        - name: "Einschreiben"
-          price_eur: 2.75
+          price_eur: 0.90
     - name: "Brief M"
-      max_weight_g: 500
+      max_weight_g: 75
       price_eur: 1.55
       delivery_days: [2, 3]
       options:
+        - name: "Einschreiben Einfach"
+          price_eur: 2.50
         - name: "Einschreiben"
-          price_eur: 2.75
+          price_eur: 3.50
+        - name: "Premium"
+          price_eur: 0.90
+    - name: "Päckchen S"
+      max_weight_g: 2000
+      price_eur: 3.10
+      delivery_days: [2, 3]
+      options:
+        - name: "Einschreiben Einfach"
+          price_eur: 2.50
+        - name: "Einschreiben"
+          price_eur: 3.50
+        - name: "Premium"
+          price_eur: 0.90
   international:
     zones:
       - name: "Europe"
@@ -44,81 +66,239 @@ letters:
         rates:
           - name: "Brief Europa"
             max_weight_g: 20
-            price_eur: 1.45
+            price_eur: 1.50
             delivery_days: [3, 6]
             options:
               - name: "Einschreiben International"
-                price_eur: 3.90
+                price_eur: 3.95
           - name: "Brief Europa"
             max_weight_g: 75
-            price_eur: 2.40
+            price_eur: 2.45
             delivery_days: [3, 6]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 3.95
           - name: "Brief Europa"
             max_weight_g: 2000
-            price_eur: 8.45
+            price_eur: 8.70
             delivery_days: [3, 6]
+            options:
+              - name: "Einschreiben International"
+                price_eur: 3.95
 
 parcels:
   domestic:
     - name: "Paket"
       max_weight_kg: 1
-      price_eur: 6.40
+      price_eur: 6.61
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Versicherung bis 510 EUR"
-          price_eur: 2.50
+        - name: "Wertangabe bis 500 EUR"
+          price_eur: 5.45
     - name: "Paket"
       max_weight_kg: 2
-      price_eur: 7.68
+      price_eur: 7.94
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Versicherung bis 510 EUR"
-          price_eur: 2.50
+        - name: "Wertangabe bis 500 EUR"
+          price_eur: 5.45
     - name: "Paket"
       max_weight_kg: 4
-      price_eur: 8.95
+      price_eur: 9.25
       delivery_days: [2, 3]
       tracking: true
       options:
-        - name: "Versicherung bis 510 EUR"
-          price_eur: 2.50
+        - name: "Wertangabe bis 500 EUR"
+          price_eur: 5.45
     - name: "Paket"
       max_weight_kg: 10
-      price_eur: 12.77
+      price_eur: 13.21
       delivery_days: [2, 3]
       tracking: true
+      options:
+        - name: "Wertangabe bis 500 EUR"
+          price_eur: 5.45
     - name: "Paket"
       max_weight_kg: 31.5
-      price_eur: 20.43
+      price_eur: 21.13
       delivery_days: [2, 3]
       tracking: true
+      options:
+        - name: "Wertangabe bis 500 EUR"
+          price_eur: 6.54
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "1a"
+        countries: ["DE", "HR", "PL", "SK", "SI", "CZ", "HU"]
         rates:
-          - name: "Paket Europa"
-            max_weight_kg: 0.5
-            price_eur: 7.90
+          - name: "Paket Plus International"
+            max_weight_kg: 1
+            price_eur: 18.39
             delivery_days: [3, 7]
             tracking: true
             options:
-              - name: "Versicherung International"
-                price_eur: 4.00
-          - name: "Paket Europa"
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
             max_weight_kg: 2
-            price_eur: 10.90
+            price_eur: 20.90
             delivery_days: [3, 7]
             tracking: true
-          - name: "Paket Europa"
-            max_weight_kg: 5
-            price_eur: 14.90
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 4
+            price_eur: 24.66
             delivery_days: [3, 7]
             tracking: true
-          - name: "Paket Europa"
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
             max_weight_kg: 10
-            price_eur: 19.90
+            price_eur: 29.23
             delivery_days: [3, 7]
             tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 31.5
+            price_eur: 62.67
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 9.29
+      - name: "1b"
+        countries: ["BE", "BG", "EE", "FI", "FR", "IT", "LT", "LU", "NL", "RO"]
+        rates:
+          - name: "Paket Plus International"
+            max_weight_kg: 1
+            price_eur: 19.01
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 2
+            price_eur: 21.52
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 4
+            price_eur: 25.29
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 10
+            price_eur: 30.38
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 31.5
+            price_eur: 83.40
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 9.29
+      - name: "1c"
+        countries: ["DK", "GR", "IE", "LV", "MT", "PT", "SE", "ES", "CY"]
+        rates:
+          - name: "Paket Plus International"
+            max_weight_kg: 1
+            price_eur: 19.64
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 2
+            price_eur: 22.15
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 4
+            price_eur: 25.93
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 10
+            price_eur: 38.48
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 31.5
+            price_eur: 108.34
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 9.29
+      - name: "2"
+        countries: ["CH", "GB", "NO", "IS", "LI"]
+        rates:
+          - name: "Paket Plus International"
+            max_weight_kg: 1
+            price_eur: 21.01
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 2
+            price_eur: 22.55
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 4
+            price_eur: 30.96
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 10
+            price_eur: 54.00
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74
+          - name: "Paket Plus International"
+            max_weight_kg: 31.5
+            price_eur: 145.58
+            delivery_days: [3, 7]
+            tracking: true
+            options:
+              - name: "Wertangabe bis 500 EUR"
+                price_eur: 7.74

@@ -5,12 +5,12 @@ operator:
   currency: "EUR"
   website: "https://www.post.lt"
   logo: "lietuvos-pastas-lt.svg"
-  last_updated: "2026-07-13"
+  last_updated: "2027-01-01"
   sources:
-    - title: "Lietuvos paštas UPP tariff update"
-      url: "https://www.post.lt/lt/apie-mus/naujienos/nuo-2026-m-liepos-13-d-nauji-upp-tarifai-daugiau-prieinamumo-klientams"
-      retrieved_at: "2026-08-10"
-      effective_from: "2026-07-13"
+    - title: "Lietuvos paštas — Universaliosios pašto paslaugos tarifai nuo 2027 m. sausio 1 d."
+      url: "https://www.post.lt/sites/default/files/tarptautin%C4%97s%20siuntos/UPP_tarifai_2027-01-01.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
 
 letters:
   domestic:
@@ -20,89 +20,2779 @@ letters:
       delivery_days: [2, 3]
       options:
         - name: "Registruotas"
-          price_eur: 1.80
+          price_eur: 2.65
+    - name: "Paprastas laiškas"
+      max_weight_g: 500
+      price_eur: 2.30
+      delivery_days: [2, 3]
+      options:
+        - name: "Registruotas"
+          price_eur: 2.30
+    - name: "Didžioji korespondencijos siunta"
+      max_weight_g: 2000
+      price_eur: 5.80
+      delivery_days: [2, 3]
+      options:
+        - name: "Registruotas"
+          price_eur: 1.85
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Vokietija"
+        countries: ["DE"]
         rates:
           - name: "Tarptautinis laiškas"
             max_weight_g: 20
-            price_eur: 1.10
+            price_eur: 2.45
             delivery_days: [3, 7]
             options:
               - name: "Registruotas tarptautinis"
-                price_eur: 2.80
+                price_eur: 4.30
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.60
           - name: "Tarptautinis laiškas"
             max_weight_g: 100
-            price_eur: 1.80
+            price_eur: 3.65
             delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.75
           - name: "Tarptautinis laiškas"
             max_weight_g: 500
+            price_eur: 4.55
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.50
+      - name: "Prancūzija"
+        countries: ["FR"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.50
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.25
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.50
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.55
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.85
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.55
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.50
+      - name: "Ispanija"
+        countries: ["ES"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.40
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.75
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.60
+      - name: "Italija"
+        countries: ["IT"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.30
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.45
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.45
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.00
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.45
+      - name: "Belgija"
+        countries: ["BE"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.35
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.40
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.45
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.60
+      - name: "Olandija (Nyderlandai)"
+        countries: ["NL"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.50
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.70
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.75
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.55
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.85
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.55
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.70
+      - name: "Portugalija"
+        countries: ["PT"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.85
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.95
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.90
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.95
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.95
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.80
+      - name: "Austrija"
+        countries: ["AT"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.70
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.90
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.75
+      - name: "Šveicarija"
+        countries: ["CH"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.80
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 5.00
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.30
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.70
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 5.25
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.95
+      - name: "Didžioji Britanija"
+        countries: ["GB"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.45
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.50
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.80
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.45
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.05
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.80
+      - name: "Airija"
+        countries: ["IE"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.40
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 3.00
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.45
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.80
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.75
+      - name: "Liuksemburgas"
+        countries: ["LU"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.50
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.75
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.90
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.75
+      - name: "Švedija"
+        countries: ["SE"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.35
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.45
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.65
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.95
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.30
+      - name: "Danija"
+        countries: ["DK"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.35
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.70
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.00
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.75
+      - name: "Norvegija"
+        countries: ["NO"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.60
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.90
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.20
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.10
+      - name: "Suomija"
+        countries: ["FI"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.75
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.90
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.20
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.95
+      - name: "Lenkija"
+        countries: ["PL"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.45
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.10
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.50
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.25
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.45
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.35
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.65
+      - name: "Čekija"
+        countries: ["CZ"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.70
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.15
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 5.20
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.35
+      - name: "Rumunija"
+        countries: ["RO"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.60
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.15
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.20
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.55
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.65
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.60
+      - name: "Vengrija"
+        countries: ["HU"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.50
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.75
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.95
+      - name: "Graikija"
+        countries: ["GR"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.25
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.35
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.65
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.45
+      - name: "Bulgarija"
+        countries: ["BG"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.10
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.10
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.20
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.35
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.00
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.95
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.60
+      - name: "Kroatija"
+        countries: ["HR"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.25
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.50
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.30
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.90
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.30
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.45
+      - name: "Slovakija"
+        countries: ["SK"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.30
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.90
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.40
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.90
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.45
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.95
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.80
+      - name: "Slovėnija"
+        countries: ["SI"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.50
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.60
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.90
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.95
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.60
+      - name: "Latvija"
+        countries: ["LV"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.15
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.15
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.55
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.30
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.50
+      - name: "Estija"
+        countries: ["EE"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.70
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.65
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.85
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 5.00
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
             price_eur: 3.80
             delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.35
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 5.25
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.10
+      - name: "Kipras"
+        countries: ["CY"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.20
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.15
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.25
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.40
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.55
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.65
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.45
+      - name: "Malta"
+        countries: ["MT"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.25
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.25
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.25
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.60
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.55
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.45
+      - name: "Islandija"
+        countries: ["IS"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.80
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.75
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.95
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.90
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.75
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.25
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 5.20
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.80
+      - name: "Lichtenšteinas"
+        countries: ["LI"]
+        rates:
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 20
+            price_eur: 2.30
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.45
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 50
+            price_eur: 2.35
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 4.00
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 100
+            price_eur: 3.65
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.35
+          - name: "Tarptautinis laiškas"
+            max_weight_g: 500
+            price_eur: 4.95
+            delivery_days: [3, 7]
+            options:
+              - name: "Registruotas tarptautinis"
+                price_eur: 3.30
 
 parcels:
   domestic:
     - name: "Siuntinys"
-      max_weight_kg: 0.5
-      price_eur: 2.50
-      delivery_days: [1, 3]
-      tracking: true
-      options:
-        - name: "Draudimas iki 500 EUR"
-          price_eur: 1.20
-    - name: "Siuntinys"
       max_weight_kg: 1
-      price_eur: 3.00
+      price_eur: 5.35
       delivery_days: [1, 3]
       tracking: true
-      options:
-        - name: "Draudimas iki 500 EUR"
-          price_eur: 1.20
+    - name: "Siuntinys"
+      max_weight_kg: 2
+      price_eur: 6.75
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 3
+      price_eur: 8.15
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 4
+      price_eur: 9.55
+      delivery_days: [1, 3]
+      tracking: true
     - name: "Siuntinys"
       max_weight_kg: 5
-      price_eur: 4.00
+      price_eur: 10.95
       delivery_days: [1, 3]
       tracking: true
-      options:
-        - name: "Draudimas iki 500 EUR"
-          price_eur: 1.20
+    - name: "Siuntinys"
+      max_weight_kg: 6
+      price_eur: 12.35
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 7
+      price_eur: 13.75
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 8
+      price_eur: 15.15
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 9
+      price_eur: 16.55
+      delivery_days: [1, 3]
+      tracking: true
     - name: "Siuntinys"
       max_weight_kg: 10
-      price_eur: 5.50
+      price_eur: 17.95
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 11
+      price_eur: 23.37
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 12
+      price_eur: 25.06
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 13
+      price_eur: 26.75
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 14
+      price_eur: 28.44
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 15
+      price_eur: 30.13
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 16
+      price_eur: 31.82
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 17
+      price_eur: 33.51
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 18
+      price_eur: 35.20
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 19
+      price_eur: 36.89
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 20
+      price_eur: 38.58
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 21
+      price_eur: 40.27
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 22
+      price_eur: 41.96
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 23
+      price_eur: 43.65
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 24
+      price_eur: 45.34
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 25
+      price_eur: 47.03
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 26
+      price_eur: 48.72
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 27
+      price_eur: 50.41
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 28
+      price_eur: 52.10
+      delivery_days: [1, 3]
+      tracking: true
+    - name: "Siuntinys"
+      max_weight_kg: 29
+      price_eur: 53.79
       delivery_days: [1, 3]
       tracking: true
     - name: "Siuntinys"
       max_weight_kg: 30
-      price_eur: 7.50
+      price_eur: 55.48
       delivery_days: [1, 3]
       tracking: true
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Vokietija"
+        countries: ["DE"]
         rates:
           - name: "Tarptautinis siuntinys"
-            max_weight_kg: 0.5
-            price_eur: 6.50
+            max_weight_kg: 1
+            price_eur: 9.70
             delivery_days: [4, 8]
             tracking: true
           - name: "Tarptautinis siuntinys"
             max_weight_kg: 2
-            price_eur: 10.50
+            price_eur: 11.30
             delivery_days: [4, 8]
             tracking: true
-            options:
-              - name: "Draudimas"
-                price_eur: 2.50
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 12.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 14.50
+            delivery_days: [4, 8]
+            tracking: true
           - name: "Tarptautinis siuntinys"
             max_weight_kg: 5
-            price_eur: 15.50
+            price_eur: 16.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 17.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 19.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 20.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 22.50
             delivery_days: [4, 8]
             tracking: true
           - name: "Tarptautinis siuntinys"
             max_weight_kg: 10
+            price_eur: 24.10
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Prancūzija"
+        countries: ["FR"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 17.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 19.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 22.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 24.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 27.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 29.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 31.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 34.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 36.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 39.15
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Ispanija"
+        countries: ["ES"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 18.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 21.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 24.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 27.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 31.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 34.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 37.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 40.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 43.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 46.55
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Italija"
+        countries: ["IT"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 17.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 20.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 24.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 27.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 30.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 33.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 36.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 40.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 43.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 46.40
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Belgija"
+        countries: ["BE"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 19.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 22.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 25.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 28.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 31.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 35.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 38.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 41.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 44.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 47.45
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Olandija (Nyderlandai)"
+        countries: ["NL"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 10.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 12.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 13.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 15.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 17.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 19.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 20.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 22.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 24.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 26.20
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Portugalija"
+        countries: ["PT"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 19.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 22.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 25.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 28.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 31.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 34.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 37.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 40.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 43.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 46.75
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Austrija"
+        countries: ["AT"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 17.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 20.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 23.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 26.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 28.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 31.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 34.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 37.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 39.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 42.50
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Šveicarija"
+        countries: ["CH"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 17.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 19.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 22.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 24.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 27.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 30.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 32.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 35.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 37.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 40.50
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Didžioji Britanija"
+        countries: ["GB"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 21.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 25.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 30.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 35.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 40.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 44.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 49.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 54.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 59.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 63.95
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Airija"
+        countries: ["IE"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 15.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 18.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 21.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 24.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 27.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 30.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 33.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 36.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 39.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 42.65
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Liuksemburgas"
+        countries: ["LU"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 17.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 20.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 23.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 26.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 29.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 32.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 35.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 38.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 41.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 44.45
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Švedija"
+        countries: ["SE"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 18.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 20.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 23.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 26.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 29.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 32.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 34.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 37.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 40.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 43.25
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Danija"
+        countries: ["DK"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 19.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
             price_eur: 22.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 24.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 27.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 30.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 32.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 35.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 38.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 40.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 43.60
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Norvegija"
+        countries: ["NO"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 20.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 23.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 26.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 29.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 33.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 36.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 39.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 42.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 45.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 49.05
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Suomija"
+        countries: ["FI"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 18.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 21.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 24.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 27.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 30.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 33.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 36.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 39.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 42.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 45.00
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Lenkija"
+        countries: ["PL"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 17.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 20.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 23.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 26.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 30.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 33.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 36.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 40.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 46.70
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Čekija"
+        countries: ["CZ"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 14.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 17.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 20.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 23.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 26.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 29.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 32.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 35.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 38.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 41.10
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Rumunija"
+        countries: ["RO"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 20.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 23.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 27.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 31.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 35.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 39.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 43.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 47.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 51.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 55.10
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Vengrija"
+        countries: ["HU"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 18.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 22.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 25.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 28.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 31.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 35.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 38.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 41.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 44.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 48.10
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Graikija"
+        countries: ["GR"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 16.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 20.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 24.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 27.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 31.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 34.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 38.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 42.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 45.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 49.35
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Bulgarija"
+        countries: ["BG"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 15.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 18.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 21.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 25.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 28.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 31.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 35.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 38.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 41.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 44.90
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Kroatija"
+        countries: ["HR"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 13.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 16.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 20.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 23.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 26.10
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 29.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 32.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 35.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 38.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 41.35
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Slovakija"
+        countries: ["SK"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 14.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 18.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 21.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 24.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 28.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 31.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 34.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 37.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 41.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 44.55
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Slovėnija"
+        countries: ["SI"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 14.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 17.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 19.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 22.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 24.95
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 27.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 30.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 32.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 35.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 37.70
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Latvija"
+        countries: ["LV"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 13.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 16.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 19.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 22.85
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 26.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 29.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 32.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 35.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 38.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 41.75
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Estija"
+        countries: ["EE"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 16.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 19.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 22.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 25.05
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 27.90
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 30.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 33.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 36.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 39.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 42.15
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Kipras"
+        countries: ["CY"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 18.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 22.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 25.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 29.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 32.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 36.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 40.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 43.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 47.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 50.80
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Malta"
+        countries: ["MT"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 19.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 24.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 29.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 34.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 40.00
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 45.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 50.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 55.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 60.80
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 66.00
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Islandija"
+        countries: ["IS"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 22.75
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 26.70
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 30.65
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 34.60
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 38.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 42.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 46.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 50.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 54.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 58.30
+            delivery_days: [4, 8]
+            tracking: true
+      - name: "Lichtenšteinas"
+        countries: ["LI"]
+        rates:
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 1
+            price_eur: 15.55
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 2
+            price_eur: 18.50
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 3
+            price_eur: 21.45
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 4
+            price_eur: 24.40
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 5
+            price_eur: 27.35
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 6
+            price_eur: 30.30
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 7
+            price_eur: 33.25
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 8
+            price_eur: 36.20
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 9
+            price_eur: 39.15
+            delivery_days: [4, 8]
+            tracking: true
+          - name: "Tarptautinis siuntinys"
+            max_weight_kg: 10
+            price_eur: 42.10
             delivery_days: [4, 8]
             tracking: true

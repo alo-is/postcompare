@@ -11,41 +11,41 @@ letters:
   domestic:
     - name: "2nd Class"
       max_weight_g: 100
-      price_eur: 1.06
+      price_eur: 1.09
       delivery_days: [2, 3]
       options:
         - name: "Signed For"
-          price_eur: 1.86
+          price_eur: 1.91
     - name: "1st Class"
       max_weight_g: 100
-      price_eur: 2.09
+      price_eur: 2.15
       delivery_days: [1, 2]
       options:
         - name: "Signed For"
-          price_eur: 1.86
+          price_eur: 1.91
     - name: "2nd Class Large Letter"
       max_weight_g: 250
-      price_eur: 1.80
+      price_eur: 1.85
       delivery_days: [2, 3]
     - name: "1st Class Large Letter"
       max_weight_g: 250
-      price_eur: 3.83
+      price_eur: 3.94
       delivery_days: [1, 2]
     - name: "2nd Class Large Letter"
       max_weight_g: 500
-      price_eur: 2.09
+      price_eur: 2.15
       delivery_days: [2, 3]
     - name: "1st Class Large Letter"
       max_weight_g: 500
-      price_eur: 4.18
+      price_eur: 4.30
       delivery_days: [1, 2]
     - name: "2nd Class Large Letter"
       max_weight_g: 750
-      price_eur: 2.55
+      price_eur: 2.63
       delivery_days: [2, 3]
     - name: "1st Class Large Letter"
       max_weight_g: 750
-      price_eur: 4.64
+      price_eur: 4.78
       delivery_days: [1, 2]
   international:
     zones:
@@ -54,63 +54,63 @@ letters:
         rates:
           - name: "International Standard"
             max_weight_g: 20
-            price_eur: 2.90
+            price_eur: 2.99
             delivery_days: [5, 7]
             options:
               - name: "International Signed"
-                price_eur: 7.54
+                price_eur: 7.76
           - name: "International Standard"
             max_weight_g: 100
-            price_eur: 3.71
+            price_eur: 3.82
             delivery_days: [5, 7]
             options:
               - name: "International Signed"
-                price_eur: 7.54
+                price_eur: 7.76
           - name: "International Standard Large"
             max_weight_g: 250
-            price_eur: 5.10
+            price_eur: 5.26
             delivery_days: [5, 7]
 
 parcels:
   domestic:
     - name: "Royal Mail 2nd Class Small Parcel"
       max_weight_kg: 2
-      price_eur: 4.93
+      price_eur: 5.08
       delivery_days: [2, 3]
       tracking: true
     - name: "Royal Mail 2nd Class Medium Parcel"
       max_weight_kg: 2
-      price_eur: 8.06
+      price_eur: 8.30
       delivery_days: [2, 3]
       tracking: true
     - name: "Royal Mail 2nd Class Medium Parcel"
       max_weight_kg: 10
-      price_eur: 10.15
+      price_eur: 10.45
       delivery_days: [2, 3]
       tracking: true
     - name: "Royal Mail 2nd Class Medium Parcel"
       max_weight_kg: 20
-      price_eur: 15.25
+      price_eur: 15.71
       delivery_days: [2, 3]
       tracking: true
     - name: "Royal Mail 1st Class Small Parcel"
       max_weight_kg: 2
-      price_eur: 6.32
+      price_eur: 6.51
       delivery_days: [1, 2]
       tracking: true
     - name: "Royal Mail 1st Class Medium Parcel"
       max_weight_kg: 2
-      price_eur: 9.34
+      price_eur: 9.62
       delivery_days: [1, 2]
       tracking: true
     - name: "Royal Mail 1st Class Medium Parcel"
       max_weight_kg: 10
-      price_eur: 11.66
+      price_eur: 12.00
       delivery_days: [1, 2]
       tracking: true
     - name: "Royal Mail 1st Class Medium Parcel"
       max_weight_kg: 20
-      price_eur: 17.92
+      price_eur: 18.45
       delivery_days: [1, 2]
       tracking: true
   international:
@@ -120,27 +120,27 @@ parcels:
         rates:
           - name: "International Tracked & Signed"
             max_weight_kg: 1
-            price_eur: 16.59
+            price_eur: 17.08
             delivery_days: [5, 10]
             tracking: true
             options:
               - name: "Insurance up to 250 GBP"
-                price_eur: 6.73
+                price_eur: 6.93
           - name: "International Tracked & Signed"
             max_weight_kg: 2
-            price_eur: 17.28
+            price_eur: 17.80
             delivery_days: [5, 10]
             tracking: true
             options:
               - name: "Insurance up to 250 GBP"
-                price_eur: 6.73
+                price_eur: 6.93
           - name: "International Tracked & Signed"
             max_weight_kg: 5
-            price_eur: 23.20
+            price_eur: 23.89
             delivery_days: [5, 10]
             tracking: true
           - name: "International Tracked & Signed"
             max_weight_kg: 10
-            price_eur: 34.80
+            price_eur: 35.83
             delivery_days: [5, 10]
             tracking: true

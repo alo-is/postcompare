@@ -6,6 +6,14 @@ operator:
   website: "https://www.anpost.com"
   logo: "an-post-ie.svg"
   last_updated: "2026-02-03"
+  sources:
+    - title: "An Post – Guide to postal rates, effective from 3rd February 2026 (PDF)"
+      url: "https://www.anpost.com/getmedia/dd03f3ab-3027-442a-900a-86cd2f802612/10010982-Guide-Postal-Rates-A4-Feb-2026-P-CVE-02.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-02-03"
+    - title: "An Post – Postal rates and zone list"
+      url: "https://www.anpost.com/Post-Parcels/Sending/Postal-Rates"
+      retrieved_at: "2026-12-27"
 
 letters:
   domestic:
@@ -15,104 +23,163 @@ letters:
       delivery_days: [1, 3]
       options:
         - name: "Registered Post"
-          price_eur: 5.00
-    - name: "Large Letter"
+          price_eur: 8.15
+    - name: "Large Envelope"
       max_weight_g: 250
-      price_eur: 2.85
+      price_eur: 3.50
       delivery_days: [1, 3]
       options:
         - name: "Registered Post"
-          price_eur: 5.00
-    - name: "Large Letter"
+          price_eur: 6.50
+    - name: "Large Envelope"
       max_weight_g: 500
-      price_eur: 4.50
+      price_eur: 3.50
       delivery_days: [1, 3]
+      options:
+        - name: "Registered Post"
+          price_eur: 6.50
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Europe – Zone 2"
+        countries: ["DE", "FR", "BE", "NL", "GB", "LU"]
         rates:
           - name: "International Letter (E Stamp)"
-            max_weight_g: 50
+            max_weight_g: 100
             price_eur: 3.50
             delivery_days: [3, 7]
             options:
-              - name: "Registered International"
-                price_eur: 6.50
-          - name: "International Letter"
-            max_weight_g: 100
-            price_eur: 4.50
+              - name: "Registered International (documents only)"
+                price_eur: 12.50
+          - name: "International Large Envelope"
+            max_weight_g: 250
+            price_eur: 7.00
             delivery_days: [3, 7]
-          - name: "International Letter"
+          - name: "International Large Envelope"
             max_weight_g: 500
-            price_eur: 8.50
+            price_eur: 9.00
+            delivery_days: [3, 7]
+      - name: "Europe – Zone 3"
+        countries: ["ES", "IT", "PT", "AT", "CH", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+        rates:
+          - name: "International Letter (E Stamp)"
+            max_weight_g: 100
+            price_eur: 3.50
+            delivery_days: [3, 7]
+            options:
+              - name: "Registered International (documents only)"
+                price_eur: 13.50
+          - name: "International Large Envelope"
+            max_weight_g: 250
+            price_eur: 7.00
+            delivery_days: [3, 7]
+          - name: "International Large Envelope"
+            max_weight_g: 500
+            price_eur: 9.00
             delivery_days: [3, 7]
 
 parcels:
   domestic:
     - name: "Standard Parcel"
-      max_weight_kg: 0.5
-      price_eur: 5.50
+      max_weight_kg: 2
+      price_eur: 9.00
       delivery_days: [1, 3]
       tracking: true
       options:
-        - name: "Insurance up to 100 EUR"
-          price_eur: 2.50
-        - name: "Signature"
-          price_eur: 1.00
-    - name: "Standard Parcel"
-      max_weight_kg: 1
-      price_eur: 6.50
-      delivery_days: [1, 3]
-      tracking: true
-      options:
-        - name: "Insurance up to 100 EUR"
-          price_eur: 2.50
-        - name: "Signature"
-          price_eur: 1.00
+        - name: "Registered Post"
+          price_eur: 4.00
     - name: "Standard Parcel"
       max_weight_kg: 5
-      price_eur: 8.50
+      price_eur: 11.00
       delivery_days: [1, 3]
       tracking: true
       options:
-        - name: "Insurance up to 100 EUR"
-          price_eur: 2.50
+        - name: "Registered Post"
+          price_eur: 4.00
     - name: "Standard Parcel"
       max_weight_kg: 10
-      price_eur: 10.50
+      price_eur: 13.00
       delivery_days: [1, 3]
       tracking: true
+      options:
+        - name: "Registered Post"
+          price_eur: 4.00
     - name: "Standard Parcel"
       max_weight_kg: 20
-      price_eur: 14.50
+      price_eur: 16.00
       delivery_days: [1, 3]
       tracking: true
+      options:
+        - name: "Registered Post"
+          price_eur: 4.00
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Europe – Zone 2"
+        countries: ["DE", "FR", "BE", "NL", "GB", "LU"]
         rates:
           - name: "International Parcel"
-            max_weight_kg: 0.5
-            price_eur: 10.00
-            delivery_days: [4, 8]
-            tracking: true
-          - name: "International Parcel"
             max_weight_kg: 2
-            price_eur: 15.00
+            price_eur: 21.00
             delivery_days: [4, 8]
-            tracking: true
+            tracking: false
             options:
-              - name: "Insurance"
-                price_eur: 4.00
+              - name: "Insured Post"
+                price_eur: 5.00
           - name: "International Parcel"
             max_weight_kg: 5
-            price_eur: 22.00
+            price_eur: 23.00
             delivery_days: [4, 8]
-            tracking: true
+            tracking: false
+            options:
+              - name: "Insured Post"
+                price_eur: 5.00
           - name: "International Parcel"
             max_weight_kg: 10
-            price_eur: 32.00
+            price_eur: 25.00
             delivery_days: [4, 8]
-            tracking: true
+            tracking: false
+            options:
+              - name: "Insured Post"
+                price_eur: 5.00
+          - name: "International Parcel"
+            max_weight_kg: 15
+            price_eur: 27.00
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "Insured Post"
+                price_eur: 5.00
+          - name: "International Parcel"
+            max_weight_kg: 20
+            price_eur: 30.00
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "Insured Post"
+                price_eur: 5.00
+      - name: "Europe – Zone 3"
+        countries: ["ES", "IT", "PT", "AT", "CH", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+        rates:
+          - name: "International Parcel"
+            max_weight_kg: 2
+            price_eur: 30.00
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "Insured Post"
+                price_eur: 5.00
+          - name: "International Parcel"
+            max_weight_kg: 5
+            price_eur: 45.00
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "Insured Post"
+                price_eur: 5.00
+          - name: "International Parcel"
+            max_weight_kg: 10
+            price_eur: 60.00
+            delivery_days: [4, 8]
+            tracking: false
+            options:
+              - name: "Insured Post"
+                price_eur: 5.00

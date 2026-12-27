@@ -5,7 +5,11 @@ operator:
   currency: "EUR"
   website: "https://www.maltapost.com"
   logo: "maltapost-mt.svg"
-  last_updated: "2026-01-01"
+  last_updated: "2026-12-27"
+  sources:
+    - title: "MaltaPost – Postage Rate Calculator (official calculator)"
+      url: "https://www.maltapost.com/delivery/postage-rate-calculator"
+      retrieved_at: "2026-12-27"
 
 letters:
   domestic:
@@ -18,59 +22,78 @@ letters:
           price_eur: 3.40
     - name: "Ordinary letter"
       max_weight_g: 100
-      price_eur: 0.75
+      price_eur: 0.65
       delivery_days: [1, 2]
+      options:
+        - name: "Registered"
+          price_eur: 3.40
+    - name: "Ordinary letter"
+      max_weight_g: 150
+      price_eur: 0.85
+      delivery_days: [1, 2]
+      options:
+        - name: "Registered"
+          price_eur: 3.40
+    - name: "Ordinary letter"
+      max_weight_g: 250
+      price_eur: 3.00
+      delivery_days: [1, 2]
+      options:
+        - name: "Registered"
+          price_eur: 3.40
     - name: "Ordinary letter"
       max_weight_g: 500
-      price_eur: 1.50
+      price_eur: 4.50
       delivery_days: [1, 2]
+      options:
+        - name: "Registered"
+          price_eur: 3.40
   international:
     zones:
       - name: "Europe"
         countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "IS", "LI"]
         rates:
           - name: "International letter"
-            max_weight_g: 50
-            price_eur: 1.50
+            max_weight_g: 20
+            price_eur: 1.91
             delivery_days: [4, 8]
             options:
-              - name: "Registered international"
-                price_eur: 3.50
+              - name: "Registered international (documents only)"
+                price_eur: 7.48
+          - name: "International letter"
+            max_weight_g: 50
+            price_eur: 2.21
+            delivery_days: [4, 8]
+            options:
+              - name: "Registered international (documents only)"
+                price_eur: 7.48
           - name: "International letter"
             max_weight_g: 100
-            price_eur: 1.90
+            price_eur: 2.81
             delivery_days: [4, 8]
+            options:
+              - name: "Registered international (documents only)"
+                price_eur: 7.48
+          - name: "International letter"
+            max_weight_g: 250
+            price_eur: 5.21
+            delivery_days: [4, 8]
+            options:
+              - name: "Registered international (documents only)"
+                price_eur: 7.48
           - name: "International letter"
             max_weight_g: 500
-            price_eur: 4.50
+            price_eur: 8.81
             delivery_days: [4, 8]
+            options:
+              - name: "Registered international (documents only)"
+                price_eur: 7.48
 
 parcels:
   domestic:
     - name: "Domestic parcel"
-      max_weight_kg: 0.5
-      price_eur: 2.85
-      delivery_days: [1, 2]
-      tracking: true
-      options:
-        - name: "Insurance"
-          price_eur: 1.50
-    - name: "Domestic parcel"
-      max_weight_kg: 1
-      price_eur: 3.50
-      delivery_days: [1, 2]
-      tracking: true
-      options:
-        - name: "Insurance"
-          price_eur: 1.50
-    - name: "Domestic parcel"
-      max_weight_kg: 5
-      price_eur: 5.00
-      delivery_days: [1, 2]
-      tracking: true
-    - name: "Domestic parcel"
-      max_weight_kg: 10
-      price_eur: 6.50
+      max_weight_kg: 20
+      price_eur: 9.00
       delivery_days: [1, 2]
       tracking: true
   international:
@@ -78,26 +101,48 @@ parcels:
       - name: "Europe"
         countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "HU", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "IS", "LI"]
         rates:
-          - name: "International parcel"
+          - name: "International parcel (tracked)"
+            max_weight_kg: 0.1
+            price_eur: 10.29
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "International parcel (tracked)"
+            max_weight_kg: 0.25
+            price_eur: 13.29
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "International parcel (tracked)"
             max_weight_kg: 0.5
-            price_eur: 9.50
+            price_eur: 16.29
             delivery_days: [5, 10]
             tracking: true
-          - name: "International parcel"
-            max_weight_kg: 2
-            price_eur: 14.50
+          - name: "International parcel (tracked)"
+            max_weight_kg: 1
+            price_eur: 23.79
             delivery_days: [5, 10]
             tracking: true
-            options:
-              - name: "Insurance"
-                price_eur: 3.50
-          - name: "International parcel"
+          - name: "International parcel (tracked)"
+            max_weight_kg: 1.5
+            price_eur: 31.29
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "International parcel (tracked)"
+            max_weight_kg: 3
+            price_eur: 36.50
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "International parcel (tracked)"
             max_weight_kg: 5
-            price_eur: 21.00
+            price_eur: 46.50
             delivery_days: [5, 10]
             tracking: true
-          - name: "International parcel"
+          - name: "International parcel (tracked)"
             max_weight_kg: 10
-            price_eur: 31.00
+            price_eur: 71.50
+            delivery_days: [5, 10]
+            tracking: true
+          - name: "International parcel (tracked)"
+            max_weight_kg: 20
+            price_eur: 121.50
             delivery_days: [5, 10]
             tracking: true

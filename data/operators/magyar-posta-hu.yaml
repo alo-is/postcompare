@@ -5,117 +5,197 @@ operator:
   currency: "HUF"
   website: "https://www.posta.hu"
   logo: "magyar-posta-hu.svg"
-  last_updated: "2026-01-01"
+  last_updated: "2027-01-01"
+  sources:
+    - title: "Belföldi és nemzetközi postai díjak (kivonat) 2027"
+      url: "https://www.posta.hu/static/internet/download/Lapdijszabas_20270101-Hun_ONLINE.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Postai szolgáltatások ÁSZF – terméklapok 2027"
+      url: "https://www.posta.hu/static/internet/download/PSZ_ASZF_termeklapok_20261217.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2027-01-01"
+    - title: "Országlapok – díjzónák"
+      url: "https://posta.hu/static/internet/download/Start.pdf"
+      retrieved_at: "2026-12-27"
+      effective_from: "2026-05-01"
 
 letters:
   domestic:
     - name: "Belföldi levél (nem elsőbbségi)"
-      max_weight_g: 30
-      price_eur: 0.68
+      max_weight_g: 50
+      price_eur: 0.90
       delivery_days: [2, 4]
       options:
         - name: "Ajánlott"
-          price_eur: 1.43
+          price_eur: 2.68
     - name: "Belföldi levél (elsőbbségi)"
-      max_weight_g: 30
-      price_eur: 0.98
+      max_weight_g: 50
+      price_eur: 1.30
       delivery_days: [1, 2]
       options:
         - name: "Ajánlott"
-          price_eur: 1.43
+          price_eur: 2.68
     - name: "Belföldi levél (nem elsőbbségi)"
-      max_weight_g: 100
-      price_eur: 0.88
+      max_weight_g: 500
+      price_eur: 2.72
       delivery_days: [2, 4]
       options:
         - name: "Ajánlott"
-          price_eur: 1.43
-    - name: "Belföldi levél (nem elsőbbségi)"
+          price_eur: 2.68
+    - name: "Belföldi levél (elsőbbségi)"
       max_weight_g: 500
-      price_eur: 1.50
-      delivery_days: [2, 4]
+      price_eur: 3.72
+      delivery_days: [1, 2]
+      options:
+        - name: "Ajánlott"
+          price_eur: 2.68
   international:
     zones:
       - name: "Europe"
         countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
         rates:
-          - name: "Nemzetközi levél"
-            max_weight_g: 20
-            price_eur: 1.13
+          - name: "Nemzetközi levél (elsőbbségi)"
+            max_weight_g: 50
+            price_eur: 4.25
             delivery_days: [4, 8]
             options:
               - name: "Ajánlott nemzetközi"
-                price_eur: 2.00
-          - name: "Nemzetközi levél"
-            max_weight_g: 100
-            price_eur: 1.75
-            delivery_days: [4, 8]
-          - name: "Nemzetközi levél"
+                price_eur: 8.68
+          - name: "Nemzetközi levél (elsőbbségi)"
             max_weight_g: 500
-            price_eur: 3.50
+            price_eur: 11.31
             delivery_days: [4, 8]
+            options:
+              - name: "Ajánlott nemzetközi"
+                price_eur: 8.68
 
 parcels:
   domestic:
-    - name: "Csomagpont csomag"
-      max_weight_kg: 0.5
-      price_eur: 2.13
+    - name: "MPL Üzleti csomag (PostaPont, csomagautomata)"
+      max_weight_kg: 2
+      price_eur: 4.29
       delivery_days: [2, 4]
       tracking: true
-      options:
-        - name: "Biztosítás 50000 HUF-ig"
-          price_eur: 0.75
-    - name: "Csomagpont csomag"
-      max_weight_kg: 1
-      price_eur: 2.50
-      delivery_days: [2, 4]
-      tracking: true
-      options:
-        - name: "Biztosítás 50000 HUF-ig"
-          price_eur: 0.75
-    - name: "Csomagpont csomag"
+    - name: "MPL Üzleti csomag (PostaPont, csomagautomata)"
       max_weight_kg: 5
-      price_eur: 3.25
+      price_eur: 4.29
       delivery_days: [2, 4]
       tracking: true
-      options:
-        - name: "Biztosítás 50000 HUF-ig"
-          price_eur: 0.75
-    - name: "Csomagpont csomag"
+    - name: "MPL Üzleti csomag (PostaPont, csomagautomata)"
       max_weight_kg: 10
-      price_eur: 4.00
+      price_eur: 4.29
       delivery_days: [2, 4]
       tracking: true
-    - name: "Csomagpont csomag"
+    - name: "MPL Üzleti csomag (PostaPont, csomagautomata)"
       max_weight_kg: 20
-      price_eur: 5.50
+      price_eur: 4.29
       delivery_days: [2, 4]
       tracking: true
   international:
     zones:
-      - name: "Europe"
-        countries: ["DE", "FR", "ES", "IT", "BE", "NL", "PT", "AT", "CH", "GB", "IE", "LU", "SE", "DK", "NO", "FI", "PL", "CZ", "RO", "GR", "BG", "HR", "SK", "SI", "LT", "LV", "EE", "CY", "MT", "IS", "LI"]
+      - name: "Zone 1"
+        countries: ["AT", "BE", "CZ", "DK", "FR", "NL", "HR", "PL", "LV", "LT", "LU", "DE", "RO", "SK", "SI"]
         rates:
-          - name: "Nemzetközi csomag"
-            max_weight_kg: 0.5
-            price_eur: 6.25
-            delivery_days: [5, 12]
-            tracking: true
-          - name: "Nemzetközi csomag"
-            max_weight_kg: 2
-            price_eur: 10.00
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 1
+            price_eur: 30.14
             delivery_days: [5, 12]
             tracking: true
             options:
-              - name: "Biztosítás"
-                price_eur: 2.50
-          - name: "Nemzetközi csomag"
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 2
+            price_eur: 31.32
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
             max_weight_kg: 5
-            price_eur: 15.00
+            price_eur: 36.93
             delivery_days: [5, 12]
             tracking: true
-          - name: "Nemzetközi csomag"
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
             max_weight_kg: 10
-            price_eur: 22.50
+            price_eur: 44.04
             delivery_days: [5, 12]
             tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+      - name: "Zone 2"
+        countries: ["BG", "CY", "EE", "FI", "GR", "IE", "IT", "MT", "PT", "ES", "SE"]
+        rates:
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 1
+            price_eur: 44.61
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 2
+            price_eur: 46.39
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 5
+            price_eur: 59.08
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 10
+            price_eur: 82.72
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+      - name: "Zone 3"
+        countries: ["CH", "GB", "NO", "IS", "LI"]
+        rates:
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 1
+            price_eur: 49.95
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 2
+            price_eur: 51.70
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 5
+            price_eur: 65.90
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
+          - name: "Nemzetközi postacsomag (nem elsőbbségi)"
+            max_weight_kg: 10
+            price_eur: 92.18
+            delivery_days: [5, 12]
+            tracking: true
+            options:
+              - name: "Értéknyilvánítás (5000 HUF-onként)"
+                price_eur: 1.94
