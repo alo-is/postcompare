@@ -71,3 +71,12 @@
 @media (max-width: 639px) {
   .op-stat.stamp { padding: var(--s-4) var(--s-4) var(--s-3); }
 }
+
+/* Operators with many per-country zones: each zone folds into its heading */
+details.op-zone > summary {
+  cursor: pointer;
+}
+
+details.op-zone > summary > h3 {
+  display: inline;
+}

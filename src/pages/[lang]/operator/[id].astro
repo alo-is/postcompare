@@ -3,6 +3,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Flag from '../../../components/Flag.astro';
 import RateTable from '../../../components/RateTable.astro';
+import ZoneRates from '../../../components/ZoneRates.astro';
 import { t, localePath } from '../../../i18n/utils';
 import { formatDate, formatPrice } from '../../../i18n/format';
 import { loadAllOperators, loadCountries, getOperatorIds, loadPostalChanges } from '../../../lib/data-loader';
@@ -179,15 +180,15 @@ const operatorDescription = lettersAvailable
 
     <section class="section op-section" aria-labelledby="intl-letters">
       <h2 id="intl-letters" class="op-section__title">{t(lang, 'operator.international_letters')}</h2>
-      {operator.letters.international.zones.map((zone, i) => (
-        <div class="op-zone">
-          <h3 id={`intl-letters-${i}`}>{t(lang, 'operator.zone')}: {zone.name}</h3>
-          <p class="op-zone__countries">
-            <span class="sr-only">{t(lang, 'ui.zone_countries')}: </span>
-            {zone.countries.map((c) => countryName(c)).join(', ')}
-          </p>
-          <RateTable lang={lang} kind="letter" rates={zone.rates} labelledby={`intl-letters-${i}`} />
-        </div>
+      {operator.letters.international.zones.map((zone, i, zones) => (
+        <ZoneRates
+          lang={lang}
+          kind="letter"
+          zone={zone}
+          id={`intl-letters-${i}`}
+          countries={zone.countries.map((c) => countryName(c)).join(', ')}
+          collapsed={zones.length > 6}
+        />
       ))}
     </section>
     </>
@@ -212,15 +213,15 @@ const operatorDescription = lettersAvailable
 
     <section class="section op-section" aria-labelledby="intl-parcels">
       <h2 id="intl-parcels" class="op-section__title">{t(lang, 'operator.international_parcels')}</h2>
-      {operator.parcels.international.zones.map((zone, i) => (
-        <div class="op-zone">
-          <h3 id={`intl-parcels-${i}`}>{t(lang, 'operator.zone')}: {zone.name}</h3>
-          <p class="op-zone__countries">
-            <span class="sr-only">{t(lang, 'ui.zone_countries')}: </span>
-            {zone.countries.map((c) => countryName(c)).join(', ')}
-          </p>
-          <RateTable lang={lang} kind="parcel" rates={zone.rates} labelledby={`intl-parcels-${i}`} />
-        </div>
+      {operator.parcels.international.zones.map((zone, i, zones) => (
+        <ZoneRates
+          lang={lang}
+          kind="parcel"
+          zone={zone}
+          id={`intl-parcels-${i}`}
+          countries={zone.countries.map((c) => countryName(c)).join(', ')}
+          collapsed={zones.length > 6}
+        />
       ))}
     </section>
 

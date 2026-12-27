@@ -1,0 +1,33 @@
+---
+// src/components/ZoneRates.astro: one international zone; collapsible when the operator has many zones
+import RateTable from './RateTable.astro';
+import { t } from '../i18n/utils';
+import type { Lang, LetterZone, ParcelZone } from '../lib/types';
+
+interface Props {
+  lang: Lang;
+  kind: 'letter' | 'parcel';
+  zone: LetterZone | ParcelZone;
+  id: string;
+  countries: string;
+  collapsed: boolean;
+}
+
+const { lang, kind, zone, id, countries, collapsed } = Astro.props;
+const Wrapper = collapsed ? 'details' : 'div';
+const Heading = collapsed ? 'summary' : Fragment;
+// Single-country zones carry a local name in the data: show the localized country instead
+const single = zone.countries.length === 1;
+const title = single ? countries : `${t(lang, 'operator.zone')}: ${zone.name}`;
+---
+
+<Wrapper class="op-zone">
+  <Heading><h3 id={id}>{title}</h3></Heading>
+  {!single && (
+    <p class="op-zone__countries">
+      <span class="sr-only">{t(lang, 'ui.zone_countries')}: </span>
+      {countries}
+    </p>
+  )}
+  <RateTable lang={lang} kind={kind} rates={zone.rates} labelledby={id} />
+</Wrapper>
