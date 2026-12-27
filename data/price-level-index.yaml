@@ -1,45 +1,45 @@
-# Price Level Indices for Actual Individual Consumption (AIC), 2024
+# Price level indices for household final consumption expenditure (consumer goods and services), 2025
 # EU27 = 100
-# Source: Eurostat, Purchasing Power Parities (prc_ppp_ind)
+# Source: Eurostat, dataset tec00120 (updated 2026-12-17)
 # https://ec.europa.eu/eurostat/databrowser/view/tec00120/default/table
-# Retrieved: April 2026
+# Retrieved: 2026-12-27
 # Used to compute PPP-adjusted postal prices
 
-year: 2024
+year: 2025
 base: "EU27=100"
 source: "Eurostat — Comparative price levels of consumer goods and services"
-source_url: "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services"
+source_url: "https://ec.europa.eu/eurostat/databrowser/view/tec00120/default/table"
 
 indices:
-  FR: 107
-  DE: 103
-  ES: 90
-  IT: 99
-  GB: 117
-  NL: 110
-  BE: 109
-  PT: 83
-  AT: 108
-  CH: 162
-  SE: 112
-  DK: 143
-  NO: 137
-  FI: 120
-  IE: 138
-  PL: 72
-  CZ: 80
-  RO: 64
-  HU: 69
-  GR: 86
-  BG: 60
-  HR: 77
-  SK: 81
-  SI: 87
-  LT: 75
-  LV: 80
-  EE: 85
-  CY: 89
-  LU: 133
-  MT: 84
-  IS: 148
-  LI: 162
+  FR: 111.8
+  DE: 106.9
+  ES: 89.0
+  IT: 98.0
+  GB: 125.4
+  NL: 116.2
+  BE: 116.0
+  PT: 85.9
+  AT: 112.8
+  CH: 174.8
+  SE: 122.4
+  DK: 141.8
+  NO: 137.2
+  FI: 120.1
+  IE: 137.9
+  PL: 74.5
+  CZ: 89.8
+  RO: 65.8
+  HU: 78.5
+  GR: 84.8
+  BG: 63.2
+  HR: 77.4
+  SK: 85.2
+  SI: 90.2
+  LT: 83.5
+  LV: 83.5
+  EE: 98.6
+  CY: 90.0
+  LU: 133.7
+  MT: 92.9
+  IS: 169.0
+  LI: 174.8  # not published by Eurostat: Swiss index used
